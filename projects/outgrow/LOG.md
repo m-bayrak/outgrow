@@ -133,3 +133,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner approved publishing the cover studies through a pull request and merge into main.
 - Rebuilt and validated site data: six animation versions and 24 studies, including cv1 and the chosen cv2 cover. Existing animation versions and code are unchanged.
 - Next: verify GitHub Pages publishes the merged cover studies.
+
+## 2026-11-30 · codex · codex/launch-series-strategy
+- Added `ideas/2026-11-30-short-form-launch-series.md`, a proposed launch strategy for a cohesive first set of 10–12 Outgrow Shorts, including cadence, consistent visual identity, measurement, and comment prompts.
+- Open: channel name, first set of metaphor subjects, and owner approval of the first film's stills before production.
