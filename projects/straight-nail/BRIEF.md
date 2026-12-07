@@ -77,5 +77,5 @@ Newest last. Add a row when a direction is settled with the owner.
 ## Open
 
 - The wings rhyme with the Outgrow finale; the owner may still try an "open flower" variant.
-- Stills and motion draft approved on 2026-12-07; version 01 published. Sound added as version 02. Possible next steps: the masters as a GitHub Release, the "open flower" finale variant.
+- Stills and motion draft approved on 2026-12-07; version 01 published. Sound added as version 02. Masters of 01 and 02 are on GitHub Releases. Possible next step: the "open flower" finale variant.
 - The source illustration's link (Instagram, boobuu_ai) is still missing.
