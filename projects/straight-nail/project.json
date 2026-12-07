@@ -20,6 +20,19 @@
       "source": "projects/straight-nail/src/claude",
       "commit": "ca9293b",
       "summary": "The spark draws the standard model: three nails under a hammer. Two bow; the straight one takes the hit and turns it into light. The camera dives into the nail, the drop breaks through, and the nail becomes the stem of wings. Ends on \"Don't bend. Draw your own picture.\", written by the spark. No sound."
+    },
+    {
+      "id": "02",
+      "title": "With sound",
+      "author": "claude",
+      "date": "2026-12-07",
+      "parent": "01",
+      "duration": 27,
+      "video": "media/straight-nail/02-claude-with-sound.mp4",
+      "poster": "media/straight-nail/02-claude-with-sound.jpg",
+      "source": "projects/straight-nail/src/claude",
+      "commit": "3c1d9b7",
+      "summary": "The same picture as 01 with sound: soft, close effects synthesized in code and timed from the film's events, all in D. Short pencil strokes as the spark draws, fingertip knocks with fine crackle and a wooden creak as the side nails bow, water drops for the tear, glass bells as the light runs down the nail, a breath into the dive, a thin shell cracking at the breakthrough, kalimba for the threads and wings, pencil letters and a glass full stop. No music."
     }
   ],
   "studies": [
