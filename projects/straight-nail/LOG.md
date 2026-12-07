@@ -33,3 +33,6 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner review: five clips, then the full half-res draft. One revision: the opening's long pencil lines sounded like hiss, so lines are now quick short strokes (lesson added to `skills/outgrow-style/references/lessons.md`).
 - Published version 02 "With sound" (parent 01): master `src/claude/out/final-02.mp4` (not committed), web copy and poster `docs/media/straight-nail/02-claude-with-sound.{mp4,jpg}`, `project.json`, site data, README row, BRIEF decision.
 - Open: masters of 01 and 02 as GitHub Releases when the owner asks; push and PR when the owner asks.
+
+## 2026-12-07 · claude · claude/straight-nail-masters
+- Masters of versions 01 and 02 attached to GitHub Releases `straight-nail-01` (tag on ca9293b, silent) and `straight-nail-02` (tag on 3c1d9b7, with sound); `master` links added to both versions in `project.json`, site data rebuilt.
