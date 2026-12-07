@@ -36,3 +36,8 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 
 ## 2026-12-07 · claude · claude/straight-nail-masters
 - Masters of versions 01 and 02 attached to GitHub Releases `straight-nail-01` (tag on ca9293b, silent) and `straight-nail-02` (tag on 3c1d9b7, with sound); `master` links added to both versions in `project.json`, site data rebuilt.
+
+## 2026-12-08 · codex · codex/straight-nail-youtube-metadata
+- Added `youtube-metadata.md` for version 02: recommended and alternative titles/descriptions, hashtags, 15 YouTube Studio tags, pinned comments, and a selection review of the proposed terms.
+- Linked public vidIQ guidance and distinguished editorial recommendations from unmeasured keyword scores; retained both concise Shorts copy and the longer story interpretation.
+- Open: owner review and choice of publishing copy; no YouTube metadata changes or upload performed.
