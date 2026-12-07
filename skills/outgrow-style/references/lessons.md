@@ -19,3 +19,4 @@ Problems met while making Outgrow, each with what fixed it. Check the stills and
 | Third-party screenshots end up in a public repo | Rule only mentioned videos | Link anything made by someone else; commit only owner- or agent-made images |
 | The first sound sketch felt hard and heavy to the owner | Deep pitched thumps, a torn-noise burst and every string at once | Go soft and close (ASMR): knocks, fine crackle, breath, kalimba, glass; no heavy lows |
 | Thumps vanish on a phone | Their energy sits below ~100 Hz | Put the weight in 100–300 Hz harmonics and a click, or use a higher knock |
+| The owner heard the opening drawing as hiss (Straight Nail; The Visitor disliked long rustles too) | One long band-passed pencil line held for the whole stroke | Draw lines with quick short pencil strokes (~40–65 ms, ~11 per second); keep held noise short and rare |

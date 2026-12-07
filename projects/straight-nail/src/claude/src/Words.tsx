@@ -21,6 +21,7 @@ import {
   progress,
   smooth,
 } from "./math";
+import { WORDS } from "./wordTimes";
 
 const { fontFamily, waitUntilDone } = loadFont("normal", {
   weights: ["600", "800"],
@@ -47,17 +48,7 @@ const DOT = 0.075 * F_SIZE; // the full stop's radius
 const MID = 0.34 * F_SIZE; // from the baseline up to the middle of the x-height
 
 /** When the finale's events happen (film seconds). */
-export const WORDS = {
-  dive: 21.35,
-  land: 21.65,
-  hop: 22.25,
-  line2: 22.5,
-  end2: 23.25,
-  line3: 23.45,
-  end3: 23.95,
-  stop: 24.2,
-  cool: 24.8,
-};
+export { WORDS };
 const T = WORDS;
 
 const useFont = () => {

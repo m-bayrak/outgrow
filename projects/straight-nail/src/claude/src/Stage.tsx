@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Html5Audio, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { H, toPath, W } from "./curves";
 import { type Vec, clamp, lerp } from "./math";
 import { boardLines } from "./board";
@@ -363,5 +363,11 @@ export const StraightNail: React.FC = () => {
   const { fps } = useVideoConfig();
   const t = frame / fps;
   const s = useMemo(() => film(t), [t]);
-  return <Stage s={s} t={t} />;
+  return (
+    <>
+      <Stage s={s} t={t} />
+      {/* Effects only, synthesized by audio/render.mjs from the same timeline. */}
+      <Html5Audio src={staticFile("straight-nail-sfx.wav")} />
+    </>
+  );
 };
