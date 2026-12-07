@@ -133,16 +133,51 @@ export type HammerPose = {
   length: number;
   halfWidth: number;
   opacity?: number;
+  /** While the spark draws it: rings of the face, then the head lines from the face up. */
+  draw?: { face: number; head: number };
+};
+
+/** A local hammer point in world units. */
+export const hammerPoint = (p: HammerPose, q: Vec): Vec => {
+  const r = (p.rot * Math.PI) / 180;
+  return {
+    x: p.x + (q.x * Math.cos(r) - q.y * Math.sin(r)) * p.scale,
+    y: p.y + (q.x * Math.sin(r) + q.y * Math.cos(r)) * p.scale,
+  };
+};
+
+export const lerpPose = (a: HammerPose, b: HammerPose, t: number): HammerPose => ({
+  x: lerp(a.x, b.x, t),
+  y: lerp(a.y, b.y, t),
+  rot: lerp(a.rot, b.rot, t),
+  scale: lerp(a.scale, b.scale, t),
+  taper: lerp(a.taper, b.taper, t),
+  length: lerp(a.length, b.length, t),
+  halfWidth: lerp(a.halfWidth, b.halfWidth, t),
+  opacity: lerp(a.opacity ?? 1, b.opacity ?? 1, t),
+});
+
+/** The same pose swung by `deg` around the far end of the handle (the hand). */
+export const swing = (p: HammerPose, deg: number): HammerPose => {
+  const hand = handleEnd(p);
+  const a = (deg * Math.PI) / 180;
+  const dx = p.x - hand.x;
+  const dy = p.y - hand.y;
+  return {
+    ...p,
+    x: hand.x + dx * Math.cos(a) - dy * Math.sin(a),
+    y: hand.y + dx * Math.sin(a) + dy * Math.cos(a),
+    rot: p.rot + deg,
+  };
 };
 
 /** Handle far end in world units, for placing the spark. */
 export const handleEnd = (p: HammerPose): Vec => {
   const a = (-25 * Math.PI) / 180;
-  const lx = HANDLE_START.x + Math.cos(a) * p.length;
-  const ly = HANDLE_START.y + Math.sin(a) * p.length;
-  const r = (p.rot * Math.PI) / 180;
-  return {
-    x: p.x + (lx * Math.cos(r) - ly * Math.sin(r)) * p.scale,
-    y: p.y + (lx * Math.sin(r) + ly * Math.cos(r)) * p.scale,
-  };
+  return hammerPoint(p, {
+    x: HANDLE_START.x + Math.cos(a) * p.length,
+    y: HANDLE_START.y + Math.sin(a) * p.length,
+  });
 };
+
+export const COLLAR = HANDLE_START;

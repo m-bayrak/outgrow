@@ -20,7 +20,12 @@ export type Wave = {
   heat: number;
   sigma?: number;
 };
-export type Board = { sags: Sag[]; waves: Wave[] };
+export type Board = {
+  sags: Sag[];
+  waves: Wave[];
+  /** While the spark draws: line 0 ends at this x, deeper lines lag behind. */
+  draw?: number;
+};
 
 export const calmBoard: Board = { sags: [], waves: [] };
 
@@ -55,8 +60,10 @@ export const boardLines = (b: Board) =>
   Array.from({ length: BOARD_LINES }, (_, k) => {
     const pts: Vec[] = [];
     const heat: number[] = [];
+    const end = b.draw === undefined ? X1 : b.draw - 16 * k;
     for (let i = 0; i < SAMPLES; i++) {
       const x = X0 + ((X1 - X0) * i) / (SAMPLES - 1);
+      if (x > end) break;
       const a = boardAt(b, k, x);
       pts.push({ x, y: BOARD_TOP + k * BOARD_STEP + a.dy });
       heat.push(a.heat);

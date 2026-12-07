@@ -66,7 +66,17 @@ export type WingLine = { pts: Vec[]; heat: number[] };
  * Both wings around `node`. `grow` (0..1) is how far each line is drawn; the
  * threads lead and the white lines follow, inner ones first.
  */
-export const wings = (node: Vec, grow: number, scale = 1): WingLine[] => {
+export const wings = (
+  node: Vec,
+  grow: number,
+  scale = 1,
+  beat = 0,
+): WingLine[] => {
+  // A slow wingbeat: the far parts of the wings open and close a little.
+  const flap = (p: Vec) => {
+    const k = Math.min(1.3, Math.hypot(p.x, p.y) / 650) ** 1.5;
+    return { x: p.x * (1 + beat * k), y: p.y * (1 + 0.4 * beat * k) };
+  };
   const out: WingLine[] = [];
   for (let j = 0; j < WING_LINES; j++) {
     const thread = j < THREADS;
@@ -86,9 +96,17 @@ export const wings = (node: Vec, grow: number, scale = 1): WingLine[] => {
         heat,
         pts: RIGHT[j]
           .slice(0, n + 1)
+          .map(flap)
           .map((p) => ({ x: node.x + side * p.x * scale, y: node.y + p.y * scale })),
       });
     }
   }
   return out;
+};
+
+/** The end of a fully drawn thread (the lead spark's last point). */
+export const wingTip = (node: Vec, side: 1 | -1, scale = 1): Vec => {
+  const l = RIGHT[0];
+  const p = l[l.length - 1];
+  return { x: node.x + side * p.x * scale, y: node.y + p.y * scale };
 };

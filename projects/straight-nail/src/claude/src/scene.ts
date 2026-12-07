@@ -9,8 +9,17 @@ import { type Nail, type NailShape, alongNail, nailShape } from "./nail";
 
 export const FRAMES = 6;
 
-export type Camera = { x: number; y: number; zoom: number };
-export type Soul = Vec & { r: number };
+export type Camera = {
+  x: number;
+  y: number;
+  zoom: number;
+  rot?: number; // degrees
+  shakeX?: number;
+  shakeY?: number;
+};
+/** The soul: `charge` shows gathering rays, `tail` is its own recent path. */
+export type Soul = Vec & { r: number; charge?: number; tail?: Vec[] };
+export type Ring = Vec & { r: number; a: number };
 export type Scene = {
   camera: Camera;
   board: Board;
@@ -18,20 +27,26 @@ export type Scene = {
   hammer: HammerPose | null;
   soul: Soul | null;
   /** The tear on the middle nail: where its drop hangs (0 = head) and its size. */
-  tear: { d: number; r: number } | null;
+  tear: { d: number; r: number; morph?: number; alpha?: number } | null;
   /** 0..1 how far the wings are drawn; null = none. */
   wings: number | null;
-  /** Line 1: how much of each half is on screen, and the wave in 1b. */
-  line1: { a: number; b: number; wave: number } | null;
-  finale: boolean;
+  wingBeat?: number;
+  /** Sparks at the thread ends; by default the two leads while the wings grow. */
+  leads?: Soul[];
+  /** Orange shock rings in the world. */
+  rings?: Ring[];
+  /** Line 1: how much of each half is on screen, the wave in 1b, and leaving. */
+  line1: { a: number; b: number; wave: number; out?: number } | null;
+  /** Finale words at film time t; the spark enters at `from` (screen units). */
+  finale: { t: number; from: Vec } | null;
 };
 
-const LEFT_X = 193;
-const MID_X = 470;
-const RIGHT_X = 747;
-const SIDE_LEN = 283;
-const MID_LEN = 325;
-const BOW = 1.9;
+export const LEFT_X = 193;
+export const MID_X = 470;
+export const RIGHT_X = 747;
+export const SIDE_LEN = 283;
+export const MID_LEN = 325;
+export const BOW = 1.9;
 
 const calm: Camera = { x: 941 / 2, y: H / 2, zoom: 1 };
 
@@ -42,7 +57,7 @@ const nails = (board: Board, left: number, right: number, mid: Partial<Nail> = {
 ];
 
 /** A hammer resting its face on a nail head; `lean` turns it with the nail. */
-const onHead = (s: NailShape, lean: number, scale: number, gap = 4): HammerPose => {
+export const onHead = (s: NailShape, lean: number, scale: number, gap = 4): HammerPose => {
   const a = s.tipAngle * lean;
   const lift = 30 * scale + gap;
   return {
@@ -56,8 +71,8 @@ const onHead = (s: NailShape, lean: number, scale: number, gap = 4): HammerPose 
   };
 };
 
-const sag = (x: number, amp: number, heat = 0, sigma = 60): Sag => ({ x, amp, heat, sigma });
-const wave = (x: number, r: number, amp: number, heat: number): Wave => ({ x, r, amp, heat });
+export const sag = (x: number, amp: number, heat = 0, sigma = 60): Sag => ({ x, amp, heat, sigma });
+export const wave = (x: number, r: number, amp: number, heat: number): Wave => ({ x, r, amp, heat });
 const gauss = (d: number, s: number) => Math.exp(-(d * d) / (2 * s * s));
 
 const headOf = (n: Nail[], i: number) => nailShape(n[i]);
@@ -83,7 +98,7 @@ const still1 = (): Scene => {
     tear: null,
     wings: null,
     line1: null,
-    finale: false,
+    finale: null,
   };
 };
 
@@ -105,7 +120,7 @@ const still2 = (): Scene => {
     tear: null,
     wings: null,
     line1: null,
-    finale: false,
+    finale: null,
   };
 };
 
@@ -120,7 +135,7 @@ const still3 = (): Scene => {
     tear: { d: 0.2, r: 15 },
     wings: null,
     line1: { a: 1, b: 0, wave: 0 },
-    finale: false,
+    finale: null,
   };
 };
 
@@ -143,7 +158,7 @@ const still4 = (): Scene => {
     tear: null,
     wings: null,
     line1: { a: 1, b: 1, wave: 250 },
-    finale: false,
+    finale: null,
   };
 };
 
@@ -162,7 +177,7 @@ const still5 = (): Scene => {
     tear: null,
     wings: 0.45,
     line1: null,
-    finale: false,
+    finale: null,
   };
 };
 
@@ -181,7 +196,7 @@ const still6 = (): Scene => {
     tear: null,
     wings: 1,
     line1: null,
-    finale: true,
+    finale: { t: 99, from: { x: 0, y: 0 } },
   };
 };
 
