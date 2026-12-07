@@ -72,9 +72,10 @@ Newest last. Add a row when a direction is settled with the owner.
 | 2026-12-07 | Scene stays out of the bottom ~25 % and top ~8 %. | Reels/TikTok caption and buttons. |
 | 2026-12-07 | Finale words: the spark that drew the wings strikes the text zone and "Don't bend." bursts out of the landing point; then it writes "Draw your own picture." letter by letter (letters flash orange and cool to white, Draw stays orange) and parks as the full stop, cooling to white. | Our answer is our own strike, and the ending rhymes with the opening drawing. |
 | 2026-12-07 | Motion draft approved as it is; published as version 01 (27 s, no sound). | The owner had no revisions. |
+| 2026-12-07 | Version 02 adds sound in the Outgrow 06 tone: effects only, synthesized in `src/claude/audio/`, every cue timed from `E` / `WORDS`, all in D, about −14 LUFS. The spark draws with quick short pencil strokes, not one long line. | The owner approved the clips and the full draft; a long pencil line read as hiss in the first opening clip. |
 
 ## Open
 
 - The wings rhyme with the Outgrow finale; the owner may still try an "open flower" variant.
-- Stills and motion draft approved on 2026-12-07; version 01 published. Possible next steps: sound (soft, ASMR-like, as in Outgrow 06), the master as a GitHub Release, the "open flower" finale variant.
+- Stills and motion draft approved on 2026-12-07; version 01 published. Sound added as version 02. Possible next steps: the masters as a GitHub Release, the "open flower" finale variant.
 - The source illustration's link (Instagram, boobuu_ai) is still missing.

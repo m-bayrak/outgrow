@@ -55,7 +55,7 @@ import {
   onHead,
 } from "./scene";
 import { wingTip } from "./wings";
-import { WORDS } from "./Words";
+import { WORDS } from "./wordTimes";
 
 export const DURATION = 27;
 export const FPS = 60;
