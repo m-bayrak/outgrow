@@ -7,3 +7,10 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The frames are studies `f1a`–`f7` in `project.json` (group "Concept frames"); web copies in `docs/media/straight-nail/studies/`, site data rebuilt. The site does not link a project without versions yet, so they appear only once version 01 exists.
 - The Codex prompts behind the frames were not in the inbox note, so `prompts/` is empty. Inbox folder removed.
 - Open: the source link; then 6 stills in code as one contact sheet (both line-1 frames and the finale with words), one revision round.
+
+## 2026-12-07 · claude · claude/straight-nail-stills
+- New Remotion project `src/claude/` (1080 × 1920, 60 fps): composition `NailFrames` with six coded key frames — (1) spark drawing board, nails and hammer, handle converging into the spark; (2) left nail bowing, contact colour on the bend, wave through the board, spark on the middle nail; (3) freeze: symmetric bows, hammer raised, the tear, line 1a; (4) impact "light, not cracks": pulse down the nail from the visible head, board sag and orange wave, line 1b with a ripple; (5) threads fanning from the nail head, white lines following, hammer gone; (6) wings on the orange nail stem with `Don't bend.` / `Draw your own` / `picture.` (only Draw orange).
+- `scripts/stills.sh` renders the frames and `out/sheet.png`; the sheet is in `references/images/claude-stills-01-sheet.jpg`. Deterministic (same checksum on re-render), `pnpm lint` clean.
+- Choices to confirm: line 1 is ~50 px, not 64–70 px (at that size "THE MORE HONEST YOU ARE," does not fit the width) and sits at 72–75.5 % of the height, at the edge of the bottom safe zone; finale words at 59–75 %, so the camera pulls back to 0.7 and the wings stop at ~8 % from the top.
+- Fonts load from Google Fonts at render time; a first render may time out on a slow connection, just rerun.
+- Open: the owner's one round of revisions on the sheet, then the half-resolution draft.
