@@ -75,5 +75,5 @@ Newest last. Add a row when a direction is settled with the owner.
 ## Open
 
 - The wings rhyme with the Outgrow finale; the owner may still try an "open flower" variant.
-- Next stage: 6–9 stills in code as one contact sheet, including both line-1 frames and the finale with words. Start with 6 stills and one revision round.
+- Stills approved on 2026-12-07 (`references/images/claude-stills-01-sheet.jpg`, code in `src/claude/`). Next stage: the half-resolution motion draft.
 - The source illustration's link (Instagram, boobuu_ai) is still missing.

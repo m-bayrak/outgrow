@@ -15,3 +15,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Fonts load from Google Fonts at render time; a first render may time out on a slow connection, just rerun.
 - Open: the owner's one round of revisions on the sheet, then the half-resolution draft.
 - Owner approved how the finale words arrive (spark strike for "Don't bend.", spark writing "Draw your own picture." and resting as the full stop); recorded in the BRIEF decisions.
+- Owner approved the stills sheet as it is (no revisions); next stage: the half-resolution motion draft.
