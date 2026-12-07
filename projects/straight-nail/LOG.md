@@ -14,3 +14,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Choices to confirm: line 1 is ~50 px, not 64–70 px (at that size "THE MORE HONEST YOU ARE," does not fit the width) and sits at 72–75.5 % of the height, at the edge of the bottom safe zone; finale words at 59–75 %, so the camera pulls back to 0.7 and the wings stop at ~8 % from the top.
 - Fonts load from Google Fonts at render time; a first render may time out on a slow connection, just rerun.
 - Open: the owner's one round of revisions on the sheet, then the half-resolution draft.
+- Owner approved how the finale words arrive (spark strike for "Don't bend.", spark writing "Draw your own picture." and resting as the full stop); recorded in the BRIEF decisions.

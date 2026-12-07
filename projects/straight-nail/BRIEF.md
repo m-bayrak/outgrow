@@ -70,6 +70,7 @@ Newest last. Add a row when a direction is settled with the owner.
 | 2026-12-07 | Line 1 is small white caps and only the standard model; the finale words are ours, huge, with **Draw** in orange, written by the spark. | Keeps the two voices apart; the ending rhymes with the opening drawing. |
 | 2026-12-07 | Finale: the straight nail as stem and axis of symmetric wings whose inner edges are the orange threads; no hammer. | Rhymes with the Outgrow finale; the honest nail holds the picture. |
 | 2026-12-07 | Scene stays out of the bottom ~25 % and top ~8 %. | Reels/TikTok caption and buttons. |
+| 2026-12-07 | Finale words: the spark that drew the wings strikes the text zone and "Don't bend." bursts out of the landing point; then it writes "Draw your own picture." letter by letter (letters flash orange and cool to white, Draw stays orange) and parks as the full stop, cooling to white. | Our answer is our own strike, and the ending rhymes with the opening drawing. |
 
 ## Open
 
