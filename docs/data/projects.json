@@ -796,6 +796,103 @@
       ]
     },
     {
+      "id": "straight-nail",
+      "title": "Straight Nail",
+      "statement": "Staying straight under the hammer hurts, but the nail that does not bend is the one that can hold a picture of its own.",
+      "format": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "versions": [],
+      "studies": [
+        {
+          "id": "f1a",
+          "title": "Spark draws the scene (low)",
+          "author": "codex",
+          "date": "2026-12-07",
+          "parent": null,
+          "group": "Concept frames",
+          "status": "superseded",
+          "image": "media/straight-nail/studies/f1a.jpg",
+          "source": "projects/straight-nail/references/images/frame-01a-spark-draws-low.png",
+          "note": "The spark draws board, nails and hammer. The board sits too low, under the platform UI."
+        },
+        {
+          "id": "f1",
+          "title": "Spark draws the scene",
+          "author": "codex",
+          "date": "2026-12-07",
+          "parent": null,
+          "group": "Concept frames",
+          "status": "chosen",
+          "image": "media/straight-nail/studies/f1.jpg",
+          "source": "projects/straight-nail/references/images/frame-01-spark-draws.png",
+          "note": "Layout target for the whole piece: the handle's lines converge into the spark. Hammer top 2–3 % lower in code."
+        },
+        {
+          "id": "f2",
+          "title": "First bend",
+          "author": "codex",
+          "date": "2026-12-07",
+          "parent": null,
+          "group": "Concept frames",
+          "status": "explored",
+          "image": "media/straight-nail/studies/f2.jpg",
+          "source": "projects/straight-nail/references/images/frame-02-first-bend.png",
+          "note": "The left nail bows, with contact colour on the bend and a wave through the board. Not the spark on the hammer."
+        },
+        {
+          "id": "f3",
+          "title": "The tear",
+          "author": "codex",
+          "date": "2026-12-07",
+          "parent": null,
+          "group": "Concept frames",
+          "status": "chosen",
+          "image": "media/straight-nail/studies/f3.jpg",
+          "source": "projects/straight-nail/references/images/frame-03-tear.png",
+          "note": "Both bent nails bow toward the straight one; the spark runs down it as one orange tear."
+        },
+        {
+          "id": "f4",
+          "title": "Light, not cracks",
+          "author": "codex",
+          "date": "2026-12-07",
+          "parent": null,
+          "group": "Concept frames",
+          "status": "chosen",
+          "image": "media/straight-nail/studies/f4.jpg",
+          "source": "projects/straight-nail/references/images/frame-04-light-not-cracks.png",
+          "note": "The hit turns into orange light running down the nail. In code the head stays visible and the light starts from it."
+        },
+        {
+          "id": "f6",
+          "title": "Threads",
+          "author": "codex",
+          "date": "2026-12-07",
+          "parent": null,
+          "group": "Concept frames",
+          "status": "explored",
+          "image": "media/straight-nail/studies/f6.jpg",
+          "source": "projects/straight-nail/references/images/frame-06-threads.png",
+          "note": "A symmetric fan of orange threads with white lines along them. The hammer must already be gone."
+        },
+        {
+          "id": "f7",
+          "title": "Wings",
+          "author": "codex",
+          "date": "2026-12-07",
+          "parent": null,
+          "group": "Concept frames",
+          "status": "chosen",
+          "image": "media/straight-nail/studies/f7.jpg",
+          "source": "projects/straight-nail/references/images/frame-07-wings.png",
+          "note": "Final layout: the straight nail as stem of symmetric wings. No hammer icon; the orange lines become the wings' inner edges."
+        }
+      ]
+    },
+    {
       "id": "visitor",
       "title": "A thought is a visitor",
       "statement": "A thought can come and knock, but it rules the house only when you hand it the key.",
