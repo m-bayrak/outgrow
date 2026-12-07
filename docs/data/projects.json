@@ -804,7 +804,21 @@
         "height": 1920,
         "fps": 60
       },
-      "versions": [],
+      "versions": [
+        {
+          "id": "01",
+          "title": "First film",
+          "author": "claude",
+          "date": "2026-12-07",
+          "parent": null,
+          "duration": 27,
+          "video": "media/straight-nail/01-claude-straight-nail.mp4",
+          "poster": "media/straight-nail/01-claude-straight-nail.jpg",
+          "source": "projects/straight-nail/src/claude",
+          "commit": "ca9293b",
+          "summary": "The spark draws the standard model: three nails under a hammer. Two bow; the straight one takes the hit and turns it into light. The camera dives into the nail, the drop breaks through, and the nail becomes the stem of wings. Ends on \"Don't bend. Draw your own picture.\", written by the spark. No sound."
+        }
+      ],
       "studies": [
         {
           "id": "f1a",
