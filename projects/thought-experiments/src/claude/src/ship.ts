@@ -7,7 +7,7 @@ import { type Vec, TAU, hash01, lerp } from "./math";
 
 export const PLANKS = 20; // index 0 is the keel, PLANKS - 1 the deck
 export const SAILS = 22;
-export const JIBS = 12;
+export const JIBS = 18;
 const L = 670;
 const SAMPLES = 64;
 
@@ -24,8 +24,14 @@ export type Pose = {
   jib: number; // 0 … 1: the new fore sail unfolds
 };
 
-export type Kind = "plank" | "edge" | "curl" | "mast" | "yard" | "sail" | "jib";
-export type Line = { kind: Kind; idx: number; pts: Vec[] };
+export type Kind = "plank" | "edge" | "curl" | "mast" | "yard" | "sail" | "jib" | "rig" | "knot";
+export type Line = { kind: Kind; idx: number; pts: Vec[]; thin?: boolean };
+
+const ring = (c: Vec, r: number): Vec[] =>
+  Array.from({ length: 17 }, (_, i) => ({
+    x: c.x + r * Math.cos((TAU * i) / 16),
+    y: c.y + r * Math.sin((TAU * i) / 16),
+  }));
 
 /** Smooth 1-D noise in about [-1, 1]. */
 const wobble = (x: number, seed: number) => {
@@ -149,20 +155,38 @@ export const shipLines = (p: Pose): Line[] => {
   for (let j = 0; j < SAILS; j++)
     out.push({ kind: "sail", idx: j, pts: sail(j / (SAILS - 1), 48).map(W) });
 
-  // The jib: unfolds at the bow out of a single stay.
+  // The jib: a cloth fan hung from the main sail's leech, its lines gathered
+  // at the bow. It unfolds downward from the head, out of a single stay.
   if (p.jib > 0.01) {
-    // Its own triangle between the main sail's leech and the bow.
-    const head = { x: mastX + 0.43 * L, y: lerp(mastTop, mastBase, 0.36) };
-    const tack = { x: B.x - 6, y: B.y - 8 };
-    const clew = { x: mastX + 0.41 * L, y: deck(0.33) - 14 };
+    const leech = sail(1, 48);
+    const head = leech[19];
+    const tack = { x: B.x - 4, y: B.y - 6 };
+    const clew = leech[leech.length - 1];
+    const open = p.jib;
+    /** A point on the main sail's leech below the head, s in [0, 1]. */
+    const onLeech = (s: number) => {
+      const f = 19 + s * (leech.length - 1 - 19);
+      const i = Math.min(leech.length - 2, Math.floor(f));
+      return { x: lerp(leech[i].x, leech[i + 1].x, f - i), y: lerp(leech[i].y, leech[i + 1].y, f - i) };
+    };
     for (let j = 0; j < JIBS; j++) {
-      const f = (j / (JIBS - 1)) * p.jib;
-      const foot = { x: lerp(tack.x, clew.x, f), y: lerp(tack.y, clew.y, f) };
-      const mid = {
-        x: (head.x + foot.x) / 2 + 8 + 30 * f * (1 - f),
-        y: (head.y + foot.y) / 2,
-      };
-      out.push({ kind: "jib", idx: j, pts: quad(head, mid, foot, 32).map(W) });
+      const s = (j / (JIBS - 1)) * open;
+      const e = onLeech(s);
+      const dx = tack.x - e.x;
+      const dy = tack.y - e.y;
+      const len = Math.hypot(dx, dy);
+      // Belly away from the hull: strong for the long upper lines, slight below.
+      const belly = len * lerp(0.16, 0.05, s);
+      const c = { x: (e.x + tack.x) / 2 + (dy / len) * belly, y: (e.y + tack.y) / 2 - (dx / len) * belly };
+      out.push({ kind: "jib", idx: j, pts: quad(e, c, tack, 40).map(W) });
+    }
+    // Fine rigging: a knot where it hangs from the main sail, a sheet from
+    // the clew down to the deck, a lashing at the bow.
+    out.push({ kind: "knot", idx: 0, thin: true, pts: ring(W(head), 3.2 * p.scale) });
+    if (open > 0.6) {
+      const deckPt = { x: clew.x + 30, y: deck(0.42) - 2 };
+      out.push({ kind: "rig", idx: 0, thin: true, pts: [clew, deckPt].map(W) });
+      out.push({ kind: "knot", idx: 1, thin: true, pts: ring(W(tack), 3.2 * p.scale) });
     }
   }
   return out;

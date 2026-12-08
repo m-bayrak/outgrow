@@ -29,7 +29,11 @@ const tint = (h: number) => {
 };
 
 /** A line split into runs of equal quantised heat, each drawn in its tint. */
-const Lit: React.FC<{ pts: Vec[]; heat: number[] }> = ({ pts, heat }) => {
+const Lit: React.FC<{ pts: Vec[]; heat: number[]; width?: number }> = ({
+  pts,
+  heat,
+  width = STROKE,
+}) => {
   const runs: { from: number; to: number; level: number }[] = [];
   for (let i = 1; i < pts.length; i++) {
     const level = Math.round(clamp((heat[i - 1] + heat[i]) / 2) * 8);
@@ -40,7 +44,7 @@ const Lit: React.FC<{ pts: Vec[]; heat: number[] }> = ({ pts, heat }) => {
   return (
     <>
       {runs.map((r, k) => (
-        <path key={k} d={path(pts.slice(r.from, r.to + 1))} stroke={tint(r.level / 8)} {...line} />
+        <path key={k} d={path(pts.slice(r.from, r.to + 1))} stroke={tint(r.level / 8)} {...line} strokeWidth={width} />
       ))}
     </>
   );
@@ -176,7 +180,12 @@ const Stage: React.FC<{ s: Scene }> = ({ s }) => {
           <Sea t={s.t} />
           <path d={path(outline) + "Z"} fill="#000" />
           {lines.map((l, k) => (
-            <Lit key={k} pts={l.pts} heat={l.pts.map((q) => s.heat(l.kind, l.idx, q))} />
+            <Lit
+              key={k}
+              pts={l.pts}
+              heat={l.pts.map((q) => s.heat(l.kind, l.idx, q))}
+              width={l.thin ? 1.3 : STROKE}
+            />
           ))}
           {s.flare > 0.02 ? (
             <path
