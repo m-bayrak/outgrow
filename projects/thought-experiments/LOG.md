@@ -7,3 +7,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Series script `SCRIPT.md` and four ideas in `ideas/`: Ship of Theseus (first), Plato's Cave, Sisyphus, Buridan's Donkey; each with frame-0 hook, beats with timings and three final-words options. Sorites heap left in the backlog.
 - No code, no renders. `docs/data/projects.json` not rebuilt (no versions yet).
 - Open: the owner picks the idea and final words for the stills stage.
+- Owner chose Ship of Theseus with "Every plank **changed**. / The thread didn't." (BRIEF decision, idea status in progress). Next: stills, after the owner's go-ahead.

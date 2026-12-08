@@ -1,7 +1,7 @@
 ---
 date: 2026-12-08
 author: claude
-status: proposed
+status: in progress
 ---
 
 # Ship of Theseus
@@ -14,4 +14,4 @@ status: proposed
 - Final words options: "Every plank **changed**. / The thread didn't." (recommended) · "Not the same ship. / The same soul." · "**Change** every plank. / **Keep** the thread."
 - Full beats with timings: [`SCRIPT.md`](../SCRIPT.md#1-ship-of-theseus).
 
-**Next.** Owner picks the final words; then 6–9 stills.
+**Next.** Chosen by the owner (2026-12-08) with final words option 1, "Every plank **changed**. / The thread didn't." Next: 6–9 stills.

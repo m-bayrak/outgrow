@@ -47,3 +47,4 @@ Newest last. Add a row when a direction is settled with the owner.
 | 2026-12-08 | Start a series of shorts on classic philosophical ideas, the Ship of Theseus first. | Recognisable names as hooks after weak first-second retention; the Ship of Theseus is closest to the channel's theme (identity, growth). |
 | 2026-12-08 | Own words and stories only; take nothing from the long philosophy video but the observation that a known name hooks. | Public repo and channel; the ideas are public domain, their presentations are not. |
 | 2026-12-08 | 10–15 s per short, name and question on screen at frame 0, no call-to-action. | The *Opening and ending* rules in `STYLE.md`; one idea, one answer. |
+| 2026-12-08 | First short: Ship of Theseus, final words "Every plank **changed**. / The thread didn't." ("changed" in orange). | Owner's choice; the second line is the channel's name. |
