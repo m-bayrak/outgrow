@@ -2,8 +2,11 @@
 
 ## Images
 
+Concept frames generated in ChatGPT/Codex by the owner from [`prompts/2026-12-08-ship-of-theseus-concept-frames.md`](../prompts/2026-12-08-ship-of-theseus-concept-frames.md) (941 × 1672; scale ×1.148 to 1080 × 1920).
+
 | File | What to take from it |
 | --- | --- |
+| [`frame-01-hook.png`](./images/frame-01-hook.png) | Ship of Theseus, frame 0. Take the layout (hook text 8–24 %, ship 28–68 %, sea to ~76 %, bottom clear), the hull as stacked lines and the sail as a fanned contour family. Fix in code: soul inside the hull above the waterline, not on the sea; worn wobble visible on the old planks (here they are almost straight, apart from two glitches); mast and yard as line bundles; no railing; question lines smaller than the name. |
 
 ## External references (not stored)
 
