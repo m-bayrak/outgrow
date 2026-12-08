@@ -7,7 +7,7 @@ used_for: []
 
 # Ship of Theseus — concept frame prompts
 
-Three layout targets for the stills stage (frame 0, breakthrough, final). Written by Claude for the owner to run in ChatGPT; add the study ids to `used_for` once the images are chosen. Run the shared style block with every frame. Frame 1 was generated from this text; frames 2 and 3 were rewritten on 2026-12-08, before generation, when the climax changed from wings to a grown ship; frame 3 also gained the jib on the same day.
+Three layout targets for the stills stage (frame 0, breakthrough, final). Written by Claude for the owner to run in ChatGPT; add the study ids to `used_for` once the images are chosen. Run the shared style block with every frame. Frame 1 was generated from this text; frames 2 and 3 were rewritten on 2026-12-08, before generation, when the climax changed from wings to a grown ship; frame 3 also gained the jib on the same day. The visible thread (replacing the wake) was decided after frame 3 was generated and lives only in `SCRIPT.md`.
 
 ## Prompt
 

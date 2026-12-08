@@ -14,3 +14,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Ship of Theseus climax changed with the owner: the renewed ship grows instead of opening into wings (`SCRIPT.md`, BRIEF decision, idea file); prompts for concept frames 2 and 3 rewritten.
 - Concept frame 2 (breakthrough, the ship grows): `references/images/frame-02-growth.png`, row in `REFERENCES.md`.
 - Growth rules for Ship of Theseus agreed (smaller ship at frame 0, camera still while it grows, unchanged bow/sail/rhythm, new jib at the bow): `SCRIPT.md`, BRIEF decision; frame 3 prompt now includes the jib.
+- Concept frame 3 (final): `references/images/frame-03-final.png`. Visible thread agreed: orange stitches through every renewed plank join into one line to the soul and flare with "The thread didn't."; no wake (`SCRIPT.md`, BRIEF decision). All three concept frames in; next: coded stills on the owner's go-ahead.
