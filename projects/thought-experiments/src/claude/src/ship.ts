@@ -123,7 +123,7 @@ export const shipLines = (p: Pose): Line[] => {
       ].map(W),
     });
   const yardY = mastTop + 34;
-  const yardR = 0.3 * L;
+  const yardR = 0.27 * L;
   for (let m = -1; m <= 1; m++)
     out.push({
       kind: "yard",
@@ -136,10 +136,10 @@ export const shipLines = (p: Pose): Line[] => {
 
   // The main sail: a fan from the luff (on the mast) to the bellied leech.
   const footY = deck(-0.08) - 22;
-  const bulge = 0.26 * L * (1 - 0.75 * p.taut);
+  const bulge = 0.19 * L * (1 - 0.75 * p.taut);
   const sail = (j: number, n: number) => {
     const T = { x: mastX + 6 + j * yardR, y: yardY + 6 };
-    const Bt = { x: mastX + 6 + j * 0.4 * L, y: footY - j * 10 };
+    const Bt = { x: mastX + 6 + j * 0.31 * L, y: footY - j * 10 };
     const C = {
       x: (T.x + Bt.x) / 2 + bulge * j ** 1.1,
       y: (T.y + Bt.y) / 2 + 20 * j,
@@ -151,14 +151,15 @@ export const shipLines = (p: Pose): Line[] => {
 
   // The jib: unfolds at the bow out of a single stay.
   if (p.jib > 0.01) {
-    const head = sail(1, 48)[17];
+    // Its own triangle between the main sail's leech and the bow.
+    const head = { x: mastX + 0.43 * L, y: lerp(mastTop, mastBase, 0.36) };
     const tack = { x: B.x - 6, y: B.y - 8 };
-    const clew = { x: 0.34 * L, y: deck(0.68) - 12 };
+    const clew = { x: mastX + 0.41 * L, y: deck(0.33) - 14 };
     for (let j = 0; j < JIBS; j++) {
       const f = (j / (JIBS - 1)) * p.jib;
       const foot = { x: lerp(tack.x, clew.x, f), y: lerp(tack.y, clew.y, f) };
       const mid = {
-        x: (head.x + foot.x) / 2 + 14 * (1 - f),
+        x: (head.x + foot.x) / 2 + 8 + 30 * f * (1 - f),
         y: (head.y + foot.y) / 2,
       };
       out.push({ kind: "jib", idx: j, pts: quad(head, mid, foot, 32).map(W) });
