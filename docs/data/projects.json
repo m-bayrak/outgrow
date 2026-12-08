@@ -928,6 +928,53 @@
       ]
     },
     {
+      "id": "thought-experiments",
+      "title": "Thought Experiments",
+      "statement": "Old questions of philosophy, each answered in one short by the thread within.",
+      "format": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "versions": [
+        {
+          "id": "01",
+          "title": "Ship of Theseus",
+          "author": "claude",
+          "date": "2026-12-08",
+          "parent": null,
+          "duration": 13,
+          "video": "media/thought-experiments/01-claude-ship-of-theseus.mp4",
+          "poster": "media/thought-experiments/01-claude-ship-of-theseus.jpg",
+          "source": "projects/thought-experiments/src/claude",
+          "commit": "17a7cc7",
+          "summary": "Frame 0: \"SHIP OF THESEUS\" over a ship of worn contour lines; the soul is already striking the keel. Plank by plank it renews the hull, leaving an orange thread; the lines pull taut, orange floods, and the ship grows, gaining a jib and a stern railing. A beat of doubt, then the ship rocks in its old rhythm. Ends on \"Every plank changed. The thread didn't.\" No sound.",
+          "master": {
+            "url": "https://github.com/m-bayrak/outgrow/releases/download/thought-experiments-01/thought-experiments-01-claude-ship-of-theseus-master.mp4",
+            "size": 8660542
+          }
+        },
+        {
+          "id": "02",
+          "title": "With sound",
+          "author": "claude",
+          "date": "2026-12-08",
+          "parent": "01",
+          "duration": 13,
+          "video": "media/thought-experiments/02-claude-with-sound.mp4",
+          "poster": "media/thought-experiments/02-claude-with-sound.jpg",
+          "source": "projects/thought-experiments/src/claude",
+          "commit": "ae26172",
+          "summary": "Version 01 with synthesized sound effects, all in D: a sea wash; hull creaks in the ship's rhythm (two short, one long) that fall silent in the doubt and return, with a kalimba, at the recognition; a knock and a climbing kalimba note for each plank; crackle and rising glass for the breakthrough; cloth and wooden ticks as the ship grows; a bell for the last words.",
+          "master": {
+            "url": "https://github.com/m-bayrak/outgrow/releases/download/thought-experiments-02/thought-experiments-02-claude-with-sound-master.mp4",
+            "size": 9190353
+          }
+        }
+      ],
+      "studies": []
+    },
+    {
       "id": "visitor",
       "title": "A thought is a visitor",
       "statement": "A thought can come and knock, but it rules the house only when you hand it the key.",

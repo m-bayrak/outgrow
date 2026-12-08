@@ -1,0 +1,56 @@
+# Thought Experiments — brief
+
+## Core statement
+
+**Old questions of philosophy, each answered in one short by the thread within.**
+
+A series of YouTube Shorts for The Thread Within. Each short takes one classic, public-domain philosophical idea (a thought experiment, a myth, a paradox), puts its recognisable name and question on screen at frame 0 as the hook, tells it as our own visual story with white lines and the orange soul, and ends on our own answer in big words. Working statement; tune it with the owner.
+
+## Why this series
+
+The first shorts lost most viewers in the first second. A recognisable name ("Ship of Theseus", "Plato's cave") is a hook people already have a reason to stop for; the observation came from a popular long philosophy video (see `references/REFERENCES.md`). We take only that observation: the stories, wording and answers are ours.
+
+## Story (every short)
+
+1. **Hook, frame 0.** The idea's name in big Inter Tight 800, its question smaller below it, in the top third. The scene is already built and in motion; the soul is mid-action. The text holds ~2 s, then the soul's next strike knocks it out of frame.
+2. **Metaphor, ~2.5–10 s.** The idea as a visual story: contour families and the soul, a new event every ~1 s, strikes accelerating.
+3. **Answer, ~10 s.** Our final words land through the soul's motion, verbs in orange. Hold 2–3 s, then cut so the short loops. No call-to-action; the question for viewers goes in the pinned comment.
+
+The full script of the first ideas is in [`SCRIPT.md`](./SCRIPT.md); one file per idea in [`ideas/`](./ideas/).
+
+## Art direction
+
+Follows [`STYLE.md`](../../STYLE.md), including *Opening and ending*. Specific to this series:
+
+- **Length:** 10–15 s (about 13 s), shorter than the usual 12–20 s, because each short carries one idea and one answer.
+- **Text at frame 0:** the hook is on screen from the first frame instead of arriving through the soul's motion. It leaves through motion (knocked off by a wave). The idea's name is white; the question is white; no orange in the hook, so the first orange the eye meets is the soul.
+- **Safe zones:** hook text in about 8–30 % of the height, final words in about 55–75 %, nothing important in the bottom ~25 %.
+- **Sound:** soft synthesized ASMR effects as in Straight Nail 02, if the owner wants it; the film works muted.
+- **Content:** only public-domain ideas, told in our own words. No text, structure or visuals taken from other videos about them. Quotes from modern authors (e.g. Camus on Sisyphus) are not used on screen.
+
+## Beats
+
+| Time | Beat |
+| --- | --- |
+| 0 s | Hook: name + question, scene already moving, soul mid-action |
+| 0–2.5 s | First event lands; hook text knocked off |
+| 2.5–10 s | Visual metaphor, accelerating |
+| ~10 s | Final words land |
+| 10–13 s | Hold, then cut |
+
+## Decisions
+
+Newest last. Add a row when a direction is settled with the owner.
+
+| Date | Decision | Why |
+| --- | --- | --- |
+| 2026-12-08 | Start a series of shorts on classic philosophical ideas, the Ship of Theseus first. | Recognisable names as hooks after weak first-second retention; the Ship of Theseus is closest to the channel's theme (identity, growth). |
+| 2026-12-08 | Own words and stories only; take nothing from the long philosophy video but the observation that a known name hooks. | Public repo and channel; the ideas are public domain, their presentations are not. |
+| 2026-12-08 | 10–15 s per short, name and question on screen at frame 0, no call-to-action. | The *Opening and ending* rules in `STYLE.md`; one idea, one answer. |
+| 2026-12-08 | First short: Ship of Theseus, final words "Every plank **changed**. / The thread didn't." ("changed" in orange). | Owner's choice; the second line is the channel's name. |
+| 2026-12-08 | Ship of Theseus beats revised: worn wavy planks renewed into smooth taut lines on each strike; a "two short, one long" rocking rhythm repeated after the transformation; a beat of doubt before recognition; lines pulled taut before the breakthrough. Hook and final words unchanged. | Owner's review of outside suggestions: bending alone shows a change of form, not a replaced plank; the shared rhythm shows continuity. A slight wobble on old lines is still a smooth, unbroken curve, so it stays within `STYLE.md`. |
+| 2026-12-08 | Ship of Theseus climax: the renewed ship grows (longer hull, taller mast, wide sail) instead of opening into wings. | Owner's choice. It answers the question about the same ship directly ("the same, and grown"), and avoids a third wings ending after Outgrow and Straight Nail. |
+| 2026-12-08 | Ship of Theseus growth: smaller ship at frame 0 (~60–65 % width), camera still during the growth, bow, sail shape and rhythm unchanged, plus a small jib that unfolds at the bow. | Concept frames 1 and 2 showed the ship already full-width, so the growth read as a zoom; the jib shows the ship gained something, not only scale. Owner's choice. |
+| 2026-12-08 | Ship of Theseus: the thread is visible, one orange line stitched through every renewed plank to the soul, flaring when "The thread didn't." lands; no orange wake. | The owner asked whether viewers understand that the soul is what stays; without an image the word "thread" points at nothing. |
+| 2026-12-08 | The grown ship also gains a stern railing that rises out of the deck. | Owner's choice after the stills: a second visible gain, and the grown ship looks finished (as in concept frame 3). |
+| 2026-12-08 | The whole series, Ship of Theseus included, lives in this one project. Codex's parallel `ship-of-theseus` project (branch `codex/theseus-publication-notes`) is not merged: its publication plan moved to `ideas/2026-12-08-ship-of-theseus-publication.md`, its early direction kept as `ideas/2026-12-08-codex-ship-of-theseus-early-notes.md`. | Owner's choice: one short, one project; nothing of Codex's work lost. |
