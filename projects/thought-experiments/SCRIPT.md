@@ -27,7 +27,7 @@ Replace every plank.
 Is it still the same ship?
 ```
 
-**Our angle.** A ship is a family of white contour lines: hull as ~24 stacked curves, a mast, a sail. The planks are lines. Old planks are worn: each line carries a slight, uneven wobble (still a smooth curve). When the soul strikes a plank, orange runs along it and the line comes out smooth and taut: a new plank. The line never breaks, but the viewer sees it replaced. The ship has its own motion, a rocking rhythm of **two short, one long**; after every plank is new and the hull has opened into wings, the wings beat in the same rhythm. That repeated rhythm is the proof that it is still the same ship. Identity is the thread within, not the material.
+**Our angle.** A ship is a family of white contour lines: hull as ~24 stacked curves, a mast, a sail. The planks are lines. Old planks are worn: each line carries a slight, uneven wobble (still a smooth curve). When the soul strikes a plank, orange runs along it and the line comes out smooth and taut: a new plank. The line never breaks, but the viewer sees it replaced. The ship has its own motion, a rocking rhythm of **two short, one long**. When every plank is new, the ship does not turn into something else: it grows (longer hull, taller mast, a sail that unfurls across the frame) and still rocks in the same rhythm. That repeated rhythm is the proof that it is still the same ship, and the growth is our answer: renewal is how it grows. Identity is the thread within, not the material.
 
 **Beats** (revised with the owner on 2026-12-08)
 
@@ -35,11 +35,11 @@ Is it still the same ship?
 | --- | --- | --- |
 | 0 s | The ship is already mid-rock (two short, one long) on a swell of horizontal wave lines; hull lines worn and wavy. The lowest plank is already flashing orange and turning smooth and taut. | At the heart of the hull, mid-strike on the lowest plank. |
 | 0–2.5 s | The hull shudders: its lines tremble, part slightly and regather. The wave knocks the hook text off. | Pulls back, gathers, strikes the next plank. |
-| 2.5–6 s | Plank after plank renewed (orange runs along it, wobble gone); each new plank also tilts a little more, so the change accumulates instead of repeating. Strikes accelerate (≈1 s, 0.7 s, 0.5 s…). The rocking rhythm continues underneath. | Strikes faster; after each hit it sits a little higher, toward where the wings will be. |
-| 6–7 s | Anticipation: all lines pull taut, almost straight, like strings. Breakthrough: orange floods every line and drains back; the hull opens into wings, the same lines, none broken. The sea lines stay below. | Rises with the release. |
-| 7–8 s | The wings hang still and open; nothing of the ship's shape is left. | Doubt: it hangs alone in the middle, does not recognise the form, dims and shrinks. |
-| 8–10 s | Recognition: the wings beat two short, one long, and catch the soul. Camera pulls back and levels out: wings above the sea, a thin clean orange trace. | Brightens back to full size at the centre of the wings. |
-| 10–13 s | **Every plank `changed`. / The thread didn't.** in the lower half; hold, hard cut. | A soft last pulse as the words land. |
+| 2.5–6 s | Plank after plank renewed (orange runs along it, wobble gone); each new plank also tilts a little more, so the change accumulates instead of repeating. Strikes accelerate (≈1 s, 0.7 s, 0.5 s…). The rocking rhythm continues underneath. | Strikes faster; after each hit it sits a little higher, as if lifting the hull from inside. |
+| 6–7 s | Anticipation: all lines pull taut, almost straight, like strings. Breakthrough: orange floods every line and drains back; the ship grows: the hull stretches longer and deeper, the mast rises, the sail unfurls wide. The same lines, none broken. | Pushed upward by the release. |
+| 7–8 s | The grown ship stands still on a flat sea; it looks like a different, bigger ship. | Doubt: small in the large new hull, it does not recognise the ship, dims and shrinks. |
+| 8–10 s | Recognition: the ship rocks two short, one long, as it did at frame 0, and sails on. Camera pulls back and levels out: the full grown ship, a thin clean orange wake on the water. | Brightens back to full size at the heart of the hull. |
+| 10–13 s | **Every plank `changed`. / The thread didn't.** in the lower half; hold, hard cut. | A soft last pulse in time with the rocking as the words land. |
 
 **Final words** (chosen by the owner on 2026-12-08)
 
@@ -47,7 +47,7 @@ Is it still the same ship?
 
 Set aside: "Not the same ship. / The same soul.", "`Change` every plank. / `Keep` the thread.", "Every line bent. / None broke." (true to our style, but it does not answer the question about planks).
 
-**Considered and not taken:** a new hook without the name ("Still you?"), because the series hooks on the recognisable name; an ending in questions ("What changed? / What stayed?"), because the series ends on our answer; two ships from old and new planks (the real paradox, but it needs broken, replaceable lines; possible later episode); a half-second of silence before the words (decide at the sound stage).
+**Considered and not taken:** a new hook without the name ("Still you?"), because the series hooks on the recognisable name; an ending in questions ("What changed? / What stayed?"), because the series ends on our answer; two ships from old and new planks (the real paradox, but it needs broken, replaceable lines; possible later episode); the hull opening into wings (dropped on 2026-12-08: it answers a wider question than "the same ship?", and the last two films already ended in wings); a half-second of silence before the words (decide at the sound stage).
 
 ---
 
