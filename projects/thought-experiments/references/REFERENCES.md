@@ -7,6 +7,7 @@ Concept frames generated in ChatGPT/Codex by the owner from [`prompts/2026-12-08
 | File | What to take from it |
 | --- | --- |
 | [`frame-01-hook.png`](./images/frame-01-hook.png) | Ship of Theseus, frame 0. Take the layout (hook text 8–24 %, ship 28–68 %, sea to ~76 %, bottom clear), the hull as stacked lines and the sail as a fanned contour family. Fix in code: soul inside the hull above the waterline, not on the sea; worn wobble visible on the old planks (here they are almost straight, apart from two glitches); mast and yard as line bundles; no railing; question lines smaller than the name. |
+| [`frame-02-growth.png`](./images/frame-02-growth.png) | Ship of Theseus, breakthrough (6–7 s). Take the orange flood running from the soul through hull, mast and sail and fading to white at the edges, the soul inside the hull above the waterline, and the scale of the grown ship. Fix in code: leave ~8 % margin at the sides (here the hull nearly touches both edges); soul a round point, not an eye shape; hull lines pulled visibly tauter; mast and yard as line bundles; no railing; remove the dark smudges in the sail. |
 
 ## External references (not stored)
 
