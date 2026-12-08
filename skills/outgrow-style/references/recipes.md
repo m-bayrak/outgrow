@@ -76,10 +76,10 @@ Render: one SVG path per line (`M…L…Z`), stroke 2.4 px, white. Orange overla
 
 ## 7. Pacing
 
-- 12–20 s for shorts. Hook in the first second (already moving, first wave at ~0.3 s).
+- 12–20 s for shorts. Frame 0 is already action on a built scene (no lines sliding in); first wave at ~0.3 s.
 - Strikes accelerate (≈1.1 s, then 1.1 s, then 1.1 s with a bigger one), each with anticipation → strike → overshoot → settle.
 - Something new every ≤ 1 s; if a stretch only "returns to the centre", add an event (a rebound strike filled Outgrow's gap at ~4 s).
-- Hold the final read ≥ 1 s, but keep it breathing.
+- Hold the final read 2–3 s, keep it breathing, then cut: the film ends within 3 s of its last word, no call-to-action screen.
 
 ## 8. Project setup
 
