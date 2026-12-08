@@ -9,3 +9,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Open: the owner picks the idea and final words for the stills stage.
 - Owner chose Ship of Theseus with "Every plank **changed**. / The thread didn't." (BRIEF decision, idea status in progress). Next: stills, after the owner's go-ahead.
 - Ship of Theseus beats revised with the owner (`SCRIPT.md`, BRIEF decision, idea file): plank renewal (worn wavy → smooth taut), shared "two short, one long" rhythm of ship and wings, a beat of doubt, taut lines before the breakthrough. Next: concept-frame prompts for GPT or coded stills, on the owner's go-ahead.
+- Concept-frame prompts for ChatGPT (frame 0, breakthrough, final): `prompts/2026-12-08-ship-of-theseus-concept-frames.md`; `used_for` to be filled once images are chosen.
