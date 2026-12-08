@@ -173,7 +173,20 @@ export const scene = (t: number): Scene => {
     heat,
     cam: {
       dy: keyed([{ t: T.pan, v: 0 }, { t: T.pan + 1.5, v: -200 }], t),
-      zoom: 1 + 0.025 * Math.exp(-5 * Math.max(0, t - T.flood)) * (t >= T.flood ? 1 : 0),
+      // Push in while the planks are renewed, hold still while the ship
+      // grows, pull back with the pan. Each strike nudges; the flood punches.
+      zoom:
+        keyed(
+          [
+            { t: 2.6, v: 1 },
+            { t: T.taut, v: 1.16 },
+            { t: T.pan, v: 1.16 },
+            { t: T.pan + 1.5, v: 1 },
+          ],
+          t,
+        ) +
+        STRIKES.reduce((z, s) => z + (t >= s ? 0.008 * Math.exp(-9 * (t - s)) : 0), 0) +
+        0.025 * Math.exp(-5 * Math.max(0, t - T.flood)) * (t >= T.flood ? 1 : 0),
     },
     hook: [0, 1, 2].map((l) => inOutCubic(progress(t, 2.35 + 0.07 * l, 2.85 + 0.07 * l))),
     hookShake: dampedSettle(t - 2.3, 5, 7) * 7,
