@@ -13,3 +13,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Concept frame 1 (hook) from the owner: `references/images/frame-01-hook.png`, row in `REFERENCES.md` with fixes for code.
 - Ship of Theseus climax changed with the owner: the renewed ship grows instead of opening into wings (`SCRIPT.md`, BRIEF decision, idea file); prompts for concept frames 2 and 3 rewritten.
 - Concept frame 2 (breakthrough, the ship grows): `references/images/frame-02-growth.png`, row in `REFERENCES.md`.
+- Growth rules for Ship of Theseus agreed (smaller ship at frame 0, camera still while it grows, unchanged bow/sail/rhythm, new jib at the bow): `SCRIPT.md`, BRIEF decision; frame 3 prompt now includes the jib.

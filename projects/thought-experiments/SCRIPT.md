@@ -36,10 +36,17 @@ Is it still the same ship?
 | 0 s | The ship is already mid-rock (two short, one long) on a swell of horizontal wave lines; hull lines worn and wavy. The lowest plank is already flashing orange and turning smooth and taut. | At the heart of the hull, mid-strike on the lowest plank. |
 | 0–2.5 s | The hull shudders: its lines tremble, part slightly and regather. The wave knocks the hook text off. | Pulls back, gathers, strikes the next plank. |
 | 2.5–6 s | Plank after plank renewed (orange runs along it, wobble gone); each new plank also tilts a little more, so the change accumulates instead of repeating. Strikes accelerate (≈1 s, 0.7 s, 0.5 s…). The rocking rhythm continues underneath. | Strikes faster; after each hit it sits a little higher, as if lifting the hull from inside. |
-| 6–7 s | Anticipation: all lines pull taut, almost straight, like strings. Breakthrough: orange floods every line and drains back; the ship grows: the hull stretches longer and deeper, the mast rises, the sail unfurls wide. The same lines, none broken. | Pushed upward by the release. |
+| 6–7 s | Anticipation: all lines pull taut, almost straight, like strings. Breakthrough: orange floods every line and drains back; the ship grows: the hull stretches longer and deeper, the mast rises, the sail unfurls wide, and a small jib unfolds at the bow out of the same lines. The same lines, none broken. | Pushed upward by the release. |
 | 7–8 s | The grown ship stands still on a flat sea; it looks like a different, bigger ship. | Doubt: small in the large new hull, it does not recognise the ship, dims and shrinks. |
 | 8–10 s | Recognition: the ship rocks two short, one long, as it did at frame 0, and sails on. Camera pulls back and levels out: the full grown ship, a thin clean orange wake on the water. | Brightens back to full size at the heart of the hull. |
 | 10–13 s | **Every plank `changed`. / The thread didn't.** in the lower half; hold, hard cut. | A soft last pulse in time with the rocking as the words land. |
+
+**Making the growth read** (agreed with the owner on 2026-12-08, after concept frames 1 and 2)
+
+- At frame 0 the ship spans only ~60–65 % of the frame width, so it has room to grow; grown, it spans ~85 % with side margins.
+- The camera holds still during the growth (6–8 s): the sea lines and frame edges are the yardstick. The pull-back starts only at 8 s.
+- What does not change: the curl of the bow, the fanned shape of the sail, the rocking rhythm. Everything grows except the character.
+- One new part: a small jib (fore sail) unfolds at the bow from the same lines. The ship is the same and can do more.
 
 **Final words** (chosen by the owner on 2026-12-08)
 
