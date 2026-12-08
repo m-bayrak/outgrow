@@ -19,7 +19,11 @@
       "poster": "media/thought-experiments/01-claude-ship-of-theseus.jpg",
       "source": "projects/thought-experiments/src/claude",
       "commit": "17a7cc7",
-      "summary": "Frame 0: \"SHIP OF THESEUS\" over a ship of worn contour lines; the soul is already striking the keel. Plank by plank it renews the hull, leaving an orange thread; the lines pull taut, orange floods, and the ship grows, gaining a jib and a stern railing. A beat of doubt, then the ship rocks in its old rhythm. Ends on \"Every plank changed. The thread didn't.\" No sound."
+      "summary": "Frame 0: \"SHIP OF THESEUS\" over a ship of worn contour lines; the soul is already striking the keel. Plank by plank it renews the hull, leaving an orange thread; the lines pull taut, orange floods, and the ship grows, gaining a jib and a stern railing. A beat of doubt, then the ship rocks in its old rhythm. Ends on \"Every plank changed. The thread didn't.\" No sound.",
+      "master": {
+        "url": "https://github.com/m-bayrak/outgrow/releases/download/thought-experiments-01/thought-experiments-01-claude-ship-of-theseus-master.mp4",
+        "size": 8660542
+      }
     }
   ],
   "studies": []
