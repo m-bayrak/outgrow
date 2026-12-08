@@ -27,24 +27,27 @@ Replace every plank.
 Is it still the same ship?
 ```
 
-**Our angle.** A ship is a family of white contour lines: hull as ~24 stacked curves, a mast, a sail. The planks are lines. In our style a line never breaks and is never replaced, it only changes shape point by point. So the soul re-shapes the ship plank by plank, and what stays the same is not the wood but the orange soul at its heart. Identity is the thread within, not the material.
+**Our angle.** A ship is a family of white contour lines: hull as ~24 stacked curves, a mast, a sail. The planks are lines. Old planks are worn: each line carries a slight, uneven wobble (still a smooth curve). When the soul strikes a plank, orange runs along it and the line comes out smooth and taut: a new plank. The line never breaks, but the viewer sees it replaced. The ship has its own motion, a rocking rhythm of **two short, one long**; after every plank is new and the hull has opened into wings, the wings beat in the same rhythm. That repeated rhythm is the proof that it is still the same ship. Identity is the thread within, not the material.
 
-**Beats**
+**Beats** (revised with the owner on 2026-12-08)
 
 | Time | Lines | Soul |
 | --- | --- | --- |
-| 0 s | The ship already sails on a slow swell of horizontal wave lines; the hull rocks. One hull line is already flashing orange. | Sits at the heart of the hull, mid-strike: it has just hit the lowest plank from inside. |
-| 0–2.5 s | That plank recoils and bends into a new curve; a wave runs through the whole hull. | Pulls back, gathers, strikes the next plank. The hook text is knocked off by the second wave. |
-| 2.5–6 s | Plank after plank flashes orange and takes a new shape; strikes accelerate (≈1 s, 0.7 s, 0.5 s…). The hull lines start to lift and fan out. | Strikes faster, grows a little with each hit, short tail between strikes. |
-| 6–8.5 s | Breakthrough: orange floods through every line and drains back. The ship has become wings (or a bird in flight), the same 24 lines, none broken. The sea lines stay below. | Rises with the new form, which follows it upward (Release). |
-| 8.5–10 s | Camera pulls back and levels out: wings above the sea, a fine orange trace marks the path. | Settles at the centre of the wings, pulsing slowly. |
-| 10–13 s | Final words in the lower half, hold, cut. | One last pulse as the words land. |
+| 0 s | The ship is already mid-rock (two short, one long) on a swell of horizontal wave lines; hull lines worn and wavy. The lowest plank is already flashing orange and turning smooth and taut. | At the heart of the hull, mid-strike on the lowest plank. |
+| 0–2.5 s | The hull shudders: its lines tremble, part slightly and regather. The wave knocks the hook text off. | Pulls back, gathers, strikes the next plank. |
+| 2.5–6 s | Plank after plank renewed (orange runs along it, wobble gone); each new plank also tilts a little more, so the change accumulates instead of repeating. Strikes accelerate (≈1 s, 0.7 s, 0.5 s…). The rocking rhythm continues underneath. | Strikes faster; after each hit it sits a little higher, toward where the wings will be. |
+| 6–7 s | Anticipation: all lines pull taut, almost straight, like strings. Breakthrough: orange floods every line and drains back; the hull opens into wings, the same lines, none broken. The sea lines stay below. | Rises with the release. |
+| 7–8 s | The wings hang still and open; nothing of the ship's shape is left. | Doubt: it hangs alone in the middle, does not recognise the form, dims and shrinks. |
+| 8–10 s | Recognition: the wings beat two short, one long, and catch the soul. Camera pulls back and levels out: wings above the sea, a thin clean orange trace. | Brightens back to full size at the centre of the wings. |
+| 10–13 s | **Every plank `changed`. / The thread didn't.** in the lower half; hold, hard cut. | A soft last pulse as the words land. |
 
-**Final words (choose one)**
+**Final words** (chosen by the owner on 2026-12-08)
 
-1. **Every plank `changed`. / The thread didn't.** *(recommended: it is the channel's name in one line)*
-2. **Not the same ship. / The same soul.** (no verb; "soul" in orange instead)
-3. **`Change` every plank. / `Keep` the thread.**
+**Every plank `changed`. / The thread didn't.** ("changed" in orange.)
+
+Set aside: "Not the same ship. / The same soul.", "`Change` every plank. / `Keep` the thread.", "Every line bent. / None broke." (true to our style, but it does not answer the question about planks).
+
+**Considered and not taken:** a new hook without the name ("Still you?"), because the series hooks on the recognisable name; an ending in questions ("What changed? / What stayed?"), because the series ends on our answer; two ships from old and new planks (the real paradox, but it needs broken, replaceable lines; possible later episode); a half-second of silence before the words (decide at the sound stage).
 
 ---
 

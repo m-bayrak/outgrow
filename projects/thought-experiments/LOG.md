@@ -8,3 +8,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - No code, no renders. `docs/data/projects.json` not rebuilt (no versions yet).
 - Open: the owner picks the idea and final words for the stills stage.
 - Owner chose Ship of Theseus with "Every plank **changed**. / The thread didn't." (BRIEF decision, idea status in progress). Next: stills, after the owner's go-ahead.
+- Ship of Theseus beats revised with the owner (`SCRIPT.md`, BRIEF decision, idea file): plank renewal (worn wavy → smooth taut), shared "two short, one long" rhythm of ship and wings, a beat of doubt, taut lines before the breakthrough. Next: concept-frame prompts for GPT or coded stills, on the owner's go-ahead.
