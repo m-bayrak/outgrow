@@ -46,7 +46,8 @@ const wobble = (x: number, seed: number) => {
 
 const deck = (u: number) => -125 - 30 * Math.max(0, u) ** 2 + 8 * (1 - u * u);
 const kOf = (i: number) => 1 - i / (PLANKS - 1); // 0 at the deck, 1 at the keel
-const xl = (k: number) => (-L / 2) * (1 - 0.06 * k * k);
+// The stern: nearly upright, with a rounded top corner.
+const xl = (k: number) => (-L / 2) * (1 - 0.06 * k * k) + 16 * Math.max(0, 1 - k / 0.2) ** 2;
 const xr = (k: number) => (L / 2) * (1 - 0.32 * k ** 1.4);
 const rawY = (k: number, u: number) =>
   deck(u) + k * 175 - k * 70 * Math.abs(u) ** 3 * (u > 0 ? 1.3 : 0.6);
@@ -119,29 +120,55 @@ export const shipLines = (p: Pose): Line[] => {
   // The stern railing: a rounded rail on posts, rising out of the deck as
   // the ship grows.
   if (p.rail > 0.02) {
-    const h = 40 * p.rail;
-    const u0 = -0.965;
-    const u1 = -0.64;
+    const h = 46 * p.rail;
+    const u0 = -1;
+    const u1 = -0.62;
+    const tube = 8;
     const at = (u: number, dy: number) => {
       const q = plankLocal(p, PLANKS - 1, u);
       return { x: q.x, y: q.y - dy };
     };
-    const n = 24;
-    const top = Array.from({ length: n }, (_, j) => at(lerp(u0, u1, j / (n - 1)), h));
-    const bot = Array.from({ length: n }, (_, j) => at(lerp(u1, u0, j / (n - 1)), h - 6));
-    const cap = (a: Vec, b: Vec, out: number) =>
-      Array.from({ length: 7 }, (_, j) => {
-        const f = j / 6;
-        return { x: lerp(a.x, b.x, f) + out * Math.sin(Math.PI * f), y: lerp(a.y, b.y, f) };
+    // The rail sits a little higher at the stern and overhangs it.
+    const railAt = (f: number, dy: number) => {
+      const q = at(lerp(u0, u1, f), h + 6 * (1 - f) * p.rail - dy);
+      return { x: q.x - 8 * (1 - f) ** 3, y: q.y };
+    };
+    const n = 28;
+    const top = Array.from({ length: n }, (_, j) => railAt(j / (n - 1), 0));
+    const bot = Array.from({ length: n }, (_, j) => railAt(1 - j / (n - 1), tube));
+    const cap = (a: Vec, b: Vec, dir: number) => {
+      const c = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+      const r = Math.hypot(b.x - a.x, b.y - a.y) / 2;
+      const a0 = Math.atan2(a.y - c.y, a.x - c.x);
+      return Array.from({ length: 9 }, (_, j) => {
+        const ang = a0 + dir * Math.PI * (j / 8);
+        return { x: c.x + r * Math.cos(ang), y: c.y + r * Math.sin(ang) };
       });
+    };
     out.push({
       kind: "rail",
       idx: 0,
-      pts: [...top, ...cap(top[n - 1], bot[0], 3.5).slice(1), ...bot.slice(1), ...cap(bot[n - 1], top[0], -3.5).slice(1)].map(W),
+      pts: [
+        ...top,
+        ...cap(top[n - 1], bot[0], 1).slice(1),
+        ...bot.slice(1),
+        ...cap(bot[n - 1], top[0], 1).slice(1),
+      ].map(W),
     });
+    // Posts in pairs, closer together toward the stern.
     for (let k = 0; k < 6; k++) {
-      const u = lerp(u0 + 0.02, u1 - 0.02, k / 5);
-      out.push({ kind: "rail", idx: k + 1, pts: [at(u, 0), at(u, h - 6)].map(W) });
+      const f = 0.04 + 0.92 * (k / 5) ** 1.2;
+      const base = at(lerp(u0, u1, f), 0);
+      const topY = railAt(f, tube).y;
+      for (const d of [-1.8, 1.8])
+        out.push({
+          kind: "rail",
+          idx: 1 + k * 2 + (d > 0 ? 1 : 0),
+          pts: [
+            { x: base.x + d, y: base.y },
+            { x: base.x + d, y: topY },
+          ].map(W),
+        });
     }
   }
 

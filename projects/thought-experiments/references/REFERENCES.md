@@ -13,6 +13,7 @@ Concept frames generated in ChatGPT/Codex by the owner from [`prompts/2026-12-08
 | [`claude-stills-02-sheet.jpg`](./images/claude-stills-02-sheet.jpg) | Same eight key frames after the owner's note: the jib is its own triangle between the main sail's leech and the bow, as in `frame-03-final.png`; the main sail is a little narrower to make room. |
 | [`claude-stills-03-sheet.jpg`](./images/claude-stills-03-sheet.jpg) | The jib redone after the owner's note that it looked like a cheap plain triangle: a cloth fan hung from the main sail's leech (a knot at the head), its 18 bellied lines gathered at the bow (a knot at the tack), a fine sheet from the clew to the deck, as in `frame-03-final.png`. |
 | [`claude-stills-04-sheet.jpg`](./images/claude-stills-04-sheet.jpg) | Owner's addition: a stern railing (rounded rail on six posts) rises out of the deck as the ship grows, a second visible gain beside the jib. |
+| [`claude-stills-05-sheet.jpg`](./images/claude-stills-05-sheet.jpg) | Railing redone closer to `frame-03-final.png` after the owner's note that it was too plain: a thick rounded tube that sits higher at the stern and overhangs it, posts in pairs set closer toward the stern, and a rounded top corner on the stern. |
 
 ## External references (not stored)
 
