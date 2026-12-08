@@ -11,7 +11,7 @@ Vertical motion pieces made in code: black ground, white linework, one orange so
 | [Outgrow](./projects/outgrow/) | Growth sometimes requires stepping beyond the boundaries that have become too confining. | 01 Codex · 02 Claude, wings · 03 Claude, text ending |
 | [A thought is a visitor](./projects/visitor/) | A thought can come and knock, but it rules the house only when you hand it the key. | 01 Claude, first film; 02 Claude, with sound |
 | [Straight Nail](./projects/straight-nail/) | Staying straight under the hammer hurts, but the nail that does not bend is the one that can hold a picture of its own. | 01 Claude, first film; 02 Claude, with sound |
-| [Thought Experiments](./projects/thought-experiments/) | Old questions of philosophy, each answered in one short by the thread within. | — (brief and script) |
+| [Thought Experiments](./projects/thought-experiments/) | Old questions of philosophy, each answered in one short by the thread within. | 01 Claude, Ship of Theseus |
 
 Each project keeps its brief, references, ideas, a shared work log and one Remotion source per lineage under `projects/<project>/`. Every published step is a separate video in `docs/media/<project>/`, listed in the project's `project.json`.
 
