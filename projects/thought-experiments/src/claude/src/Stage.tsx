@@ -1,6 +1,6 @@
 import { loadFont } from "@remotion/google-fonts/InterTight";
 import { useEffect, useMemo, useState } from "react";
-import { AbsoluteFill, continueRender, delayRender, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Html5Audio, continueRender, delayRender, staticFile, useCurrentFrame } from "remotion";
 import { type Vec, TAU, clamp, lerp } from "./math";
 import { type Scene, FPS, scene } from "./scene";
 import { hullOutline, shipLines } from "./ship";
@@ -218,5 +218,11 @@ export const Theseus: React.FC = () => {
   useFont();
   const frame = useCurrentFrame();
   const s = useMemo(() => scene(frame / FPS), [frame]);
-  return <Stage s={s} />;
+  return (
+    <>
+      <Stage s={s} />
+      {/* Effects only, synthesized by audio/render.mjs from the same timeline. */}
+      <Html5Audio src={staticFile("theseus-sfx.wav")} />
+    </>
+  );
 };
