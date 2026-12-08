@@ -22,9 +22,10 @@ export type Pose = {
   tilt: number[]; // per plank tilt, px at the ends
   taut: number; // 0 … 1: lines pulled straight
   jib: number; // 0 … 1: the new fore sail unfolds
+  rail: number; // 0 … 1: the new stern railing rises
 };
 
-export type Kind = "plank" | "edge" | "curl" | "mast" | "yard" | "sail" | "jib" | "rig" | "knot";
+export type Kind = "plank" | "edge" | "curl" | "mast" | "yard" | "sail" | "jib" | "rig" | "knot" | "rail";
 export type Line = { kind: Kind; idx: number; pts: Vec[]; thin?: boolean };
 
 const ring = (c: Vec, r: number): Vec[] =>
@@ -113,6 +114,35 @@ export const shipLines = (p: Pose): Line[] => {
       { x: B.x + 6, y: B.y - 61 + o * 1.2 },
     ];
     out.push({ kind: "curl", idx: c, pts: quadChain(pts).map(W) });
+  }
+
+  // The stern railing: a rounded rail on posts, rising out of the deck as
+  // the ship grows.
+  if (p.rail > 0.02) {
+    const h = 40 * p.rail;
+    const u0 = -0.965;
+    const u1 = -0.64;
+    const at = (u: number, dy: number) => {
+      const q = plankLocal(p, PLANKS - 1, u);
+      return { x: q.x, y: q.y - dy };
+    };
+    const n = 24;
+    const top = Array.from({ length: n }, (_, j) => at(lerp(u0, u1, j / (n - 1)), h));
+    const bot = Array.from({ length: n }, (_, j) => at(lerp(u1, u0, j / (n - 1)), h - 6));
+    const cap = (a: Vec, b: Vec, out: number) =>
+      Array.from({ length: 7 }, (_, j) => {
+        const f = j / 6;
+        return { x: lerp(a.x, b.x, f) + out * Math.sin(Math.PI * f), y: lerp(a.y, b.y, f) };
+      });
+    out.push({
+      kind: "rail",
+      idx: 0,
+      pts: [...top, ...cap(top[n - 1], bot[0], 3.5).slice(1), ...bot.slice(1), ...cap(bot[n - 1], top[0], -3.5).slice(1)].map(W),
+    });
+    for (let k = 0; k < 6; k++) {
+      const u = lerp(u0 + 0.02, u1 - 0.02, k / 5);
+      out.push({ kind: "rail", idx: k + 1, pts: [at(u, 0), at(u, h - 6)].map(W) });
+    }
   }
 
   // Mast and yard as small bundles.

@@ -36,7 +36,7 @@ Is it still the same ship?
 | 0 s | The ship is already mid-rock (two short, one long) on a swell of horizontal wave lines; hull lines worn and wavy. The lowest plank is already flashing orange and turning smooth and taut. | At the heart of the hull, mid-strike on the lowest plank. |
 | 0–2.5 s | The hull shudders: its lines tremble, part slightly and regather. The wave knocks the hook text off. | Pulls back, gathers, strikes the next plank. |
 | 2.5–6 s | Plank after plank renewed (orange runs along it, wobble gone, and a short orange stitch stays where it was struck); each new plank also tilts a little more, so the change accumulates instead of repeating. Strikes accelerate (≈1 s, 0.7 s, 0.5 s…). The rocking rhythm continues underneath. | Strikes faster; after each hit it sits a little higher, as if lifting the hull from inside. |
-| 6–7 s | Anticipation: all lines pull taut, almost straight, like strings. Breakthrough: orange floods every line and drains back; the ship grows: the hull stretches longer and deeper, the mast rises, the sail unfurls wide, and a small jib unfolds at the bow out of the same lines. The same lines, none broken. | Pushed upward by the release. |
+| 6–7 s | Anticipation: all lines pull taut, almost straight, like strings. Breakthrough: orange floods every line and drains back; the ship grows: the hull stretches longer and deeper, the mast rises, the sail unfurls wide, a jib unfolds at the bow and a railing rises at the stern. The same lines, none broken. | Pushed upward by the release. |
 | 7–8 s | The grown ship stands still on a flat sea; it looks like a different, bigger ship. | Doubt: small in the large new hull, it does not recognise the ship, dims and shrinks. |
 | 8–10 s | Recognition: the ship rocks two short, one long, as it did at frame 0, and sails on. Camera pulls back and levels out: the full grown ship, the sea lines white. | Brightens back to full size at the heart of the hull. The stitches are now one continuous fine orange line through every plank, ending in the soul. |
 | 10–13 s | **Every plank `changed`. / The thread didn't.** in the lower half; as "The thread didn't." lands, the orange line through the hull flares once. Hold, hard cut. | A soft last pulse in time with the rocking as the words land. |
@@ -46,7 +46,7 @@ Is it still the same ship?
 - At frame 0 the ship spans only ~60–65 % of the frame width, so it has room to grow; grown, it spans ~85 % with side margins.
 - The camera holds still during the growth (6–8 s): the sea lines and frame edges are the yardstick. The pull-back starts only at 8 s.
 - What does not change: the curl of the bow, the fanned shape of the sail, the rocking rhythm. Everything grows except the character.
-- One new part: a small jib (fore sail) unfolds at the bow from the same lines. The ship is the same and can do more.
+- Two new parts: a jib (fore sail) unfolds at the bow, a cloth fan hung from the main sail's leech and gathered at the bow; and a railing (rounded rail on posts) rises at the stern. The ship is the same and can do more, and it looks finished.
 
 **The visible thread** (agreed with the owner on 2026-12-08)
 

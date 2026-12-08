@@ -101,6 +101,7 @@ export const scene = (t: number): Scene => {
     tilt,
     taut,
     jib: smooth(progress(t, T.flood + 0.3, T.grown + 0.1)),
+    rail: outBack(progress(t, T.flood + 0.45, T.grown + 0.15), 1.6),
   };
 
   // Stitches and the soul climbing from plank to plank.
