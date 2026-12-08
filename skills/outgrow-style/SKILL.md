@@ -40,6 +40,13 @@ Start from the reference implementation in [`assets/reference-src/`](assets/refe
 | Timing that never goes dead | Pacing |
 | Synthesized sound effects tied to the timeline (when a brief asks) | Sound — code in [`assets/reference-audio/`](assets/reference-audio/) |
 
+Two structural rules come from how the published shorts performed, and they shape the story beats before any code is written:
+
+- **Frame 0 is already action.** Do not open on lines sliding in or a scene assembling itself; start mid-movement on a built scene. If the story needs the drawing-in, show it later or as a fast flashback, never as the first two seconds.
+- **End within 3 s of the final words.** Hold the final read 2–3 s and cut so the short loops. No call-to-action screen or epilogue; the question for viewers lives in the pinned comment.
+
+When you propose beats or stills, say what frame 0 shows and when the last word lands relative to the end.
+
 Keep every frame a pure function of its frame number: no `Math.random`, no clock, no state carried between frames. Seeded hashes only. This is what makes Studio scrubbing, stills and renders agree.
 
 ## Checking your work

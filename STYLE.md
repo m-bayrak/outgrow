@@ -42,6 +42,13 @@ No blue, gold, grey fills or decorative colour, even when a reference uses them.
 - Change shape at the peak of a movement, where the eye cannot catch the cut; avoid slow linear morphs.
 - Hold the final read at least 1 s.
 
+## Opening and ending
+
+Learned from the first published shorts (YouTube Shorts, December 2026): viewers decide in the first second, and they leave as soon as the film reads as finished.
+
+- **Frame 0 is already action.** No build-up: lines do not slide in, the scene is not assembled on screen. Open mid-movement on a scene that is already there, with the protagonist doing something (the hammer already raised, the spark already striking).
+- **End within 3 s of the final words.** Hold the final read 2–3 s, then cut, so the platform loops straight back to the start. No call-to-action screen ("meaning in the comments", "follow for more") and no epilogue after the message; a question for viewers goes in the pinned comment, not in the film.
+
 ## Camera
 
 - The camera is attracted to the protagonist: it chases a smoothed average of its recent positions, never glued to it and never drifting on its own.
@@ -57,6 +64,6 @@ No blue, gold, grey fills or decorative colour, even when a reference uses them.
 
 ## Format
 
-- Vertical 1080 × 1920, 60 fps, 12–20 s for shorts. The first second must already move.
+- Vertical 1080 × 1920, 60 fps, 12–20 s for shorts. Frame 0 is already action and the film ends within 3 s of its final words (see *Opening and ending*).
 - No audio unless a brief asks for it. When there is sound (Outgrow 06 on): effects only, no music, synthesized in code and deterministic, every cue tied to a timeline event. Soft, close and tactile, like ASMR — fingertip knocks, fine crackle, breath and rustle, glass bells, kalimba, pencil on paper, drops — never heavy low hits or harsh noise. Master to about −14 LUFS with true peaks under −1 dBFS; the film must still work muted.
 - Every frame is a pure function of its frame number: no `Math.random`, no clock. Seeded hashes only.
