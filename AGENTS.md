@@ -17,6 +17,7 @@ This repository is a motion-graphics studio. Several AI agents (Codex, Claude, C
 AGENTS.md               rules for every agent (this file)
 CLAUDE.md               Claude-specific additions; imports this file
 STYLE.md                shared visual and motion language
+PUBLISHING.md           what posting results teach: post text, cover, timing
 README.md               front page for people
 inbox/                  fallback drop zone when you cannot tell where something belongs
 templates/              starting files for new projects and ideas
