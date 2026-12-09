@@ -99,3 +99,38 @@ The owner supplied iPhone and Android YouTube screenshots and an overlay of them
 | --- | --- |
 | [Cover triptych](./images/cover-directions-triptych.png) | Agent-generated concepts for version 06: iconic wings, elastic resistance, and released flight. Compare composition and headline; not exact animation frames. |
 | [Outgrow, orange GROW](./images/cover-outgrow-orange-grow.png) | First cover direction selected by owner; OUT white and GROW orange. Standalone vertical refinement. |
+
+## 2026-12-09: creative directions and tools (external, not stored)
+
+Links collected by the owner while looking for ways to make the pieces more inventive. Nothing is downloaded or committed. The pages were not opened during filing; each lesson is a starting hypothesis to check before use. Every tool must stay deterministic (same frame, same pixels) to be usable in Remotion.
+
+### Visual references
+
+| Source | What to take from it |
+| --- | --- |
+| [Pin on design](https://www.pinterest.com/pin/665758757461616790/) (external, not stored) | Composition and line ideas; review before a new study. |
+| [Edge — Net Zero](https://www.pinterest.com/pin/550213279488882579/) (external, not stored) | Graphic treatment for a possible poster or cover study. |
+| [wallpaper](https://www.pinterest.com/pin/895301600944082682/) (external, not stored) | Mood and palette reference only; our palette stays black, white and orange. |
+| [Pin on Meus Pins salvos](https://www.pinterest.com/pin/783767141445716140/) (external, not stored) | Pattern and contour vocabulary. |
+| [Circles](https://www.pinterest.com/pin/936396947549873322/) (external, not stored) | Concentric and radial forms; closest to the ring/shell language. |
+| [HOLLOWCORE](https://kevintngo.github.io/hollowcore/) and [Cinderwatch](https://kevintngo.github.io/cinderwatch/) by Kevin T. Ngo (external, not stored) | Painted textures generated as images, with all motion written in code. A possible contrast study, not a change to the clean-line style. |
+| [The business of boba · statechart art](https://kevintngo.github.io/statechart-art/) by Kevin T. Ngo (external, not stored) | Diagrams drawn by hand in code; ideas for structure that becomes image. |
+
+### Tools and techniques
+
+| Source | What to take from it |
+| --- | --- |
+| [liabru/matter-js](https://github.com/liabru/matter-js) (external, not stored) | 2D rigid-body physics, e.g. shell fragments when the soul breaks through. Only usable pre-simulated: fixed timestep and seed, positions baked per frame, then replayed. |
+| [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) (external, not stored) | p5.js + p5.brush hand-painted line. Candidate for one "broken rule" texture study. |
+| [tsparticles/tsparticles](https://github.com/tsparticles/tsparticles), [Ambient preset](https://particles.js.org/demos/recipes/ambient) (external, not stored) | Real-time and non-deterministic, so not for renders. Borrow only the look of ambient drift and rebuild it with seeded particles. |
+| [motiondivision/motion](https://github.com/motiondivision/motion), [examples](https://motion.dev/examples) (external, not stored) | Web UI animation; Remotion's `spring`/`interpolate` cover the same ground. At most useful for the `docs/` site. |
+| [GitHub topic: motion-graphics](https://github.com/topics/motion-graphics), [GitHub topic: animation](https://github.com/topics/animation) (external, not stored) | Places to look for further techniques. |
+
+### Prompt galleries
+
+| Source | What to take from it |
+| --- | --- |
+| [6 free animation skills for Claude](https://charliehills.ai/guides/6-free-animation-skills-for-claude) (external, not stored) | How others package animation skills; compare with `outgrow-style`. |
+| [Claude Motion Graphics: 16 Prompts & Real Videos — ChatCut](https://chatcut.io/blog/claude-motion-graphics) (external, not stored) | How prompts are phrased for motion pieces. |
+| [Claude Opus 5.5 Motion Graphics Prompts — YouMind](https://youmind.com/opus-5-5-prompts) (external, not stored) | Prompt phrasing and examples. |
+| [Claude Motion Graphics — Awesome Claude](https://awesomeclaude.ai/claude-motion-graphics) (external, not stored) | Large gallery of videos with prompts; scan for new forms of motion, not for styles to copy. |
