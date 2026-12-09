@@ -6,7 +6,7 @@ Draft for the owner's review, 2026-12-08. Brief and script only: nothing is draw
 
 | Time (60 fps) | Part | What happens |
 | --- | --- | --- |
-| 0 s (frame 0) | **Hook** | The idea's name in big Inter Tight 800, its question smaller below, top third of the frame. The scene is already built and already moving; the soul is mid-action. |
+| 0 s (frame 0) | **Hook** | The idea's name in big Inter Tight 800, its question smaller below, top third of the frame. The scene is already built and already moving; the soul is mid-action, large and bright, with sparks from a strike already flying and a wave already rolling through the lines. The scene fills the frame. |
 | 0–2.5 s | Hook holds | The question is readable for ~2 s while the first event lands. Then the soul's next strike knocks the hook text out of frame (letters ripple with the wave and slide off). |
 | 2.5–10 s | **Metaphor** | Our own visual story with lines and the soul. A new event at least every ~1 s; strikes accelerate. |
 | ~10 s | **Answer** | Our final words land through the soul's motion (burst on impact, or written by a glide). Verbs in orange. |
@@ -78,7 +78,7 @@ is only a shadow?
 
 | Time | Lines | Soul |
 | --- | --- | --- |
-| 0 s | Cave arches already built; on the wall, shadow shapes made of contour families morph fast (a bird, a hand, a face), never still. | Small and dim, held inside a tight ring of lines, facing the wall, trembling. |
+| 0 s | Cave arches already built; on the wall, shadow shapes made of contour families morph fast (a bird, a hand, a face), never still. | Held inside a tight ring of lines, facing the wall, already striking against the ring: sparks in flight and a wave rolling out through the arches on the first frame. Smaller than it becomes later, but bright: the first thing the eye finds. |
 | 0–2.5 s | A shadow lunges toward the soul; the ring tightens with an elastic snap. | Flinches back; one short orange ray flickers. Hook text is shaken off by the snap's wave. |
 | 2.5–5 s | Shadows slow down and start to copy the soul's movement (it was them all along). | Turns around: it brightens, grows, its glow throws the shadows on the wall. |
 | 5–7 s | The ring stretches open (unbroken) and releases; the arches ring with orange waves. | Gathers and strikes upward through the arches, one by one. |
