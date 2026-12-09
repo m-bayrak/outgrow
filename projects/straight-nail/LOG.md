@@ -40,3 +40,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-08 · claude · claude/opening-ending-rules
 - From the owner's YouTube Shorts report (first 13 h of three shorts, incl. this film): Straight Nail held viewers best (73 % average view) but lost the most in the first second (36 % stayed to watch), where lines slide in for ~2 s; Break the Shape lost viewers on its call-to-action tail. Two rules agreed with the owner and added to `STYLE.md` (*Opening and ending*), `skills/outgrow-style/SKILL.md`, its `references/style.md` and `references/recipes.md` (Pacing): frame 0 is already action; end within 3 s of the final words, no call-to-action screen.
 - Open: apply both rules to the next piece; re-check the numbers at 7 days, the 13-hour sample is small.
+
+## 2026-12-09 · claude · claude/linkedin-notes
+- Recorded the owner's LinkedIn results (Straight Nail: 1,033 impressions in 5 h) and the rules taken from them in the root `PUBLISHING.md`: post formula, hashtags, cover, timing and cadence.
+- Open: re-check Straight Nail impressions at 72 h (2026-12-12); next post planned for Tuesday 2026-12-15.

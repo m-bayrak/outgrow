@@ -60,3 +60,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-11-24 · claude · claude/visitor-master-link
 - Version 01 was merged in pull request 18 and is live. The master is in release `visitor-01`; `project.json` links to it, so the site offers the download.
 - Open: attaching prompts to the version.
+
+## 2026-12-09 · claude · claude/linkedin-notes
+- Recorded the owner's LinkedIn results (A thought is a visitor: 136 in 2 days) and the rules taken from them in the root `PUBLISHING.md`: post formula, hashtags, cover, timing and cadence.
+- Open: re-check Straight Nail impressions at 72 h (2026-12-12); next post planned for Tuesday 2026-12-15.

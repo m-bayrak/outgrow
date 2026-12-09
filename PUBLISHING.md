@@ -1,0 +1,65 @@
+# Publishing notes
+
+What we learn from posting the pieces on social platforms, and the rules we take from it. Numbers are the owner's own post statistics, recorded by hand. Links to analytics pages are not stored here.
+
+Rules about the film itself (opening, ending, pacing) live in [`STYLE.md`](./STYLE.md). This file is about the post around the film: text, cover, timing.
+
+## LinkedIn
+
+### Results
+
+Snapshot taken on 2026-12-09. All three posts used the same kind of cover: the last frame of the video, with the full final words.
+
+| Post | Project | Posted | Age at snapshot | Impressions |
+| --- | --- | --- | --- | --- |
+| The story behind Outgrow (profile retrospective + story) | [outgrow](./projects/outgrow/) | ~2026-12-02 | 1 week | 256 |
+| Why your thoughts aren't who you are | [visitor](./projects/visitor/) | ~2026-12-07 | 2 days | 136 |
+| Straight Nail | [straight-nail](./projects/straight-nail/) | 2026-12-09 | 5 hours | 1,033 |
+
+Straight Nail reached four times the impressions of Outgrow in a fraction of the time. The animation style is the same across all three and so is the cover type, so the difference is most likely in the post text and the topic.
+
+Re-check Straight Nail at 72 hours (2026-12-12). That is the fair number to compare later posts against.
+
+### What likely worked in the Straight Nail post
+
+1. **The first line is a question about the reader**: "How much of yourself do you give up to fit in?" LinkedIn shows two or three lines before "…more", and they decide whether people stop. The other two posts opened with the author or the process ("I create motion design systems…", "AI can accelerate implementation…").
+2. **A work context.** "At work, as in life": conformity at work is close to the LinkedIn audience. The soul outgrowing a shape, or thoughts not being you, read as more abstract there.
+3. **A clear frame**: "27-second animated story". The viewer knows the cost before pressing play.
+4. **A series name**: "The Threads Within — familiar stories, a different perspective". The post reads as part of a rubric.
+5. **Sound named in the text** ("tactile ASMR sound design").
+6. **A closing question that is easy to answer** from real life ("How do you stay open to feedback without losing your own voice?"). "What shape are you outgrowing?" is beautiful but harder to answer in a comment.
+
+### Fixes for the next posts
+
+- **One spelling of the series name.** Outgrow used "The Thread Within", Straight Nail "The Threads Within". Pick one and use it everywhere, the site included.
+- **Three to five precise hashtags** instead of 12–16, e.g. `#MotionDesign #CreativeCoding #Animation` plus one or two for the topic (`#Leadership`, `#MentalHealth`). Drop broad ones such as `#motivations`, `#storytimes`, `#wisdomquotes`.
+- **Keep the process (Claude, Codex, TypeScript) out of the story post.** Put it in the first comment or in a separate "how it's made" post.
+
+### Post formula
+
+1. A question to the reader.
+2. Two or three lines of a real situation from life or work.
+3. "N-second animated story about …"
+4. One line of conclusion (the film's final words).
+5. A closing question that invites a comment.
+6. The series name.
+7. Three to five hashtags.
+
+### Cover
+
+- In the feed LinkedIn usually autoplays video muted, so the cover is seen briefly; the first one or two seconds of motion hold the viewer. Frame 0 must already show the lines and the orange point (see *Opening and ending* in `STYLE.md`).
+- The last frame with the final words works as a headline and reads without sound, but it gives away the ending and does not show the story.
+- Test option: a mid-story frame that shows the conflict (the soul striking the rings, the nail under the hammer), with the words left for the end of the video.
+- Change only one thing between posts (cover **or** first line), otherwise the comparison says nothing.
+- Possible series cover: one fixed composition for "The Threads Within", so the pieces look like one rubric on the profile.
+- The site's posters come from the second passed to `scripts/encode-web.sh`. To match LinkedIn, new versions can use the last frame.
+
+### Timing and cadence
+
+- **Do not post a new video while the last one is still growing.** LinkedIn spreads a post over two or three days. A new video in that window takes impressions from the previous one.
+- **Answer every comment in the first day**, ideally with a follow-up question. Conversation in the comments extends reach.
+- **Tuesday to Thursday, 8:00–10:00** in the main audience's time zone. Weekends and Friday evening are weaker.
+- **Holidays:** activity drops roughly from 21 December to 4 January. In 2026 the next post goes on **Tuesday 15 December**; a second one on Thursday 17 December if ready; then a pause until about 5–6 January.
+- **One video a week**, same day and time, so viewers learn the rubric. Optionally one light post without video in between ("how it's made": process frames, Claude and Codex, code).
+
+These are general LinkedIn patterns, not guarantees. Compare the owner's own numbers post to post and update this file when they disagree.
