@@ -33,3 +33,8 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner shared early YouTube analytics for Ship of Theseus 02 (numbers kept out of the repo): more swipes than usual at the start, high completion for those who stayed. Frames 0–1.5 s were nearly still, with a dim soul and an empty lower half.
 - Decision with the owner: frame 0 moves at once, with sparks flying off the soul and a wave rolling through the lines. Added to `STYLE.md` (protagonist, impact, *Opening and ending*), the `outgrow-style` skill (`SKILL.md`, `references/style.md`, a spark recipe with untuned starting values in `references/recipes.md`), the series `BRIEF.md` (story step 1, decision row) and `SCRIPT.md` (series frame 0, Plato's Cave frame 0).
 - Open: tune the sparks in code with the next piece (Plato's Cave stills); recheck Ship of Theseus 02 at 48 h and 7 days.
+
+## 2026-12-09 · claude · claude/plato-cave-plan
+- Owner chose Plato's Cave as the next short, built with all rules so far (moving frame 0, hook text, ASMR sound); voice-over deferred to a separate later test. Both decisions in `BRIEF.md`. Our reading differs from Plato's on purpose: the light is the soul's own, so the shadows are its own fears.
+- Open for the owner (planned for 2026-12-10): pick the final words (recommended "`Turn` around. / The light is you."), then stills, 6–9 frames on a sheet plus a separate check of the first 2.5 s; confirm in the stills that "the shadows copy the soul" reads before the turn.
+- Later tests, one at a time: voice-over; a parable (the clever girl and the king); a "made with Claude" breakdown of our own pieces with prompts in the comments.
