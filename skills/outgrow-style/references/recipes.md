@@ -50,6 +50,8 @@ Render: one SVG path per line (`M…L…Z`), stroke 2.4 px, white. Orange overla
 - **Sound wave**: from a point, a Gaussian ring (σ ≈ 85 px) moving at 900–1500 px/s displaces lines outward and tints them; amplitude 16–46 px, decays `e^(−1.3dt)`.
 - **Breakthrough flood**: orange sweeps outward through every line and drains back over ~0.6 s.
 - Draw orange as runs of constant quantised intensity (6 levels): a soft 4× wide blurred halo at 35 % plus a crisp 1.15× core.
+- **Sparks** (not yet tuned in a film; starting values): per strike 5–8 dashes, directions spread ±70° around the strike's recoil direction from a seeded hash of strike index and spark index; speed 900–1500 px/s with drag `e^(−4dt)` and a slight gravity (≈600 px/s²); length 18–30 px stretched along velocity; colour orange cooling to white over 0.25 s, opacity to 0 by 0.4 s. Pure function of time since the strike, so a strike at a negative time puts sparks in flight on frame 0.
+- **Wave at frame 0**: schedule a strike slightly before 0 s (e.g. −0.15 s) so its sound wave is already crossing the lines on the first frame.
 
 ## 4. Camera (`timeline.ts`)
 

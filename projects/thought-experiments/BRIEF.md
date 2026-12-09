@@ -12,7 +12,7 @@ The first shorts lost most viewers in the first second. A recognisable name ("Sh
 
 ## Story (every short)
 
-1. **Hook, frame 0.** The idea's name in big Inter Tight 800, its question smaller below it, in the top third. The scene is already built and in motion; the soul is mid-action. The text holds ~2 s, then the soul's next strike knocks it out of frame.
+1. **Hook, frame 0.** The idea's name in big Inter Tight 800, its question smaller below it, in the top third. The scene is already built, fills the frame and is in motion; the soul is mid-action, large and bright, sparks from a strike already in flight and a wave already rolling through the lines. The text holds ~2 s, then the soul's next strike knocks it out of frame.
 2. **Metaphor, ~2.5–10 s.** The idea as a visual story: contour families and the soul, a new event every ~1 s, strikes accelerating.
 3. **Answer, ~10 s.** Our final words land through the soul's motion, verbs in orange. Hold 2–3 s, then cut so the short loops. No call-to-action; the question for viewers goes in the pinned comment.
 
@@ -54,3 +54,4 @@ Newest last. Add a row when a direction is settled with the owner.
 | 2026-12-08 | Ship of Theseus: the thread is visible, one orange line stitched through every renewed plank to the soul, flaring when "The thread didn't." lands; no orange wake. | The owner asked whether viewers understand that the soul is what stays; without an image the word "thread" points at nothing. |
 | 2026-12-08 | The grown ship also gains a stern railing that rises out of the deck. | Owner's choice after the stills: a second visible gain, and the grown ship looks finished (as in concept frame 3). |
 | 2026-12-08 | The whole series, Ship of Theseus included, lives in this one project. Codex's parallel `ship-of-theseus` project (branch `codex/theseus-publication-notes`) is not merged: its publication plan moved to `ideas/2026-12-08-ship-of-theseus-publication.md`, its early direction kept as `ideas/2026-12-08-codex-ship-of-theseus-early-notes.md`. | Owner's choice: one short, one project; nothing of Codex's work lost. |
+| 2026-12-09 | Frame 0 moves at once: sparks fly off the soul on every strike, and on frame 0 sparks are already in flight and a wave is already rolling through the lines; the soul is large and bright and the scene fills the frame. Added to `STYLE.md` and the `outgrow-style` skill. Plato's Cave frame 0 revised (the soul no longer starts dim). | Owner's choice after the first hours of Ship of Theseus 02: more viewers than usual swiped away at the start, and its first 1.5 s were nearly still (slow rocking, a dim soul, an empty lower half). Those who stayed watched most of it, so the story holds; the opening does not. |

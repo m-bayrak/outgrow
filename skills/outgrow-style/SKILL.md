@@ -32,7 +32,7 @@ Start from the reference implementation in [`assets/reference-src/`](assets/refe
 | Need | Recipe |
 | --- | --- |
 | Lines that morph between shapes without breaking | Contour field |
-| The protagonist: size, stretch, tail, glow, rays | Soul |
+| The protagonist: size, stretch, tail, glow, rays, sparks | Soul |
 | Strikes, orange contact colour, sound waves, breakthrough | Impacts and waves |
 | A camera that chases, punches, leans and reveals | Camera |
 | A flight along a curve into a designed final frame | Flight and target frame |
@@ -40,9 +40,10 @@ Start from the reference implementation in [`assets/reference-src/`](assets/refe
 | Timing that never goes dead | Pacing |
 | Synthesized sound effects tied to the timeline (when a brief asks) | Sound — code in [`assets/reference-audio/`](assets/reference-audio/) |
 
-Two structural rules come from how the published shorts performed, and they shape the story beats before any code is written:
+Three structural rules come from how the published shorts performed, and they shape the story beats before any code is written:
 
 - **Frame 0 is already action.** Do not open on lines sliding in or a scene assembling itself; start mid-movement on a built scene. If the story needs the drawing-in, show it later or as a fast flashback, never as the first two seconds.
+- **Frame 0 moves at once.** On the first frame sparks from a strike are already flying and a wave is already rolling through the lines; the soul is large and bright, and the scene fills the frame. Ship of Theseus 02 opened on a near-still ship with a dim soul and an empty lower half, and more viewers than usual swiped away.
 - **End within 3 s of the final words.** Hold the final read 2–3 s and cut so the short loops. No call-to-action screen or epilogue; the question for viewers lives in the pinned comment.
 
 When you propose beats or stills, say what frame 0 shows and when the last word lands relative to the end.
