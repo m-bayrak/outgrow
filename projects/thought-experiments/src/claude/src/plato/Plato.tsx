@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { AbsoluteFill, continueRender, delayRender, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Html5Audio, continueRender, delayRender, staticFile, useCurrentFrame } from "remotion";
 import { Defs, waitUntilDone } from "./draw";
 import { renderShot } from "./shots";
 import { FPS, shotAt } from "./timeline";
@@ -24,6 +24,8 @@ export const Plato: React.FC = () => {
         <Defs />
         {content}
       </svg>
+      {/* Effects only, synthesized by `FILM=plato node audio/render.mjs` from the same timeline. */}
+      <Html5Audio src={staticFile("plato-sfx.wav")} />
     </AbsoluteFill>
   );
 };
