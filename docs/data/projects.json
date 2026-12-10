@@ -970,6 +970,19 @@
             "url": "https://github.com/m-bayrak/outgrow/releases/download/thought-experiments-02/thought-experiments-02-claude-with-sound-master.mp4",
             "size": 9190353
           }
+        },
+        {
+          "id": "03",
+          "title": "Plato's Cave",
+          "author": "claude",
+          "date": "2026-12-10",
+          "parent": null,
+          "duration": 23.5,
+          "video": "media/thought-experiments/03-claude-plato-cave.mp4",
+          "poster": "media/thought-experiments/03-claude-plato-cave.jpg",
+          "source": "projects/thought-experiments/src/claude",
+          "commit": "3cbd7a4",
+          "summary": "The first film of the series cut as a montage of shots. The giant monster on the cave wall is the shadow of one small link of the soul's own chain: a profile blueprint shows the scale, the shadow repeats the soul's move, measuring rays traced back from it meet in the soul. The soul grows into the light, the shadow shrinks to an ordinary link, the chain goes slack, and the soul climbs it out to the horizon. Hook \"PLATO'S CAVE / WHERE'S / THE FIRE?\", final words \"YOU'RE THE FIRE. / Every shadow proves it.\"; synthesized sound in A."
         }
       ],
       "studies": []
