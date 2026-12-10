@@ -7,7 +7,7 @@ used_for: []
 
 # Plato's Cave — concept frame prompts
 
-One concept frame per shot of the shot list in `SCRIPT.md` (2026-12-10, 14 shots), plus an optional storyboard of the whole film on one sheet to check the montage rhythm. Written by Claude for the owner to run in ChatGPT: paste the shared style block together with one shot at a time. Expanded the same day from three frames (shots 1, 9, 13) to all fourteen at the owner's request; shots 3, 9, 10 and 13 sharpened after the storyboard (`references/images/plato-cave-storyboard.png`). Add the study ids to `used_for` once the images are chosen.
+One concept frame per shot of the shot list in `SCRIPT.md` (2026-12-10, 14 shots), plus an optional storyboard of the whole film on one sheet to check the montage rhythm. Written by Claude for the owner to run in ChatGPT: paste the shared style block together with one shot at a time. Expanded the same day from three frames (shots 1, 9, 13) to all fourteen at the owner's request; shots 3, 9, 10 and 13 sharpened after the storyboard (`references/images/plato-cave-storyboard-01.png`). Add the study ids to `used_for` once the images are chosen.
 
 Warm shots are close and bright, with the soul large; cold shots are fine-line diagrams with the soul small. The cut between the two is part of the film, so keep the difference visible.
 
