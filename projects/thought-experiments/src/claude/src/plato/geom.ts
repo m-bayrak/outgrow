@@ -130,7 +130,7 @@ export const waveAt = (w: Wave, t: number, p: Vec): { d: Vec; heat: number } => 
 export type Spark = { a: Vec; b: Vec; heat: number; alpha: number };
 export const sparksOf = (seed: number, at: Vec, recoil: number, t0: number, t: number, count = 7, size = 1): Spark[] => {
   const dt = t - t0;
-  if (dt < 0 || dt > 0.45) return [];
+  if (dt < 0 || dt > 0.5) return [];
   const out: Spark[] = [];
   for (let j = 0; j < count; j++) {
     const h1 = hash01(seed * 131 + j * 7 + 1);
@@ -144,12 +144,12 @@ export const sparksOf = (seed: number, at: Vec, recoil: number, t0: number, t: n
     const vx = Math.cos(a) * v0 * Math.exp(-k * dt);
     const vy = Math.sin(a) * v0 * Math.exp(-k * dt) + g * dt;
     const sp = Math.hypot(vx, vy) || 1;
-    const L = (26 + 26 * hash01(seed * 53 + j)) * size * clamp(0.35 + sp / (v0 + 1));
+    const L = (38 + 30 * hash01(seed * 53 + j)) * size * clamp(0.35 + sp / (v0 + 1));
     out.push({
       a: { x: p.x - (vx / sp) * L, y: p.y - (vy / sp) * L },
       b: p,
-      heat: 1 - clamp(dt / 0.28),
-      alpha: 1 - clamp((dt - 0.18) / 0.26),
+      heat: 1 - clamp(dt / 0.34),
+      alpha: 1 - clamp((dt - 0.22) / 0.27),
     });
   }
   return out;

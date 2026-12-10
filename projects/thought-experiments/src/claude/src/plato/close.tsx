@@ -2,10 +2,10 @@
 // the plan (5), the slack chain from above (10b), the arches (11).
 
 import React from "react";
-import { type Vec, TAU, clamp, dampedSettle, hash01, inOutCubic, keyedVec, lerp, outBack, outCubic, progress, smooth } from "../math";
+import { type Vec, TAU, clamp, dampedSettle, hash01, inOutCubic, keyedVec, lerp, outBack, outCubic, progress } from "../math";
 import { type Cam, type Link, type Wave, add, ellipse, pushOutOfCapsule, sagCurve, sample, sparksOf, stadium, toScreen, waveAt } from "./geom";
 import { Label, Lit, ORANGE, Soul, Sparks, d, lineProps } from "./draw";
-import { ARCH_STRIKES, PLAN_BOUNCES, T, TRAP_STRIKES } from "./timeline";
+import { CLIMB_STRIKES, PLAN_BOUNCES, T, TRAP_STRIKES } from "./timeline";
 
 const heatNear = (p: Vec, s: Vec, r: number) => Math.exp(-(((p.x - s.x) ** 2 + (p.y - s.y) ** 2) / (r * r)));
 
@@ -304,71 +304,100 @@ export const Above: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-/* ---------- 11: up through the arches ---------- */
+/* ---------- 11: up along the slack chain ---------- */
 
-const V = { x: 540, y: 760 };
-export const Arches: React.FC<{ t: number; which: number }> = ({ t, which }) => {
-  // Depth travelled: one arch per strike.
-  const passed = ARCH_STRIKES.filter((s) => s <= t).length;
-  const last = ARCH_STRIKES[Math.max(0, passed - 1)];
-  const next = ARCH_STRIKES[Math.min(ARCH_STRIKES.length - 1, passed)];
-  const seg = passed === 0 ? smooth(progress(t, T.out, ARCH_STRIKES[0])) : passed >= ARCH_STRIKES.length ? 1 : inOutCubic(progress(t, last, next));
-  const depth = passed - 1 + seg;
-  const rots = [0, 0.09, -0.07, 0.12, -0.1, 0.05];
-  const zooms = [1, 1.15, 0.95, 1.25, 1.1, 1.3];
-  const cam: Cam = { c: { x: 540, y: 900 }, zoom: zooms[which] ?? 1, rot: rots[which] ?? 0 };
+const PITCH = 104;
+const N_LINKS = 22;
+const CHAIN_X = 540;
+/** Link k hangs at world y = -k·PITCH; the last one is the door to the horizon. */
+const linkY = (k: number) => -k * PITCH - (k === N_LINKS - 1 ? 50 : 0);
+
+/** The soul's height: accelerating up the chain, one link per strike at the end. */
+const climbY = (t: number) => {
+  const u = progress(t, T.out, CLIMB_STRIKES[CLIMB_STRIKES.length - 1]);
+  return lerp(260, linkY(N_LINKS - 1.6), Math.pow(u, 1.7));
+};
+
+export const Climb: React.FC<{ t: number }> = ({ t }) => {
+  const sy = climbY(t);
+  const side = Math.sin((t - T.out) * 7.5);
+  const soul = { x: CHAIN_X + 70 * side, y: sy };
+  // The camera rises with the soul; at the end it dives into the last link.
+  const door = { x: CHAIN_X, y: linkY(N_LINKS - 1) };
+  const dive = inOutCubic(progress(t, 17.95, T.climbEnd));
+  const follow: Vec = { x: CHAIN_X, y: sy - 260 };
+  const cam: Cam = {
+    c: { x: lerp(follow.x, door.x, dive), y: lerp(follow.y, door.y, dive) },
+    zoom: lerp(1.05, 9, dive * dive),
+    rot: 0.12 * Math.sin((t - T.out) * 1.3) * (1 - dive),
+  };
   const S = toScreen(cam);
-  const arches: { pts: Vec[]; heat: number[]; o: number }[] = [];
-  for (let k = 7; k >= 0; k--) {
-    const z = k + 1.2 - depth;
-    if (z < 0.35) continue;
-    const s = 560 / z;
-    const strike = ARCH_STRIKES[k];
-    const dt = t - strike;
-    for (let j = 0; j < 6; j++) {
-      const r = 1 + j * 0.055;
-      const pts = sample(90, (u) => {
-        // Legs up, a half-circle over the top, legs down.
-        const L = 1.5;
-        const total = 2 * L + Math.PI * r;
-        let sLen = u * total;
-        if (sLen < L) return { x: V.x - r * s, y: V.y + (L - sLen) * s };
-        sLen -= L;
-        if (sLen < Math.PI * r) {
-          const a = Math.PI + sLen / r;
-          return { x: V.x + r * Math.cos(a) * s, y: V.y + r * Math.sin(a) * s };
-        }
-        sLen -= Math.PI * r;
-        return { x: V.x + r * s, y: V.y + sLen * s };
-      });
-      const heat = pts.map((_, i) => {
-        if (dt < 0 || dt > 1.2) return 0;
-        const pos = Math.abs(i / 90 - 0.5) * 2;
-        return clamp(Math.exp(-(((pos - dt * 1.8) / 0.25) ** 2)) * Math.exp(-1.6 * dt) * 1.5);
-      });
-      arches.push({ pts: pts.map(S), heat, o: clamp((z - 0.35) / 0.5) * clamp(1.6 - z * 0.18) });
-    }
-  }
-  const floor = Array.from({ length: 10 }, (_, k) =>
-    sample(80, (u) => S({ x: -60 + 1200 * u, y: V.y + 300 + 14 * k ** 1.5 + 8 * Math.sin(u * 9 + k + t * 2) })),
+
+  // Cave walls on both sides, rushing down past the camera.
+  const walls = [-1, 1].flatMap((sgn) =>
+    Array.from({ length: 9 }, (_, k) =>
+      sample(80, (u) => {
+        const y = sy - 1500 + 2600 * u;
+        return S({ x: CHAIN_X + sgn * (330 + k * 24 + 40 * Math.sin(y / 260 + k * 0.4)), y });
+      }),
+    ),
   );
-  // The soul climbs towards the apex of the next arch.
-  const z = Math.max(0.6, passed + 1.2 - depth);
-  const apex = { x: V.x + 40 * Math.sin(t * 3), y: V.y - 560 / z - 20 };
-  const soulP = { x: lerp(V.x + 60, apex.x, seg), y: lerp(V.y + 380, apex.y + 30, seg) };
-  const trail = sample(30, (u) => ({ x: lerp(V.x - 300, soulP.x, u * u), y: lerp(1900, soulP.y, u) + 40 * Math.sin(u * 5) }));
-  const sparks = ARCH_STRIKES.flatMap((s, k) => sparksOf(60 + k, soulP, Math.PI / 2, s, t, 7, 1)).map((s) => ({ ...s, a: S(s.a), b: S(s.b) }));
+
+  // The chain: alternate links face-on and edge-on; each struck link rings orange.
+  const links: { pts: Vec[]; heat: number[]; o: number }[] = [];
+  for (let k = 0; k < N_LINKS; k++) {
+    const c = { x: CHAIN_X + 6 * Math.sin(k * 0.7 + t), y: linkY(k) };
+    const last = k === N_LINKS - 1;
+    const face = k % 2 === 0 || last;
+    const l: Link = { c, ang: Math.PI / 2, L: last ? 40 : 30, rho: face ? (last ? 40 : 30) : 8, h: face ? 9 : 3 };
+    const hit = CLIMB_STRIKES.findIndex((s) => Math.abs(climbY(s) - c.y) < PITCH * 0.6);
+    const dt = hit >= 0 ? t - CLIMB_STRIKES[hit] : -1;
+    const ring = dt >= 0 && dt < 1 ? Math.exp(-2.2 * dt) : 0;
+    const offs = face ? [-1, 0, 1] : [-1, 1];
+    offs.forEach((f) => {
+      const pts = stadium(l, f * l.h, 64);
+      links.push({ o: last ? 1 : 1 - dive, pts: pts.map(S), heat: pts.map((p) => clamp(ring * (0.5 + 0.5 * Math.cos((p.y - c.y) / 12 - dt * 30)) + heatNear(p, soul, 90))) });
+    });
+  }
+
+  // The horizon shows through the last link's opening.
+  const doorLink: Link = { c: door, ang: Math.PI / 2, L: 40, rho: 40, h: 9 };
+  const opening = stadium(doorLink, -doorLink.h - 1, 96).map(S);
+  const horizon = Array.from({ length: 8 }, (_, k) =>
+    sample(40, (u) => S({ x: door.x - 60 + 120 * u, y: door.y - 4 + k * (1.6 + k * 0.7) + 1.2 * Math.sin(u * 8 + k) })),
+  );
+
+  const trail = sample(40, (u) => {
+    const tt = t - 0.35 * (1 - u);
+    return S({ x: CHAIN_X + 70 * Math.sin((tt - T.out) * 7.5), y: climbY(tt) });
+  });
+  const sparks = CLIMB_STRIKES.flatMap((s, k) => {
+    const sideS = Math.sin((s - T.out) * 7.5);
+    return sparksOf(60 + k, { x: CHAIN_X + 40 * sideS, y: climbY(s) }, Math.PI / 2 + (sideS > 0 ? -0.5 : 0.5), s, t, 7, 1.1);
+  }).map((s) => ({ ...s, a: S(s.a), b: S(s.b) }));
+  const fadeSoul = 1 - dive;
   return (
     <g>
-      {floor.map((p, k) => (
-        <Lit key={`f${k}`} pts={p} width={1.8} opacity={0.5} />
+      {walls.map((p, k) => (
+        <Lit key={`w${k}`} pts={p} width={1.8} opacity={0.45} />
       ))}
-      {arches.map((a, k) => (
-        <Lit key={k} pts={a.pts} heat={a.heat} opacity={a.o} />
+      <clipPath id="door">
+        <path d={d(opening, true)} />
+      </clipPath>
+      <g clipPath="url(#door)" opacity={progress(t, 17.6, 18.1)}>
+        <path d={d(opening, true)} fill="#000" />
+        {horizon.map((p, k) => (
+          <Lit key={`h${k}`} pts={p} width={2.2} />
+        ))}
+      </g>
+      {links.map((l, k) => (
+        <Lit key={k} pts={l.pts} heat={l.heat} width={2.2} opacity={l.o} />
       ))}
-      <Lit pts={trail.map(S)} heat={trail.map((_, i) => i / 30)} width={3} opacity={0.8} />
-      <Sparks sparks={sparks} width={3.2} />
-      <Soul p={S(soulP)} r={28} t={t} glow={1.2} />
+      <Lit pts={trail} heat={trail.map((_, i) => i / 40)} width={4} opacity={fadeSoul} />
+      <Sparks sparks={sparks} width={3.4} />
+      <g opacity={fadeSoul}>
+        <Soul p={S(soul)} r={30 * cam.zoom ** 0.3} t={t} glow={1.2} />
+      </g>
     </g>
   );
 };

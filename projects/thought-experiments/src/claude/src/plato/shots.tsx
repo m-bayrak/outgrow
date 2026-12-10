@@ -2,7 +2,7 @@
 
 import React from "react";
 import { outCubic, progress } from "../math";
-import { Above, Arches, HookPhrase, Inside, Plan, Squeeze } from "./close";
+import { Above, Climb, HookPhrase, Inside, Plan, Squeeze } from "./close";
 import { Word, fontFamily } from "./draw";
 import { Horizon } from "./horizon";
 import { ProfileWorld, profileCam, profileState } from "./profile";
@@ -80,8 +80,8 @@ export const renderShot = (shot: Shot, t: number): React.ReactNode => {
       return <WallWorld t={t} cam={{ c: { x: 780, y: 940 }, zoom: 0.8 }} soul={false} shadowTrace />;
     case "above":
       return <Above t={t} />;
-    case "arches":
-      return <Arches t={t} which={shot.cam ?? 0} />;
+    case "climb":
+      return <Climb t={t} />;
     case "horizon":
       return <Horizon t={t} />;
     default:

@@ -64,3 +64,6 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Sheets: `references/images/plato-cave-claude-stills-01-sheet.jpg` (shots 1, 3, 4a, 4b, 6 ×2, 9, 10a, 10b, 13) and `plato-cave-claude-stills-01-opening-strip.jpg` (0–2.3 s); rows in `REFERENCES.md`. Frame 0 rendered twice: identical checksums; lint clean.
 - Geometry note: the shadow shrinks in 10a because the soul grows into a broad light near the link (the umbra narrows), not only because it comes closer; the ratio mark falls ×5.8 → ×1.3.
 - Open for the motion draft (on the owner's go-ahead): longer sparks at frame 0; hook words in 4a/4b should leave through the top edge; shots 5, 7, 8, 11, 12, 14 are rough; the shadow in shot 3 is ~⅓ of the wall height (bigger needs the light closer to the link); sound.
+- Motion draft (half-res, not committed: `src/claude/out/draft.mp4`, `draft-02.mp4`), reviewed as frame strips: longer sparks, heavier measuring rays in shot 7, the final push-in fills the frame with the slack link's contour (loop to frame 0).
+- With the owner: shot 11 is now a climb along the soul's own chain into the last link, through which the horizon shows (BRIEF decision, `SCRIPT.md`); the arches are gone, the film is 23.5 s. Owner approved draft 02.
+- Open: shots 5, 7 and 10b are still thin in motion; sound (synthesized, as in the 02 versions); final render.

@@ -64,7 +64,7 @@ Set aside: "Not the same ship. / The same soul.", "`Change` every plank. / `Keep
 
 ## 2. Plato's Cave
 
-Revised with the owner on 2026-12-10 for the montage model (`STYLE.md` *Montage*; BRIEF decision 2026-12-10). The story is a synthesis of ideas gathered with [`prompts/2026-12-10-plato-cave-ideation.md`](./prompts/2026-12-10-plato-cave-ideation.md) and Claude's own: about 25 s, ~25 shots.
+Revised with the owner on 2026-12-10 for the montage model (`STYLE.md` *Montage*; BRIEF decision 2026-12-10). The story is a synthesis of ideas gathered with [`prompts/2026-12-10-plato-cave-ideation.md`](./prompts/2026-12-10-plato-cave-ideation.md) and Claude's own: about 23.5 s, ~25 shots (25 s before the arches were replaced).
 
 **Hook** (the name alone at frame 0, then the question across two cuts)
 
@@ -97,10 +97,10 @@ Then the soul turns, moves towards the ring, and the monster shrinks to the shad
 | 8 | 11.8–12.3 s | — | Hold | Near silence. The ray tips stop a hair from the light. | — |
 | 9 | 12.3–13.0 s | cold turning warm | Profile, the framing of shot 3 | **The turn.** The same frame as the second hook, so question and answer rhyme: where the reticle with "?" stood, the rays meet in the soul. Crash punch; the soul swings round in a 180° orange arc; a fan of light runs from it through the small link to the giant shadow, and orange floods the rays. | — |
 | 10 | 13–16 s | cold, then warm | Profile, the framing of shots 3 and 9 (13–14.5 s), then from above at an angle (14.5–16 s) | The soul moves towards the ring: the dimension lines show the ratio falling, and the monster on the wall shrinks to the shadow of an ordinary link inside a dashed outline of its old size (the third time in the same framing: question, answer, consequence). Cut: from above, the chain hangs slack in a long U, unbroken, the soul resting at its end. | — |
-| 11 | 16–20 s | warm, a cut per strike | Profile, low angle, top-down | The soul strikes up through the cave's arches, one by one, cuts accelerating; each arch rings with an orange wave. | — |
-| 12 | 20–21.5 s | wide | Long view | The last arch opens into horizontal horizon lines; the soul rises over them like a sun. | — |
-| 13 | 21.5–24.5 s | — | Same | **Final words** land, hold. | — |
-| 14 | 24.5–25 s | — | Push-in | The camera pushes into the slack link left at the horizon until its contour fills the frame: hard cut to frame 0, the loop. | — |
+| 11 | 16–18.5 s | warm | Along the chain, the camera rising with the soul | The soul flies up along its own slack chain, striking link after link, faster and faster; each struck link rings with an orange wave. The last link grows until it fills the frame and the horizon shows through its opening. (Replaced the arches on 2026-12-10.) | — |
+| 12 | 18.5–20 s | wide | Long view | Through the last link: horizontal horizon lines; the soul rises over them like a sun. | — |
+| 13 | 20–23 s | — | Same | **Final words** land, hold. | — |
+| 14 | 23–23.5 s | — | Push-in | The camera pushes into the slack link left at the horizon until its contour fills the frame: hard cut to frame 0, the loop. | — |
 
 **Final words** (chosen by the owner on 2026-12-10)
 
@@ -111,7 +111,7 @@ Every shadow `proves` it.
 
 The hook phrase returns changed: the soul's trace strikes through `WHERE'S` and `YOU'RE` is written in its place (white). Layout (concept frame `plato-cave-shot-13-c-split.png`): struck `WHERE'S` at the top where the hook's words stood, `YOU'RE THE FIRE.` huge below it, the horizon with the soul and the slack link between the two lines, `Every shadow proves it.` below the horizon; all left-aligned, the bottom quarter clear. "proves" is the one orange verb. The second line turns the fear itself into the proof of the soul's light.
 
-**Sound.** Soft synthesized ASMR as in the 02 versions: a crackle under the warm shots, pencil on paper for the measuring rays and tally marks, chain clinks on the snap and the sag, ~0.5 s of near silence before the turn (shot 8), a glass bell when the rays meet, a knock per arch, a kalimba for the words.
+**Sound.** Soft synthesized ASMR as in the 02 versions: a crackle under the warm shots, pencil on paper for the measuring rays and tally marks, chain clinks on the snap and the sag, ~0.5 s of near silence before the turn (shot 8), a glass bell when the rays meet, a clink per link on the climb, a kalimba for the words.
 
 **Set aside on 2026-12-10:** hooks "What's / behind / you?" (with "`Turn` around. / The light is you."), "Who / lit / the / fire?", "Who / made / this / monster?"; final words "`Turn` around. / The light is you." and the 2026-12-08 options below. Other mechanisms from the ideation (a camera obscura, a ratchet driven by the soul's panic, a self-strung puppet) are kept as ideas for other shorts.
 

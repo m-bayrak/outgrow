@@ -178,10 +178,10 @@ export const ProfileWorld: React.FC<{ t: number; cam: Cam; st: ProfileState }> =
         <Lit key={`t${k}`} pts={p} width={2} />
       ))}
       {rays.map((r) =>
-        r ? <Lit key={`r${r.k}`} pts={r.pts} heat={r.heat} width={2.4} dash={r.k < 2 ? "16 11" : "9 9"} opacity={r.k < 2 ? 1 : 0.7} /> : null,
+        r ? <Lit key={`r${r.k}`} pts={r.pts} heat={r.heat} width={3} dash={r.k < 2 ? "16 11" : "9 9"} opacity={r.k < 2 ? 1 : 0.7} /> : null,
       )}
       {rays.map((r) =>
-        r && st.rays < 1 && st.rays > 0 ? <circle key={`h${r.k}`} cx={r.head.x} cy={r.head.y} r={4} fill="#fff" /> : null,
+        r && st.rays < 1 && st.rays > 0 ? <circle key={`h${r.k}`} cx={r.head.x} cy={r.head.y} r={7} fill="#fff" /> : null,
       )}
       {st.reticle > 0 ? <Reticle p={sc} z={z} a={st.reticle} /> : null}
       {st.arc > 0 ? <TurnArc p={sc} r={(st.soulR * 2 + 44) * z} a={st.arc} /> : null}

@@ -3,7 +3,7 @@
 // waves) carry across cuts between shots of the same world.
 
 export const FPS = 60;
-export const DURATION = 25;
+export const DURATION = 23.5;
 
 export type ShotId =
   | "wall" // 1: prisoner's view, the giant shadow of two links
@@ -15,7 +15,7 @@ export type ShotId =
   | "sigSoul" // 6: the soul makes its move
   | "sigWall" // 6: the shadow repeats it
   | "above" // 10b: the slack chain from above
-  | "arches" // 11: up through the arches
+  | "climb" // 11: up along the slack chain
   | "horizon"; // 12–14: horizon, words, push-in
 
 export type Shot = { id: ShotId; n: string; from: number; to: number; cam?: number };
@@ -45,16 +45,10 @@ const cuts: [ShotId, string, number, number?][] = [
   ["profile", "9", 12.3],
   ["profile", "10a", 13.0],
   ["above", "10b", 14.5],
-  // 11: a cut per strike, accelerating.
-  ["arches", "11", 16.0, 0],
-  ["arches", "11", 17.1, 1],
-  ["arches", "11", 18.0, 2],
-  ["arches", "11", 18.7, 3],
-  ["arches", "11", 19.25, 4],
-  ["arches", "11", 19.65, 5],
-  ["horizon", "12", 20.0],
-  ["horizon", "13", 21.5],
-  ["horizon", "14", 24.5],
+  ["climb", "11", 16.0],
+  ["horizon", "12", 18.5],
+  ["horizon", "13", 20.0],
+  ["horizon", "14", 23.0],
 ];
 
 export const SHOTS: Shot[] = cuts.map(([id, n, from, cam], i) => ({
@@ -84,11 +78,12 @@ export const T = {
   near: 13.0,
   slack: 14.5,
   out: 16.0,
-  sunrise: 20.0,
-  strike: 21.5, // the soul's trace strikes WHERE'S
-  you: 21.9,
-  line2: 22.6,
-  push: 24.5,
+  climbEnd: 18.5,
+  sunrise: 18.5,
+  strike: 20.0, // the soul's trace strikes WHERE'S
+  you: 20.4,
+  line2: 21.1,
+  push: 23.0,
 };
 
 /** Strikes in the wall world (prisoner's view and macro). The first is before frame 0. */
@@ -97,5 +92,5 @@ export const WALL_STRIKES = [-0.22, 0.5, 1.12, 1.55];
 export const TRAP_STRIKES = [2.62, 3.05, 3.4, 3.95];
 /** Bounces in the plan view (5). */
 export const PLAN_BOUNCES = [4.5, 4.85, 5.15, 5.45, 5.72, 5.98, 6.22, 6.44];
-/** Arches struck on the way out (11). */
-export const ARCH_STRIKES = [16.55, 17.5, 18.35, 18.95, 19.45, 19.82];
+/** Links struck on the climb out (11), accelerating. */
+export const CLIMB_STRIKES = [16.25, 16.75, 17.15, 17.45, 17.7, 17.9];

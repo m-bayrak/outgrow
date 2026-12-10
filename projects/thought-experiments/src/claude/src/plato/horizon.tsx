@@ -4,7 +4,7 @@ import React from "react";
 import { type Vec, TAU, clamp, inCubic, inOutCubic, lerp, outBack, outCubic, progress } from "../math";
 import { type Cam, type Link, sagCurve, sample, stadium, toScreen } from "./geom";
 import { Lit, ORANGE, Soul, Word, d, fontFamily, lineProps } from "./draw";
-import { T } from "./timeline";
+import { DURATION, T } from "./timeline";
 
 const HZ = 900; // horizon line
 const LINK_C = { x: 540, y: 968 };
@@ -18,8 +18,8 @@ const soulAt = (t: number): Vec => {
 const horizonCam = (t: number): Cam => {
   const base: Cam = { c: { x: 540, y: 960 }, zoom: 1 + 0.015 * progress(t, T.sunrise, T.push) };
   if (t < T.push) return base;
-  const u = inCubic(progress(t, T.push, 25));
-  return { c: { x: lerp(540, LINK_C.x, u), y: lerp(960, LINK_C.y, u) }, zoom: lerp(1.03, 9, u), rot: -0.9 * u };
+  const u = inCubic(progress(t, T.push, DURATION));
+  return { c: { x: lerp(540, LINK_C.x, u), y: lerp(960, LINK_C.y, u) }, zoom: lerp(1.03, 26, u), rot: -0.9 * u };
 };
 
 export const Horizon: React.FC<{ t: number }> = ({ t }) => {
