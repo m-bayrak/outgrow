@@ -64,20 +64,58 @@ Set aside: "Not the same ship. / The same soul.", "`Change` every plank. / `Keep
 
 ## 2. Plato's Cave
 
-**Hook (frame 0)**
+Revised with the owner on 2026-12-10 for the montage model (`STYLE.md` *Montage*; BRIEF decision 2026-12-10). The story is a synthesis of ideas gathered with [`prompts/2026-12-10-plato-cave-ideation.md`](./prompts/2026-12-10-plato-cave-ideation.md) and Claude's own: about 25 s, ~25 shots.
+
+**Hook** (one word per cut, under the name)
 
 ```
 PLATO'S CAVE
-What if everything you see
-is only a shadow?
+WHERE'S / THE / FIRE?
 ```
 
-**Our angle.** The cave is a set of nested arches; on its back wall, white contour shadows flicker. The soul faces the wall inside a ring of lines (its chains). Our twist: when the soul turns around, the light it was missing is its own. It breaks the ring, climbs the arches and comes out under an open horizon.
+**Our angle.** In Plato the prisoners see shadows cast by a fire behind them. In ours there is no fire behind: the light is the soul's own, and the monster on the wall is only the shadow of its own small chain, blown up by its own light. The film proves this with geometry instead of words, in three steps the viewer can check:
 
-**Beats**
+1. **Scale.** The giant shape on the wall is the shadow of one small ring of chain hanging next to the soul (second hook, 1.75 s).
+2. **Signature.** The soul makes an unusual move (short left, long right); the shadow repeats it exactly, twice; the soul freezes and so does the shadow. It was its own motion all along.
+3. **Source.** Thin measuring rays are traced from the shadow's edges back through the ring towards "the fire"; they converge in the soul itself.
 
-| Time | Lines | Soul |
-| --- | --- | --- |
+Then the soul turns, moves towards the ring, and the monster shrinks to the shadow of an ordinary link (dimension lines show the ratio falling). The chain sags but never breaks. Shadows are lines too: a shadow is a black area bounded by dense white contours of the wall that bend around it, never a fill and never a face or creature.
+
+**Shots** (warm = close, bright shots of the soul; cold = fine-line diagram shots)
+
+| # | Time | World | View | What happens | Word |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 0–1.0 s | warm | Prisoner's view | **Frame 0, thumbnail test.** A giant shadow of a chain link fills the frame: a black ring-shaped area bounded by dense white wall contours. The soul, large and bright, is caught in its opening and strikes its inner edge: sparks in flight, a wave rolling through the wall lines. `PLATO'S CAVE` in the top third. | WHERE'S |
+| 2 | 1.0–1.75 s | warm | Macro | The soul hits the edge again; the wall lines flash orange and recoil. | THE |
+| 3 | 1.75–2.6 s | cold | Profile blueprint | **Second hook.** Cut to scale: the giant shadow is cast by one small ring hanging right in front of the light. Dashed rays run from the shadow's edges through the ring and leave the frame on the light side, where a reticle with a question mark waits. Camera pulls back on the last word. | FIRE? |
+| 4 | 2.6–4.5 s | warm | Wall, then chain close-up | The shadow lunges, swelling towards the soul; the ring of chain tightens around it with an elastic snap. The wave knocks the hook text off. | — |
+| 5 | 4.5–6.5 s | cold | Top-down plan | The soul bounces inside the ring, a dotted trajectory; tally marks on the wall count the strikes. | — |
+| 6 | 6.5–9.5 s | alternating | Soul ↔ wall, 0.5–0.75 s cuts | **Signature.** Short left, long right; cut to the wall: the shadow does the same. Again. The soul freezes; the shadow freezes. | — |
+| 7 | 9.5–11.8 s | cold, accelerating | Ray tip, ring, wall, the soul's core; cuts 0.6 → 0.3 s | **Source.** The measuring rays are traced back from the shadow through the ring towards the reticle. | — |
+| 8 | 11.8–12.3 s | — | Hold | Near silence. The ray tips stop a hair from the light. | — |
+| 9 | 12.3–13.0 s | warm | Close | **The turn.** The rays meet in the soul: crash punch. The soul swings round in a 180° orange arc; a fan of light lines opens from it. | — |
+| 10 | 13–16 s | alternating | Profile with dimensions ↔ wall | The soul moves towards the ring: the dimension lines show the ratio falling, and the monster on the wall shrinks to the shadow of an ordinary link. The chain sags, unbroken. | — |
+| 11 | 16–20 s | warm, a cut per strike | Profile, low angle, top-down | The soul strikes up through the cave's arches, one by one, cuts accelerating; each arch rings with an orange wave. | — |
+| 12 | 20–21.5 s | wide | Long view | The last arch opens into horizontal horizon lines; the soul rises over them like a sun. | — |
+| 13 | 21.5–24.5 s | — | Same | **Final words** land, hold. | — |
+| 14 | 24.5–25 s | — | Push-in | The camera pushes into the slack link left at the horizon until its contour fills the frame: hard cut to frame 0, the loop. | — |
+
+**Final words** (chosen by the owner on 2026-12-10)
+
+```
+~~WHERE'S~~ YOU'RE THE FIRE.
+Every shadow `proves` it.
+```
+
+The hook phrase returns changed: the soul's trace strikes through `WHERE'S` and `YOU'RE` is written in its place (white). "proves" is the one orange verb. The second line turns the fear itself into the proof of the soul's light.
+
+**Sound.** Soft synthesized ASMR as in the 02 versions: a crackle under the warm shots, pencil on paper for the measuring rays and tally marks, chain clinks on the snap and the sag, ~0.5 s of near silence before the turn (shot 8), a glass bell when the rays meet, a knock per arch, a kalimba for the words.
+
+**Set aside on 2026-12-10:** hooks "What's / behind / you?" (with "`Turn` around. / The light is you."), "Who / lit / the / fire?", "Who / made / this / monster?"; final words "`Turn` around. / The light is you." and the 2026-12-08 options below. Other mechanisms from the ideation (a camera obscura, a ratchet driven by the soul's panic, a self-strung puppet) are kept as ideas for other shorts.
+
+**Earlier draft (2026-12-08, superseded).** One unbroken shot of ~13 s: the soul in a ring facing morphing wall shadows, turning around, breaking the ring and rising over the horizon; final words options "`Turn` around. / The light is you.", "Stop watching shadows. / `Walk` out.", "The shadows were yours. / `Step` into the light."
+
+--- | --- | --- |
 | 0 s | Cave arches already built; on the wall, shadow shapes made of contour families morph fast (a bird, a hand, a face), never still. | Held inside a tight ring of lines, facing the wall, already striking against the ring: sparks in flight and a wave rolling out through the arches on the first frame. Smaller than it becomes later, but bright: the first thing the eye finds. |
 | 0–2.5 s | A shadow lunges toward the soul; the ring tightens with an elastic snap. | Flinches back; one short orange ray flickers. Hook text is shaken off by the snap's wave. |
 | 2.5–5 s | Shadows slow down and start to copy the soul's movement (it was them all along). | Turns around: it brightens, grows, its glow throws the shadows on the wall. |
