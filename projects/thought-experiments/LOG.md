@@ -52,4 +52,5 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Second storyboard variant: `references/images/plato-cave-storyboard-02.png` (the first renamed `-01`); 02 is the main reference (row in `REFERENCES.md`).
 - Shot 1 from the owner: `references/images/plato-cave-shot-01-hook.png`, row in `REFERENCES.md`.
 - With the owner: frame 0 carries only the name "PLATO'S CAVE"; "WHERE'S" moves to shot 2 and "THE FIRE?" to shot 3 (`SCRIPT.md`, BRIEF decision, prompts).
-- Open: full-size shot frames (3, 9, 13 next) as PNG paths; then coded stills on the owner's go-ahead.
+- Shot 3 from the owner: `references/images/plato-cave-shot-03-second-hook.png`, row in `REFERENCES.md`.
+- Open: full-size shot frames (9, 13 next) as PNG paths; then coded stills on the owner's go-ahead.
