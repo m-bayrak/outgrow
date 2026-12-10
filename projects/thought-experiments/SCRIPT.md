@@ -95,7 +95,7 @@ Then the soul turns, moves towards the ring, and the monster shrinks to the shad
 | 6 | 6.5–9.5 s | alternating | Soul ↔ wall, 0.5–0.75 s cuts | **Signature.** Short left, long right; cut to the wall: the shadow does the same. Again. The soul freezes; the shadow freezes. | — |
 | 7 | 9.5–11.8 s | cold, accelerating | Ray tip, ring, wall, the soul's core; cuts 0.6 → 0.3 s | **Source.** The measuring rays are traced back from the shadow through the ring towards the reticle. | — |
 | 8 | 11.8–12.3 s | — | Hold | Near silence. The ray tips stop a hair from the light. | — |
-| 9 | 12.3–13.0 s | warm | Close | **The turn.** The rays meet in the soul: crash punch. The soul swings round in a 180° orange arc; a fan of light lines opens from it. | — |
+| 9 | 12.3–13.0 s | cold turning warm | Profile, the framing of shot 3 | **The turn.** The same frame as the second hook, so question and answer rhyme: where the reticle with "?" stood, the rays meet in the soul. Crash punch; the soul swings round in a 180° orange arc; a fan of light runs from it through the small link to the giant shadow, and orange floods the rays. | — |
 | 10 | 13–16 s | alternating | Profile with dimensions ↔ wall | The soul moves towards the ring: the dimension lines show the ratio falling, and the monster on the wall shrinks to the shadow of an ordinary link. The chain sags, unbroken. | — |
 | 11 | 16–20 s | warm, a cut per strike | Profile, low angle, top-down | The soul strikes up through the cave's arches, one by one, cuts accelerating; each arch rings with an orange wave. | — |
 | 12 | 20–21.5 s | wide | Long view | The last arch opens into horizontal horizon lines; the soul rises over them like a sun. | — |

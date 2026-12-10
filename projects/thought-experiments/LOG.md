@@ -54,4 +54,5 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - With the owner: frame 0 carries only the name "PLATO'S CAVE"; "WHERE'S" moves to shot 2 and "THE FIRE?" to shot 3 (`SCRIPT.md`, BRIEF decision, prompts).
 - Shot 3 from the owner: `references/images/plato-cave-shot-03-second-hook.png`, row in `REFERENCES.md`.
 - Shot 4 from the owner, three alternatives: `plato-cave-shot-04-c-inside.png` and `-a-squeezed.png` chosen as the two halves of the shot (`SCRIPT.md` updated), `-b-diagonal.png` not taken; rows in `REFERENCES.md`.
-- Open: full-size shot frames (9, 13 next) as PNG paths; then coded stills on the owner's go-ahead.
+- Shot 9 from the owner, three alternatives: `plato-cave-shot-09-a-profile.png` chosen (same framing as shot 3, so the turn answers the second hook; `SCRIPT.md` updated), the scale of `-b-monumental` taken, `-c-from-wall` not taken; rows in `REFERENCES.md`.
+- Open: shot 13 (final words) next as PNG paths; then coded stills on the owner's go-ahead.
