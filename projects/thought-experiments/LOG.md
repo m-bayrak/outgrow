@@ -55,4 +55,5 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Shot 3 from the owner: `references/images/plato-cave-shot-03-second-hook.png`, row in `REFERENCES.md`.
 - Shot 4 from the owner, three alternatives: `plato-cave-shot-04-c-inside.png` and `-a-squeezed.png` chosen as the two halves of the shot (`SCRIPT.md` updated), `-b-diagonal.png` not taken; rows in `REFERENCES.md`.
 - Shot 9 from the owner, three alternatives: `plato-cave-shot-09-a-profile.png` chosen (same framing as shot 3, so the turn answers the second hook; `SCRIPT.md` updated), the scale of `-b-monumental` taken, `-c-from-wall` not taken; rows in `REFERENCES.md`.
+- Shot 10 from the owner, three alternatives: `plato-cave-shot-10-a-profile.png` and `-b-above.png` chosen as its two halves (`SCRIPT.md` updated), `-c-along-wall.png` not taken; rows in `REFERENCES.md`.
 - Open: shot 13 (final words) next as PNG paths; then coded stills on the owner's go-ahead.
