@@ -70,3 +70,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Sound (owner approved draft 04): `src/claude/audio/plato-score.ts`, every cue from `src/plato/timeline.ts`; `FILM=plato node audio/render.mjs` writes `public/plato-sfx.wav` (−14.1 LUFS, identical bytes on re-render; Ship of Theseus sound unchanged). Map: `FILM=plato node audio/render.mjs --map`.
 - Published version 03 "Plato's Cave" (parent null): master `src/claude/out/final-03.mp4` (1080 × 1920, 60 fps, 23.5 s, crf 18, −14.2 LUFS, not committed), web copy and poster `docs/media/thought-experiments/03-claude-plato-cave.{mp4,jpg}` (poster at 0 s, frame 0), `project.json`, site data, README row.
 - Open: master as a GitHub Release when asked; push and PR when asked; read its first-19-hour "stayed" share against the four earlier shorts.
+- Master of version 03 attached to GitHub Release `thought-experiments-03` (tag on 3cbd7a4); `master` link added in `project.json`, site data rebuilt.
