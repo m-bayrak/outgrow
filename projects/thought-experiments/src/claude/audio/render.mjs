@@ -1,4 +1,4 @@
-// Render the Ship of Theseus sound effects to a WAV.
+// Render a film's sound effects to a WAV. FILM=plato picks Plato's Cave (default: Ship of Theseus).
 //   node audio/render.mjs                        → public/theseus-sfx.wav (the whole film)
 //   node audio/render.mjs out/x.wav strike,bed   → only those cue groups, same loudness
 //   node audio/render.mjs --map                  → print the sound map as a Markdown table
@@ -22,8 +22,9 @@ registerHooks({
 });
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const { DURATION } = await import("../src/scene.ts");
-const { buildScore } = await import("./score.ts");
+const plato = process.env.FILM === "plato";
+const { DURATION } = await import(plato ? "../src/plato/timeline.ts" : "../src/scene.ts");
+const { buildScore } = await import(plato ? "./plato-score.ts" : "./score.ts");
 const { reverb, master, limit, fadeOut, wav, integratedLoudness } = await import("./master.ts");
 const { db } = await import("./dsp.ts");
 
@@ -45,7 +46,7 @@ if (args[0] === "--map") {
   process.exit(0);
 }
 
-const out = resolve(root, args[0] ?? "public/theseus-sfx.wav");
+const out = resolve(root, args[0] ?? (plato ? "public/plato-sfx.wav" : "public/theseus-sfx.wav"));
 const groups = args[1]?.split(",");
 const full = mixdown();
 // a partial render keeps the full mix's gain, so sketches sound as they will in the film

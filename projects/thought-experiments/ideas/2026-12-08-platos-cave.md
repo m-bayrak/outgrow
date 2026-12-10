@@ -1,7 +1,7 @@
 ---
 date: 2026-12-08
 author: claude
-status: proposed
+status: in progress
 ---
 
 # Plato's Cave
@@ -14,4 +14,6 @@ status: proposed
 - Final words options: "**Turn** around. / The light is you." (recommended) · "Stop watching shadows. / **Walk** out." · "The shadows were yours. / **Step** into the light."
 - Full beats with timings: [`SCRIPT.md`](../SCRIPT.md#2-platos-cave).
 
-**Next.** Candidate for the second short.
+**Revised 2026-12-10.** Montage of ~14 shots, ~25 s. The monster on the wall is the shadow of one small ring of the soul's own chain; scale, a repeated "signature" move and measuring rays that converge in the soul prove the light is its own. Hook: "PLATO'S CAVE" alone at frame 0, then "WHERE'S / THE FIRE?" on the next two cuts; final words "~~WHERE'S~~ YOU'RE THE FIRE. / Every shadow **proves** it." Full shot list in [`SCRIPT.md`](../SCRIPT.md#2-platos-cave).
+
+**Next.** Concept frames in ChatGPT, then coded stills.
