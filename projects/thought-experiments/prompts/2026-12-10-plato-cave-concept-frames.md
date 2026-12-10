@@ -62,7 +62,7 @@ line 2, as large as line 1: Every shadow proves it.  — the word "proves" in or
 Nothing else on screen.
 
 SHOT 14 — 24.5 s, the loop
-The camera has pushed in on the slack chain link from shot 13 until it fills most of the frame: a large white oval ring of about 20 parallel contour lines, its opening at the centre, a faint warm orange glow from above falling on its upper edge. It shows two interlocked links crossing the frame diagonally from the lower left to the upper right, the soul glowing at their joint at about 55–60% of the height: outline and position match the giant shadow of shot 1, so that cutting back to the start reads as one continuous image. No text.
+The camera has pushed in on the slack chain link from shot 13 until it fills the frame, links drawn as tubes of about 20 parallel white contour lines with a faint warm orange glow on their upper edges. It shows two interlocked links crossing the frame diagonally from the lower left to the upper right, the soul glowing at their joint at about 55–60% of the height: outline and position match the giant shadow of shot 1, so that cutting back to the start reads as one continuous image. No text.
 ```
 
 ## Storyboard (optional, one image)
