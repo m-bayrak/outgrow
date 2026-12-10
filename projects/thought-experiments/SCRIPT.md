@@ -66,12 +66,14 @@ Set aside: "Not the same ship. / The same soul.", "`Change` every plank. / `Keep
 
 Revised with the owner on 2026-12-10 for the montage model (`STYLE.md` *Montage*; BRIEF decision 2026-12-10). The story is a synthesis of ideas gathered with [`prompts/2026-12-10-plato-cave-ideation.md`](./prompts/2026-12-10-plato-cave-ideation.md) and Claude's own: about 25 s, ~25 shots.
 
-**Hook** (one word per cut, under the name)
+**Hook** (the name alone at frame 0, then the question across two cuts)
 
 ```
 PLATO'S CAVE
-WHERE'S / THE / FIRE?
+WHERE'S / THE FIRE?
 ```
+
+Frame 0 carries only the name, large: it is the reason to stop, and a lone first word of the question would compete with the image in the second the viewer decides. "THE" rides with "FIRE?" because on its own it holds nothing.
 
 **Our angle.** In Plato the prisoners see shadows cast by a fire behind them. In ours there is no fire behind: the light is the soul's own, and the monster on the wall is only the shadow of its own small chain, blown up by its own light. The film proves this with geometry instead of words, in three steps the viewer can check:
 
@@ -85,9 +87,9 @@ Then the soul turns, moves towards the ring, and the monster shrinks to the shad
 
 | # | Time | World | View | What happens | Word |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0–1.0 s | warm | Prisoner's view | **Frame 0, thumbnail test.** A giant shadow of a chain link fills the frame: a black ring-shaped area bounded by dense white wall contours. The soul, large and bright, is caught in its opening and strikes its inner edge: sparks in flight, a wave rolling through the wall lines. `PLATO'S CAVE` in the top third. | WHERE'S |
-| 2 | 1.0–1.75 s | warm | Macro | The soul hits the edge again; the wall lines flash orange and recoil. | THE |
-| 3 | 1.75–2.6 s | cold | Profile blueprint | **Second hook.** Cut to scale: the giant shadow is cast by one small ring hanging right in front of the light. Dashed rays run from the shadow's edges through the ring and leave the frame on the light side, where a reticle with a question mark waits. Camera pulls back on the last word. | FIRE? |
+| 1 | 0–1.0 s | warm | Prisoner's view | **Frame 0, thumbnail test.** A giant shadow of a chain link fills the frame: a black ring-shaped area bounded by dense white wall contours. The soul, large and bright, is caught in its opening and strikes its inner edge: sparks in flight, a wave rolling through the wall lines. `PLATO'S CAVE`, large, in the top third, and no other text. | — |
+| 2 | 1.0–1.75 s | warm | Macro | The soul hits the edge again; the wall lines flash orange and recoil. | WHERE'S |
+| 3 | 1.75–2.6 s | cold | Profile blueprint | **Second hook.** Cut to scale: the giant shadow is cast by one small ring hanging right in front of the light. Dashed rays run from the shadow's edges through the ring and leave the frame on the light side, where a reticle with a question mark waits. Camera pulls back on the last words. | THE FIRE? |
 | 4 | 2.6–4.5 s | warm | Wall, then chain close-up | The shadow lunges, swelling towards the soul; the ring of chain tightens around it with an elastic snap. The wave knocks the hook text off. | — |
 | 5 | 4.5–6.5 s | cold | Top-down plan | The soul bounces inside the ring, a dotted trajectory; tally marks on the wall count the strikes. | — |
 | 6 | 6.5–9.5 s | alternating | Soul ↔ wall, 0.5–0.75 s cuts | **Signature.** Short left, long right; cut to the wall: the shadow does the same. Again. The soul freezes; the shadow freezes. | — |
