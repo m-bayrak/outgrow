@@ -109,7 +109,7 @@ Then the soul turns, moves towards the ring, and the monster shrinks to the shad
 Every shadow `proves` it.
 ```
 
-The hook phrase returns changed: the soul's trace strikes through `WHERE'S` and `YOU'RE` is written in its place (white). "proves" is the one orange verb. The second line turns the fear itself into the proof of the soul's light.
+The hook phrase returns changed: the soul's trace strikes through `WHERE'S` and `YOU'RE` is written in its place (white). Layout (concept frame `plato-cave-shot-13-c-split.png`): struck `WHERE'S` at the top where the hook's words stood, `YOU'RE THE FIRE.` huge below it, the horizon with the soul and the slack link between the two lines, `Every shadow proves it.` below the horizon; all left-aligned, the bottom quarter clear. "proves" is the one orange verb. The second line turns the fear itself into the proof of the soul's light.
 
 **Sound.** Soft synthesized ASMR as in the 02 versions: a crackle under the warm shots, pencil on paper for the measuring rays and tally marks, chain clinks on the snap and the sag, ~0.5 s of near silence before the turn (shot 8), a glass bell when the rays meet, a knock per arch, a kalimba for the words.
 
