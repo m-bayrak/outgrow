@@ -50,4 +50,5 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Concept-frame prompts for ChatGPT, one per shot (14) plus an optional storyboard sheet, at the owner's request: `prompts/2026-12-10-plato-cave-concept-frames.md`.
 - Storyboard from the owner: `references/images/plato-cave-storyboard-01.png`, row in `REFERENCES.md` with fixes; prompts for shots 3, 9, 10 and 13 sharpened after it.
 - Second storyboard variant: `references/images/plato-cave-storyboard-02.png` (the first renamed `-01`); 02 is the main reference (row in `REFERENCES.md`).
-- Open: full-size shot frames (1, 3, 9, 13 first) as PNG paths; then coded stills on the owner's go-ahead.
+- Shot 1 from the owner: `references/images/plato-cave-shot-01-hook.png`, row in `REFERENCES.md`.
+- Open: full-size shot frames (3, 9, 13 next) as PNG paths; then coded stills on the owner's go-ahead.
