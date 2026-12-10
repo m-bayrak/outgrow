@@ -175,7 +175,7 @@ export const HookPhrase: React.FC<{ t: number; font: string }> = ({ t, font }) =
 const PLAN_C = { x: 540, y: 960 };
 const bouncePt = (k: number): Vec => {
   const a = k * 2.399 + 0.7 + 0.5 * hash01(k + 3);
-  return { x: PLAN_C.x + 190 * Math.cos(a), y: PLAN_C.y + 92 * Math.sin(a) };
+  return { x: PLAN_C.x + 186 * Math.cos(a), y: PLAN_C.y + 86 * Math.sin(a) };
 };
 const planSoul = (t: number): Vec => {
   const b = PLAN_BOUNCES;
@@ -191,12 +191,16 @@ const planSoul = (t: number): Vec => {
   return bouncePt(b.length - 1);
 };
 
-export const Plan: React.FC<{ t: number }> = ({ t }) => {
-  const cam: Cam = { c: PLAN_C, zoom: 1.0 + 0.08 * progress(t, 4.5, 6.5), rot: 0.04 * (t - 5.5) };
+export const Plan: React.FC<{ t: number; which: number }> = ({ t, which }) => {
+  // Two framings: the whole plan, then close on the ring and the tally.
+  const cam: Cam =
+    which === 0
+      ? { c: PLAN_C, zoom: 1.0 + 0.06 * progress(t, 4.5, 5.5), rot: 0.05 * (t - 5) }
+      : { c: { x: PLAN_C.x + 40, y: PLAN_C.y + 90 }, zoom: 1.75 + 0.12 * progress(t, 5.5, 6.5), rot: -0.12 + 0.04 * (t - 6) };
   const S = toScreen(cam);
   const soul = planSoul(t);
-  const lastBounce = PLAN_BOUNCES.filter((b) => b <= t);
-  const nb = lastBounce.length;
+  const hits = PLAN_BOUNCES.map((s, k) => ({ s, at: bouncePt(k) })).filter((h) => h.s <= t && t - h.s < 1.2);
+  const nb = PLAN_BOUNCES.filter((b) => b <= t).length;
   const cave = Array.from({ length: 12 }, (_, k) =>
     sample(240, (u) => {
       const a = u * TAU;
@@ -204,21 +208,47 @@ export const Plan: React.FC<{ t: number }> = ({ t }) => {
       return S({ x: PLAN_C.x + r * Math.cos(a), y: PLAN_C.y + 1.55 * r * Math.sin(a) });
     }),
   );
-  const ring = Array.from({ length: 6 }, (_, k) => {
-    const last = lastBounce[nb - 1] ?? -10;
-    const kick = 6 * dampedSettle(t - last - k * 0.02, 4, 6);
-    const pts = ellipse(PLAN_C, 214 + 9 * k + kick, 112 + 9 * k + kick, 0, 120);
-    return { pts: pts.map(S), heat: pts.map((p) => clamp(heatNear(p, soul, 120) * 1.2)) };
+  const ring = Array.from({ length: 7 }, (_, k) => {
+    const base = ellipse(PLAN_C, 214 + 9 * k, 112 + 9 * k, 0, 160);
+    const heat: number[] = [];
+    const pts = base.map((p) => {
+      let q = p;
+      let h = heatNear(p, soul, 110);
+      for (const hit of hits) {
+        const dt = t - hit.s;
+        const dist = Math.hypot(p.x - hit.at.x, p.y - hit.at.y);
+        const w = Math.exp(-((dist / 120) ** 2));
+        const dx = p.x - PLAN_C.x;
+        const dy = p.y - PLAN_C.y;
+        const l = Math.hypot(dx, dy) || 1;
+        const push = 30 * w * dampedSettle(dt - k * 0.015, 4, 5);
+        q = { x: q.x + (dx / l) * push, y: q.y + (dy / l) * push };
+        h += Math.exp(-(((dist - 560 * dt) / 60) ** 2)) * Math.exp(-2.5 * dt) + w * Math.exp(-6 * dt);
+      }
+      heat.push(clamp(h));
+      return S(q);
+    });
+    return { pts, heat };
   });
-  const path = sample(80, (u) => S(planSoul(4.5 + (t - 4.5) * u)));
+  const path = sample(120, (u) => S(planSoul(4.5 + (t - 4.5) * u)));
   const tally = Array.from({ length: nb }, (_, k) => {
     const grp = Math.floor(k / 5);
     const i = k % 5;
-    const x0 = 640 + grp * 110;
-    const y0 = 1460;
-    if (i === 4) return `M${x0 - 10} ${y0 + 56}L${x0 + 82} ${y0 + 4}`;
-    return `M${x0 + i * 20} ${y0}L${x0 + i * 20 - 4} ${y0 + 64}`;
+    const x0 = 560 + grp * 110;
+    const y0 = 1150;
+    const age = clamp((t - PLAN_BOUNCES[k]) / 0.08);
+    if (i === 4) return `M${x0 - 10} ${y0 + 56}L${lerp(x0 - 10, x0 + 82, age)} ${lerp(y0 + 56, y0 + 4, age)}`;
+    return `M${x0 + i * 20} ${y0}L${x0 + i * 20 - 4 * age} ${y0 + 64 * age}`;
   });
+  const tallyPath = tally.join("").replace(/([\d.]+) ([\d.]+)/g, (_, x, y) => {
+    const q = S({ x: parseFloat(x), y: parseFloat(y) });
+    return `${q.x.toFixed(1)} ${q.y.toFixed(1)}`;
+  });
+  const sparks = PLAN_BOUNCES.flatMap((s, k) => {
+    const b = bouncePt(k);
+    return sparksOf(80 + k, b, Math.atan2(PLAN_C.y - b.y, PLAN_C.x - b.x), s, t, 6, 0.8);
+  }).map((sp) => ({ ...sp, a: S(sp.a), b: S(sp.b) }));
+  const vel = { x: (planSoul(t + 1 / 120).x - planSoul(t - 1 / 120).x) * 60, y: (planSoul(t + 1 / 120).y - planSoul(t - 1 / 120).y) * 60 };
   return (
     <g>
       {cave.map((p, k) => (
@@ -227,9 +257,10 @@ export const Plan: React.FC<{ t: number }> = ({ t }) => {
       {ring.map((l, k) => (
         <Lit key={`r${k}`} pts={l.pts} heat={l.heat} />
       ))}
-      <path d={d(path)} stroke={ORANGE} strokeWidth={3} strokeDasharray="2 12" {...lineProps} />
-      <path d={tally.join("")} stroke="#fff" strokeWidth={4} {...lineProps} />
-      <Soul p={S(soul)} r={22} t={t} />
+      <path d={d(path)} stroke={ORANGE} strokeWidth={3.4} strokeDasharray="2 12" {...lineProps} />
+      <path d={tallyPath} stroke="#fff" strokeWidth={4 * cam.zoom ** 0.5} {...lineProps} />
+      <Sparks sparks={sparks} width={3.2} />
+      <Soul p={S(soul)} r={26 * cam.zoom ** 0.6} vel={vel} t={t} />
     </g>
   );
 };
@@ -241,12 +272,13 @@ export const Above: React.FC<{ t: number }> = ({ t }) => {
   const cam: Cam = { c: { x: 540, y: 960 }, zoom: 1.04 - 0.04 * outCubic(clamp(lt / 1.5)) };
   const S = toScreen(cam);
   const anchor = { x: 46, y: 560 };
-  const end = { x: 530, y: 980 };
+  const sway = 26 * Math.sin(lt * 3.4) * Math.exp(-lt * 0.9);
+  const end = { x: 530 + sway, y: 980 };
   const sag = 120 + 260 * clamp(outBack(clamp(lt / 0.7), 1.6));
   const curve = sagCurve(anchor, end, sag);
   // Chain links along the curve, alternating face-on and edge-on.
   const n = 17;
-  const links: Vec[][] = [];
+  const links: { pts: Vec[]; heat: number }[] = [];
   for (let k = 0; k < n; k++) {
     const u0 = (k + 0.5) / n;
     const p = curve(u0);
@@ -254,8 +286,10 @@ export const Above: React.FC<{ t: number }> = ({ t }) => {
     const ang = Math.atan2(q.y - p.y, q.x - p.x);
     const face = k % 2 === 0;
     const l: Link = { c: p, ang, L: 14, rho: face ? 13 : 4, h: face ? 4 : 1.5 };
-    if (face) links.push(stadium(l, l.h, 48).map(S), stadium(l, -l.h, 48).map(S), stadium(l, 0, 48).map(S));
-    else links.push(stadium(l, l.h, 48).map(S), stadium(l, -l.h, 48).map(S));
+    // A clink runs up the chain from the soul to the anchor as it goes slack.
+    const heat = clamp(Math.exp(-((((1 - u0) - 1.8 * lt) / 0.12) ** 2)) * Math.exp(-1.2 * lt) * 1.3);
+    const offs = face ? [1, -1, 0] : [1, -1];
+    offs.forEach((f) => links.push({ pts: stadium(l, f * l.h, 48).map(S), heat }));
   }
   // The cave's edge (upper left) and the wall sweeping down to the right.
   const edge = Array.from({ length: 10 }, (_, k) =>
@@ -267,7 +301,7 @@ export const Above: React.FC<{ t: number }> = ({ t }) => {
       return S({ x: 420 + k * 26 + 0.00032 * (y + 200) ** 2 + 6 * Math.sin(y / 120 + k), y });
     }),
   );
-  const sh = { x: 790, y: 760 };
+  const sh = { x: 790 + sway * 0.4, y: 760 };
   const shadow = ellipse(sh, 26, 38, 0.5, 60).map(S);
   const shadowIn = ellipse(sh, 10, 20, 0.5, 60).map(S);
   const old = ellipse(sh, 118, 190, 0.5, 90).map(S);
@@ -296,8 +330,8 @@ export const Above: React.FC<{ t: number }> = ({ t }) => {
       {rays.map((r, k) => (
         <path key={`r${k}`} d={d(r)} stroke="#fff" strokeWidth={2} strokeDasharray="10 9" {...lineProps} />
       ))}
-      {links.map((p, k) => (
-        <Lit key={`l${k}`} pts={p} width={1.8} />
+      {links.map((l, k) => (
+        <Lit key={`l${k}`} pts={l.pts} heat={l.pts.map(() => l.heat)} width={1.8} />
       ))}
       <Soul p={S(add(end, { x: -22, y: 6 }))} r={30} t={t} glow={1.1} />
     </g>

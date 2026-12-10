@@ -26,7 +26,8 @@ const cuts: [ShotId, string, number, number?][] = [
   ["profile", "3", 1.75],
   ["inside", "4a", 2.6],
   ["squeeze", "4b", 3.4],
-  ["plan", "5", 4.5],
+  ["plan", "5", 4.5, 0],
+  ["plan", "5", 5.5, 1],
   // 6: signature, soul ↔ wall, 0.5–0.75 s cuts.
   ["sigSoul", "6", 6.5],
   ["sigWall", "6", 7.1],

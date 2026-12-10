@@ -133,8 +133,22 @@ export const ProfileWorld: React.FC<{ t: number; cam: Cam; st: ProfileState }> =
     const n = 40;
     const pts = sample(n, (u) => ({ x: lerp(a.x, b.x, u), y: lerp(a.y, b.y, u) }));
     const heat = pts.map((_, i) => st.rayHeat * clamp((i / n - 0.25) / 0.75));
-    return { pts, heat, k, head: b };
+    // Measuring ticks along the drawn part of the outer rays.
+    const ticks: string[] = [];
+    if (k < 2 && st.rays < 1) {
+      const L = Math.hypot(head.x - to.x, head.y - to.y);
+      const ux = (head.x - to.x) / (L || 1);
+      const uy = (head.y - to.y) / (L || 1);
+      for (let s = 60; s < L; s += 60) {
+        const c = { x: to.x + ux * s, y: to.y + uy * s };
+        const p1 = S({ x: c.x - uy * 9, y: c.y + ux * 9 });
+        const p2 = S({ x: c.x + uy * 9, y: c.y - ux * 9 });
+        ticks.push(`M${p1.x.toFixed(1)} ${p1.y.toFixed(1)}L${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`);
+      }
+    }
+    return { pts, heat, k, head: b, ticks: ticks.join("") };
   });
+  const hint = t < T.turn ? 0.75 * smooth(progress(t, 10.4, T.hush)) : 0;
 
   // The fan of light from the soul.
   const fan =
@@ -183,6 +197,8 @@ export const ProfileWorld: React.FC<{ t: number; cam: Cam; st: ProfileState }> =
       {rays.map((r) =>
         r && st.rays < 1 && st.rays > 0 ? <circle key={`h${r.k}`} cx={r.head.x} cy={r.head.y} r={7} fill="#fff" /> : null,
       )}
+      {rays.map((r) => (r && r.ticks ? <path key={`tk${r.k}`} d={r.ticks} stroke="#fff" strokeWidth={2} {...lineProps} /> : null))}
+      {hint > 0 ? <circle cx={sc.x} cy={sc.y} r={150 * z} fill="url(#glow)" opacity={hint} /> : null}
       {st.reticle > 0 ? <Reticle p={sc} z={z} a={st.reticle} /> : null}
       {st.arc > 0 ? <TurnArc p={sc} r={(st.soulR * 2 + 44) * z} a={st.arc} /> : null}
       {st.dim > 0 ? <Dimension hs={hs} cam={cam} a={st.dim} /> : null}
@@ -272,7 +288,9 @@ export const profileCam = (t: number, which?: number): Cam => {
   const head = { x: lerp(P.face, P.xs, st.rays), y: lerp(P.ys - shadowHalf(0, P.xs), P.ys, st.rays) };
   switch (which) {
     case 1:
-      return { c: head, zoom: 2.2, rot: -0.15 };
+      return t < 10.1
+        ? { c: { x: P.face - 150, y: P.ys - 170 }, zoom: 1.7 + 0.15 * progress(t, 9.5, 10.1), rot: -0.1 }
+        : { c: head, zoom: 2.2, rot: -0.15 };
     case 2:
       return { c: { x: P.xk + 40, y: P.ys - 40 }, zoom: 2.6 };
     case 3:

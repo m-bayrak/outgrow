@@ -65,7 +65,7 @@ export const renderShot = (shot: Shot, t: number): React.ReactNode => {
         </>
       );
     case "plan":
-      return <Plan t={t} />;
+      return <Plan t={t} which={shot.cam ?? 0} />;
     case "sigSoul":
       return (
         <WallWorld
