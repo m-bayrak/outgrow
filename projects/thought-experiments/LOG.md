@@ -47,5 +47,5 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 
 ## 2026-12-10 · claude · claude/busy-benz-902ffe
 - Plato's Cave script redone for the montage model after the owner's analysis (PR #30): ideation request `prompts/2026-12-10-plato-cave-ideation.md`, run by the owner in ChatGPT and Gemini; synthesis chosen by the owner. `SCRIPT.md` section 2 is now a 14-shot list (~25 s): giant shadow of one chain link at frame 0, the small ring revealed at 1.75 s, the shadow repeating the soul's signature move, measuring rays converging in the soul, the shadow shrinking as the soul nears the ring, out over the horizon, loop by a push-in on the slack link. Hook "PLATO'S CAVE / WHERE'S / THE / FIRE?", final words "~~WHERE'S~~ YOU'RE THE FIRE. / Every shadow **proves** it." Two BRIEF decisions; idea file in progress.
-- Concept-frame prompts for ChatGPT (frame 0, the source revealed, final): `prompts/2026-12-10-plato-cave-concept-frames.md`.
-- Open: the owner generates the three frames (PNG paths, not chat attachments); file them in `references/images/`, review against the shot list; then coded stills on the owner's go-ahead.
+- Concept-frame prompts for ChatGPT, one per shot (14) plus an optional storyboard sheet, at the owner's request: `prompts/2026-12-10-plato-cave-concept-frames.md`.
+- Open: the owner generates the frames (PNG paths, not chat attachments); file them in `references/images/`, review against the shot list; then coded stills on the owner's go-ahead.
