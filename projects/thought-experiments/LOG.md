@@ -71,3 +71,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Published version 03 "Plato's Cave" (parent null): master `src/claude/out/final-03.mp4` (1080 × 1920, 60 fps, 23.5 s, crf 18, −14.2 LUFS, not committed), web copy and poster `docs/media/thought-experiments/03-claude-plato-cave.{mp4,jpg}` (poster at 0 s, frame 0), `project.json`, site data, README row.
 - Open: master as a GitHub Release when asked; push and PR when asked; read its first-19-hour "stayed" share against the four earlier shorts.
 - Master of version 03 attached to GitHub Release `thought-experiments-03` (tag on 3cbd7a4); `master` link added in `project.json`, site data rebuilt.
+- YouTube Shorts post for version 03 (title, description, pinned comment): `ideas/2026-12-10-plato-cave-publication.md`.
