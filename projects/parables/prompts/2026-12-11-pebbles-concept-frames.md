@@ -286,16 +286,16 @@ Make 2 separate images:
   B — a scale: a balance beam of white contour lines, the black pebble on one pan, the white outline on the other, balanced, the soul at the pivot; text above.
 ```
 
-### SHOT 17 — 16.6 s, courtroom: the crown over his eyes (key; comic)
+### SHOT 17 — 16.6 s, courtroom: he sinks into his collar (key; comic)
 
 ```text
-Using the SHARED STYLE above and the attached sheets: the COURTROOM era, in the floating frame. The jury, in two rows, all turn their heads to look at the king, the plaintiff in a crimson robe; the girl in her orange coat stands calmly at the bench; the father, the defendant, peeks out from behind his empty purse. The king's oversized crown slowly slides down over his eyes, as if he wants to disappear.
+Using the SHARED STYLE above and the attached sheets: the COURTROOM era, in the floating frame. The jury, in two rows, all turn their heads to look at the king, the plaintiff in a crimson robe; the girl in her orange coat stands calmly at the bench; the father, the defendant, peeks out from behind his empty purse. The king, with no crown on his head (a crown embroidered on his chest), slowly sinks down into his high crimson robe like a turtle into its shell, until the collar covers his face up to the eyes; only his complete small head's eyes and neat hair show above it, darting toward the jury, as if he wants to disappear.
 On the black ground above the frame, left-aligned, large, exactly two lines:
 UNLESS HIS MAJESTY
 FANCIED CONFESSING.
 Make 2 separate images:
   A — the jury in the foreground from behind, all heads turned toward the king in the middle distance.
-  B — close-up of the king, the crown halfway over his eyes, the jury reflected in the crown's points.
+  B — close-up of the king sunk into his collar up to the eyes, the embroidered crown on his chest large in the foreground (wide-angle), the jury's eyes small behind him.
 ```
 
 ### SHOT 18 — 19.8 s, palace: debt forgiven, wedding cancelled (key)
@@ -353,7 +353,7 @@ Using the SHARED STYLE above and the attached sheets, make one vertical storyboa
 14 (10 s) the same composition in the palace, game show and courtroom;
 15 (11.2 s) game show: a black pebble, the host swallows his words, "BLACK.";
 16 (12.4 s) red: one black, one white outline, "SO HERS WAS WHITE.";
-17 (16.6 s) courtroom: the jury stares, the crown slides over his eyes;
+17 (16.6 s) courtroom: the jury stares, the king sinks into his collar up to the eyes;
 18 (19.8 s) palace: the debt note torn, the ring rolls back;
 19 (22 s) "He fixed the game. / She changed the question." with "changed" orange;
 20 (25 s) the king's hand picks up two black pebbles, as in panel 1.

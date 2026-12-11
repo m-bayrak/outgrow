@@ -20,7 +20,7 @@ Follows [`STYLE.md`](../../STYLE.md) for montage, opening, ending, typography an
 - **Voice-over** in English plus captions, so it works muted.
 - **Four eras: palace, office, TV game show, courtroom.** Everything is the same, only the surface changes. Rules: the pebbles never change (the anchor); an era changes only on a match cut with the same composition and gesture; each character keeps one trait across eras. Setup and turn (0–7.5 s) stay in the palace; eras alternate from ~9 s, one line per era; the end returns to the palace for the loop.
 - **Contrast inserts** (≤1 s each): macro of a black pebble; top-down plan of the yard with the dotted fall path; X-ray cross-section of the bag; the king's wide-angle view of her and hers of him.
-- **Comic beats** never mock the girl: she is the smart one and the hero. The king's frozen wink, the swallowed denial, the crown over his eyes; the bag "sighs" as it fills; a tiny pebble lands with a meteor-sized boom.
+- **Comic beats** never mock the girl: she is the smart one and the hero. The king's frozen wink, the swallowed denial, the king sinking into his collar; the bag "sighs" as it fills; a tiny pebble lands with a meteor-sized boom.
 
 ### Characters
 
@@ -55,7 +55,7 @@ Voice: Kokoro `bm_george`, speed 1.1 (placeholder; see *Voice-over*). Times meas
 | 11.2 | Black. | Game show: the drum gives up a black pebble. The king opens his mouth, sees the witnesses, closes it. |
 | 12.4 | He'd promised one of each. | Red dimension: the promised pair; the empty place becomes a white outline. |
 | 14.6 | So hers was white. | |
-| 16.6 | Unless His Majesty fancied confessing. | Courtroom: the jury looks at him; the crown slides over his eyes. |
+| 16.6 | Unless His Majesty fancied confessing. | Courtroom: the jury looks at him; he sinks into his crimson collar up to the eyes. |
 | 19.8 | Debt forgiven. Wedding cancelled. | Palace: the debt note torn up, the ring goes back to the king. |
 | 22–25 | — | **Final words:** "He fixed the game. / She **changed** the question." ("changed" in orange), held ~2.5 s. |
 | end | — | **Loop:** the king's hand picks up two black pebbles, as in frame 0. |
@@ -86,3 +86,4 @@ Newest last. Add a row when a direction is settled with the owner.
 | 2026-12-11 | Concept frames before coded stills, starting with a character and style sheet; test on three shots whether they improve the coded result. | The owner wants to test whether concept frames raise quality. |
 | 2026-12-11 | Drawing manner: direction F, elongated editorial (`references/images/pebbles-sheet-01b-f-editorial.png`, study `s1f`); E, shadow-puppet theatre (`s1e`), kept in reserve for a later parable. | The owner liked F most: the most adult girl, a comic king. E is the most distinctive look and the easiest to animate as jointed puppets. |
 | 2026-12-11 | Close shots use a wide-angle look: the hand, bag or pebble nearest the lens strongly enlarged. | The owner liked the enlarged reaching hand in the sheets; it gives depth and drama to small gestures. |
+| 2026-12-11 | Outside the palace the king wears crown motifs, not a crown (SHEET 2, `s2`); in the courtroom he sinks into his collar up to the eyes instead of the crown sliding over them. | Approved with SHEET 2; the gag keeps the same "I want to disappear" in front of the witnesses. |
