@@ -796,6 +796,18 @@
       ]
     },
     {
+      "id": "parables",
+      "title": "Parables",
+      "statement": "Old parables of wit, one per short: someone small beats a rigged game by changing the question.",
+      "format": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "versions": [],
+      "studies": []
+    },
+    {
       "id": "straight-nail",
       "title": "Straight Nail",
       "statement": "Staying straight under the hammer hurts, but the nail that does not bend is the one that can hold a picture of its own.",

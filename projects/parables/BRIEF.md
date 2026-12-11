@@ -1,0 +1,86 @@
+# Parables — brief
+
+A series of old parables of wit, one per short: someone small beats a rigged game or a stronger opponent by changing the question. The first is the parable of the girl, the king and the pebbles. Agreed with the owner on 2026-12-11 (filed from `inbox/2026-12-11-parable-girl-king-pebbles/`; the raw ideation request is in `prompts/2026-12-11-pebbles-ideation.md`).
+
+Read first: [`STYLE.md`](../../STYLE.md) (*Opening and ending* and *Montage*, with the rules added on 2026-12-11 after Plato's Cave), [`PUBLISHING.md`](../../PUBLISHING.md) (*YouTube Shorts*), [`projects/thought-experiments/references/REFERENCES.md`](../thought-experiments/references/REFERENCES.md) (Kevin Ngo films: contrast cuts, bursts of short shots).
+
+## Core statement
+
+**He fixed the game. She changed the question.**
+
+## Story
+
+The father owes the king. The king **publicly, before witnesses**, promises one black and one white pebble in a bag: black, she marries him; white, the debt is forgiven; refuse, her father goes to jail. She sees him put in two black ones. She draws one and, in one continuous, deliberate move (bag → closed fingers → path), lets it fall among countless pebbles. "Show us the one left." It is black; he promised one of each, so hers was white. He cannot deny it without confessing. The witnesses are required: without them the ending does not hold.
+
+## Art direction
+
+Follows [`STYLE.md`](../../STYLE.md) for montage, opening, ending, typography and format. Deliberate exceptions, agreed with the owner because Plato's Cave showed that an abstract frame 0 loses viewers and a story with people needs to read at once:
+
+- **Colour and two worlds.** The earthly world: warm, saturated, illustrated colour scenes inside a floating frame with irregular, cropped, slightly moving edges. The other dimension (her thinking): a deep red background with our white contour lines and the orange soul (`#ff6a00`). Our own palette; take Kevin Ngo's principles (saturated, the hero on the brightest object, contrast cuts), not his colours.
+- **Voice-over** in English plus captions, so it works muted.
+- **Four eras: palace, office, TV game show, courtroom.** Everything is the same, only the surface changes. Rules: the pebbles never change (the anchor); an era changes only on a match cut with the same composition and gesture; each character keeps one trait across eras. Setup and turn (0–7.5 s) stay in the palace; eras alternate from ~9 s, one line per era; the end returns to the palace for the loop.
+- **Contrast inserts** (≤1 s each): macro of a black pebble; top-down plan of the yard with the dotted fall path; X-ray cross-section of the bag; the king's wide-angle view of her and hers of him.
+- **Comic beats** never mock the girl: she is the smart one and the hero. The king's frozen wink, the swallowed denial, the crown over his eyes; the bag "sighs" as it fills; a tiny pebble lands with a meteor-sized boom.
+
+### Characters
+
+Each reads at thumbnail size from one trait, the same in every era. The trait column is agreed; the era costumes are Claude's proposal, to be settled by the character sheet.
+
+| Character | Trait | Palace | Office | Game show | Courtroom |
+| --- | --- | --- | --- | --- | --- |
+| The girl (hero) | clearly adult, orange clothes (links her to the soul), a long braid | orange dress | orange suit | orange jumpsuit, contestant badge | orange coat, standing at the bench |
+| The king | small head, big pear-shaped body, crimson, an oversized three-pointed crown | crimson cloak, crown | crimson suit, crown logo on the tie | host in a crimson tux, crown-shaped mic | judge in crimson robe, crown on the gavel stand |
+| The father | tall and thin, a huge empty purse | ragged tunic | clerk with an empty wallet | contestant's dad in the audience | defendant |
+| Witnesses | two figures, always watching | courtiers | colleagues | studio audience | jury |
+
+## Hook
+
+- **Frame 0** (palace): the girl between the king's huge ring and his palm with two black pebbles; the second pebble is already rolling into the bag and her eyes follow it. Caption: **"BOTH BLACK. HOW DOES SHE WIN?"**
+- **Second hook, 1.0–1.8 s: burst of eras**, four shots of ~0.2 s, the same gesture: two black pebbles drop into the bag (palace), an envelope on a desk (office), a lottery drum (game show), an evidence bag (courtroom). Back to the palace.
+
+## Beats
+
+Voice: Kokoro `bm_george`, speed 1.1 (placeholder; see *Voice-over*). Times measured from the render.
+
+| Time | Voice | Picture |
+| --- | --- | --- |
+| 0.0 | Both black. She noticed. | Frame 0 (above) |
+| 1.0–1.8 | — | Burst of eras |
+| 1.8 | — | Red dimension: the bag as a closed contour with two dark points |
+| 2.3 | White: debt forgiven. Black: marry the king. | Captions one at a time next to the action. The king winks at us, sees she is looking at his palm, freezes. The bag "sighs" as it fills. |
+| 5.3 | Refuse: Dad's jailed. | Guards by the father. She already reaches for the bag. |
+| 6–7 | — | Red dimension: the lines of attention slide from her fingers to the bag, led by the soul. Cuts speed up 6.2 → 6.8 → 7.2 s. |
+| **7.5** | She dropped hers. | **The turn.** One move: bag → closed fingers → path. A tiny pebble lands with a meteor-sized boom. |
+| 9.1 | "Show us the one left." | Office: she points at the envelope. Witnesses lean in. |
+| 11.2 | Black. | Game show: the drum gives up a black pebble. The king opens his mouth, sees the witnesses, closes it. |
+| 12.4 | He'd promised one of each. | Red dimension: the promised pair; the empty place becomes a white outline. |
+| 14.6 | So hers was white. | |
+| 16.6 | Unless His Majesty fancied confessing. | Courtroom: the jury looks at him; the crown slides over his eyes. |
+| 19.8 | Debt forgiven. Wedding cancelled. | Palace: the debt note torn up, the ring goes back to the king. |
+| 22–25 | — | **Final words:** "He fixed the game. / She **changed** the question." ("changed" in orange), held ~2.5 s. |
+| end | — | **Loop:** the king's hand picks up two black pebbles, as in frame 0. |
+
+## Voice-over
+
+- Placeholder: local Kokoro (Apache 2.0) via `kokoro-onnx`, installed outside the repo in `~/tools/kokoro` (`.venv` with Python 3.12, `kokoro-v1.0.onnx`, `voices-v1.0.bin`). [`tools/voice-over.py`](./tools/voice-over.py) renders each line, a joined `narration.wav` with the gaps and `timing.json`: `~/tools/kokoro/.venv/bin/python -I projects/parables/tools/voice-over.py <out-dir> 1.1`.
+- **Final voice:** the owner records it in a third-party service with accents, **after the motion draft is approved** (text and pace fixed), before the final render: one WAV per line, dry, pace close to Kokoro (±10 % is fine). Check that the service plan allows commercial use.
+- Sound effects and comic non-word voices synthesized in code as in the 02 versions (`skills/outgrow-style/assets/reference-audio/`).
+
+## Next
+
+Concept frames from ChatGPT (`prompts/2026-12-11-pebbles-concept-frames.md`), a character and style sheet first. Then a quality test: for frame 0, the era burst and the turn, a coded still built from the chosen concept against one built without it. Then stills: 6–9 key frames on one sheet plus a check of the first 2.5 s; then a motion draft with the Kokoro voice.
+
+## Decisions
+
+Newest last. Add a row when a direction is settled with the owner.
+
+| Date | Decision | Why |
+| --- | --- | --- |
+| 2026-12-11 | First parable: the girl, the king and the pebbles, told simply with an English voice-over. | After Plato's Cave: simpler, clearer, one story a viewer can retell. |
+| 2026-12-11 | Colour, two worlds: illustrated earthly scenes in a floating cropped frame; a red dimension with white contour lines and the orange soul for her thinking. | A recognisable person in trouble at frame 0; the soul keeps the studio's signature. |
+| 2026-12-11 | The king's promise is public, before witnesses. | Without witnesses the ending does not hold. |
+| 2026-12-11 | Four eras (palace, office, game show, courtroom) alternating by match cuts; the pebbles never change. | Shows the parable is timeless; a match cut is a strong, readable change of shot. |
+| 2026-12-11 | Frame 0 caption "BOTH BLACK. HOW DOES SHE WIN?"; the era burst is the second hook at 1.0–1.8 s; the turn at 7.5 s. | STYLE rules after Plato's Cave: the question at frame 0, the turn by ~8 s. |
+| 2026-12-11 | Final words "He fixed the game. / She changed the question.", "changed" in orange; loop to the king's hand with two black pebbles. | Two short lines, one verb; loop through an object. |
+| 2026-12-11 | Kokoro `bm_george` ×1.1 as the placeholder voice; the owner records the final voice after the motion draft is approved. | Timing can be built now; the final voice needs fixed text and pace. |
+| 2026-12-11 | Concept frames before coded stills, starting with a character and style sheet; test on three shots whether they improve the coded result. | The owner wants to test whether concept frames raise quality. |

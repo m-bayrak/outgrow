@@ -7,7 +7,7 @@ used_for: []
 
 # The pebbles parable — ideation request
 
-Written by Claude for the owner to run in other assistants before the script is fixed: alternative tellings, frame-0 options, a tighter voice-over, comic inserts, the two-world mechanics, final words, related parables and a critique of our draft. Answers are raw material; what is chosen goes into the new project's script and brief. When the project is created, move this file to its `prompts/` folder.
+Written by Claude for the owner to run in other assistants before the script is fixed: alternative tellings, frame-0 options, a tighter voice-over, comic inserts, the two-world mechanics, final words, related parables and a critique of our draft. Answers are raw material; what is chosen goes into the new project's script and brief.
 
 Run by the owner in ChatGPT and Gemini on 2026-12-11 (answers not stored). Taken: from ChatGPT, the public promise of one pebble of each colour before witnesses as the key to the ending, voice-over A (turn at 7.5 s), frame-0 image (the girl between the ring and two black pebbles), the red-dimension ideas "frame of attention" and "two places in the bag", the gags of the frozen wink, the swallowed denial and the crown over the eyes, the characters, the final words "He fixed the game. / She changed the question." and the loop; from Gemini, the bag as a closed contour, the sighing bag and the meteor-sized boom of a tiny pebble. Not taken: Gemini's voice-overs, which state the trick aloud ("Only black pebbles were in it"). The owner added contrast inserts, four eras (palace, office, game show, courtroom) and the caption "BOTH BLACK. HOW DOES SHE WIN?"; the era burst as the second hook was Claude's.
 
