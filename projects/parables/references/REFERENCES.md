@@ -7,6 +7,10 @@
 | `pebbles-sheet-01-a-paper-cut.png` (Codex, 2026-12-11) | SHEET 1, style A, flat paper-cut: hard flat shapes, one shadow shape per colour, no outlines. The identity and layout master for B and C. |
 | `pebbles-sheet-01-b-graphic-line.png` (Codex, 2026-12-11) | SHEET 1, style B, bold graphic line: the same sheet with even dark ink outlines. |
 | `pebbles-sheet-01-c-soft-rounded.png` (Codex, 2026-12-11) | SHEET 1, style C, soft rounded: simplest geometry (the king is an egg with a crown). |
+| `pebbles-sheet-01b-d-geometric.png` (Codex, 2026-12-11) | SHEET 1b, direction D, geometric primitives: the easiest to code; the girl reads young (round face) and her orange is small in frame 0. |
+| `pebbles-sheet-01b-e-shadow-puppet.png` (Codex, 2026-12-11) | SHEET 1b, direction E, shadow-puppet theatre: jointed silhouettes with pivot dots (animate as rotating segments); the clearest gesture and most orange in the frame 0 thumbnail. The king's crimson face reads a little devilish. |
+| `pebbles-sheet-01b-f-editorial.png` (Codex, 2026-12-11) | SHEET 1b, direction F, elongated editorial: the most elegant and adult girl; frame 0 reads well; harder to code than D or E. |
+| `pebbles-sheet-01b-g-big-heads.png` (Codex, 2026-12-11) | SHEET 1b, direction G, big heads and hands: the most expressive faces at thumbnail size, but a generic cartoon look and the hardest to draw in code. |
 
 ## External references (not stored)
 
