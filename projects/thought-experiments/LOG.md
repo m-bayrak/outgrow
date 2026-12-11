@@ -72,3 +72,8 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Open: master as a GitHub Release when asked; push and PR when asked; read its first-19-hour "stayed" share against the four earlier shorts.
 - Master of version 03 attached to GitHub Release `thought-experiments-03` (tag on 3cbd7a4); `master` link added in `project.json`, site data rebuilt.
 - YouTube Shorts post for version 03 (title, description, pinned comment): `ideas/2026-12-10-plato-cave-publication.md`.
+
+## 2026-12-11 · claude · claude/plato-cave-lessons
+- Owner shared the first 15 hours of Plato's Cave 03 on YouTube (numbers kept out of the repo): the lowest "stayed to watch" share of all shorts so far, and the average view ended near the turn (~12 s).
+- Reading, agreed with the owner: frame 0 was an abstract black shape with the name alone (question only at 1–1.75 s); 8 s of diagram shots before the turn. Rules added to `STYLE.md` (*Opening and ending*, *Montage*), mirrored in `skills/outgrow-style/` (`SKILL.md`, `references/style.md`); conclusion in `PUBLISHING.md` (*YouTube Shorts*); BRIEF decision.
+- Next (owner's choice): the parable of the girl, the king and the pebbles, told simply, with voice-over and in colour; brief to be agreed.
