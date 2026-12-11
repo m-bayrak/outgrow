@@ -116,6 +116,78 @@
       "image": "media/parables/studies/s3.jpg",
       "source": "projects/parables/references/images/pebbles-sheet-03-two-worlds-f.png",
       "note": "Left: a palace scene in the floating frame, the crown breaking out over its edge, three frame-edge variants (clean cuts, torn paper, two cards). Right: the red dimension, the bag as a family of white contour lines with two black pebbles, the soul at the girl's fingertip."
+    },
+    {
+      "id": "f1a1",
+      "title": "Frame 0 — A, three-part",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "s3",
+      "group": "Frame 0",
+      "status": "explored",
+      "image": "media/parables/studies/f1a1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-01-a1-three-part.png",
+      "note": "The king's hand and the bag between the king and the girl; her eyes look sideways out of the frame, not at the pebble."
+    },
+    {
+      "id": "f1b1",
+      "title": "Frame 0 — B, over her shoulder",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "s3",
+      "group": "Frame 0",
+      "status": "proposed",
+      "image": "media/parables/studies/f1b1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-01-b1-over-shoulder.png",
+      "note": "Claude's pick: her eyes follow the falling pebble, the king's smug face and crown above, the large caption; reads at thumbnail size. The bag sits low, in the zone the phone interface covers."
+    },
+    {
+      "id": "f1c1",
+      "title": "Frame 0 — C, girl in the ring",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "s3",
+      "group": "Frame 0",
+      "status": "explored",
+      "image": "media/parables/studies/f1c1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-01-c1-ring.png",
+      "note": "A clever idea (her face reflected in the ring), but at thumbnail size she disappears: only a hand and a bag remain."
+    },
+    {
+      "id": "f1a2",
+      "title": "Frame 0 — A, second take",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "s3",
+      "group": "Frame 0",
+      "status": "explored",
+      "image": "media/parables/studies/f1a2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-01-a2-three-part.png",
+      "note": "As A, smaller caption."
+    },
+    {
+      "id": "f1b2",
+      "title": "Frame 0 — B, second take",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "s3",
+      "group": "Frame 0",
+      "status": "explored",
+      "image": "media/parables/studies/f1b2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-01-b2-over-shoulder.png",
+      "note": "The strongest wide-angle hand, but the girl's face is cropped and her eyes hidden."
+    },
+    {
+      "id": "f1c2",
+      "title": "Frame 0 — C, second take",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "s3",
+      "group": "Frame 0",
+      "status": "explored",
+      "image": "media/parables/studies/f1c2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-01-c2-ring.png",
+      "note": "As C, smaller caption."
     }
   ]
 }

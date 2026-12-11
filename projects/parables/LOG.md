@@ -14,3 +14,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - SHEET 3 (props and the two worlds) from the owner, study `s3` (proposed): the red dimension half is the coding reference for that world; the girl's dreamy look at the king must not recur. Frame-edge variant to choose (A clean cuts, B torn, C two cards).
 - With the owner: floating frame variant A (clean cuts); card stack (variant C) to try for the era burst (SHOT 2 alternative D); the red dimension can also carry feelings, forebodings, reflection or contrast (SHARED STYLE, BRIEF decisions).
 - Floating frame is an open question for the owner: SHOT 1, 2 and 11 also get a full-bleed variant to compare (prompts, step 3).
+- SHOT 1 (frame 0) concepts from the owner: six images (A–C, two takes), studies `f1a1`–`f1c2`; frame 0 keeps the floating frame (owner). Claude's pick B1 (`f1b1`), with the wide-angle hand of B2.
