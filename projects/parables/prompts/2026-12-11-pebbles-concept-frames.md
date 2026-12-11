@@ -66,6 +66,28 @@ Sections of the sheet, left to right:
 6. THUMBNAIL TEST: the three main characters as tiny silhouettes (as on a phone feed), each still recognisable from its one trait: the braid and orange, the pear body and crown, the tall thin figure with the empty purse.
 ```
 
+### SHEET 1b — four genuinely different directions
+
+Added after the first run of SHEET 1 (`references/images/pebbles-sheet-01-*.png`): Codex drew A first and used it as the reference for B and C, so the three came out as one design in three finishes. The owner asked for alternatives that really differ. Run each direction **in a new chat, with no reference image attached** (not the earlier sheets), with the SHARED STYLE block; ignore its line about attached sheets.
+
+```text
+Using the SHARED STYLE above, but WITHOUT any reference image (ignore the line about attached sheets; design the characters from scratch), make a landscape character and style sheet, 3:2, on flat cream #f6ead2, small neat black section labels. Make FOUR separate images, one per DIRECTION below. Each direction is a different design, not a different finish of the same design: change the shape language, the proportions, the faces, how colour is applied and how the characters are built. Keep only what must stay: the palette and hex codes, the girl's orange and long braid, the king's crimson, pear body and oversized three-pointed crown, the father's height and huge EMPTY purse, the black and white pebbles. Do not reuse a medieval storybook look in all four.
+
+  D — GEOMETRIC PRIMITIVES: every character built from a few pure shapes like a modern poster: the king a large crimson pear or egg with a tiny circle head and a giant three-triangle crown; the girl a tall orange triangle or trapezoid with a circle head and the braid as a long chain of small dark circles over her shoulder; the father a very tall thin rectangle, a tiny head, and the purse a huge open half-circle. Faces: two dots and two short eyebrow strokes. Hard edges, no shading at all.
+  E — SHADOW-PUPPET THEATRE: characters as flat solid silhouettes, as in a folk shadow-puppet play, with jointed limbs and visible pivot dots at the joints, very few interior cut-out details (an eye hole, a pattern of holes in the cloak, the crown points); coloured like translucent coloured screens lit from behind, a warm glow at the edges. The silhouette must carry everything: profile views dominate.
+  F — ELONGATED EDITORIAL: tall, stylised, long-limbed figures with small heads, bold diagonal poses, like a mid-century modern editorial illustration: limited flat colour laid slightly off-register over shapes, simple line accents only for the features, lots of negative space. The king is still pear-shaped, but exaggerated: a tiny head on a huge sloping body.
+  G — BIG HEADS AND HANDS, FOR CLOSE-UPS: a design made for close shots on a phone: large heads (about one third of the body), very large expressive hands, chunky simple bodies; big readable eye shapes with clear pupils and strong eyebrows; the king's ring the size of his eye; the girl's braid thick and bright against her orange. Still clearly adult, not babyish.
+
+Sections of each sheet, left to right:
+1. LINEUP at the same scale against a height line: the girl, the king, the father, two palace witnesses. Front or the direction's natural view, full body.
+2. THE GIRL AND THE KING in three-quarter view and in profile.
+3. EXPRESSIONS, heads only, each clearly different from the others: the girl noticing (sideways glance), the girl's quiet half-smile; the king winking at the viewer (one eye shut, big grin), the king FROZEN mid-wink (one eye shut, mouth a flat stuck line, sweat drop), the king swallowing his words (cheeks puffed, gulp), the crown slipped over his eyes; the father sweating.
+4. PROPS: the king's palm with the heavy ring and two black pebbles; the plum velvet drawstring bag; the father's huge EMPTY purse, open, upside down, nothing in it (a purse, not a basket); the black and white pebbles.
+5. FRAME 0 TEST: one small vertical 9:16 panel in this direction: the king's ringed palm dropping the second black pebble into the bag, the girl's eyes following it, inside an irregular cut-paper floating frame on black, the caption on the black above it: BOTH BLACK. HOW DOES SHE WIN?
+6. THUMBNAIL TEST: the frame 0 panel repeated very small, as on a phone feed, plus the three main characters as tiny silhouettes.
+The girl's long braid must be visible in front view (over her shoulder, contrasting with her dress).
+```
+
 ### SHEET 2 — the four eras (after choosing a style)
 
 ```text
