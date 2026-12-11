@@ -11,6 +11,7 @@
 | `pebbles-sheet-01b-e-shadow-puppet.png` (Codex, 2026-12-11) | SHEET 1b, direction E, shadow-puppet theatre (kept in reserve for a later parable): jointed silhouettes with pivot dots (animate as rotating segments); the clearest gesture and most orange in the frame 0 thumbnail. The king's crimson face reads a little devilish. |
 | `pebbles-sheet-01b-f-editorial.png` (Codex, 2026-12-11) | **Chosen.** SHEET 1b, direction F, elongated editorial: the most elegant and adult girl; frame 0 reads well; harder to code than D or E. |
 | `pebbles-sheet-01b-g-big-heads.png` (Codex, 2026-12-11) | SHEET 1b, direction G, big heads and hands: the most expressive faces at thumbnail size, but a generic cartoon look and the hardest to draw in code. |
+| `pebbles-sheet-02-four-eras-f.png` (Codex, 2026-12-11) | SHEET 2, the four eras in direction F. Faces and bodies hold across eras; pebbles identical. To fix: the king has no crown on his head outside the palace, which breaks the courtroom gag (crown over his eyes); the office wallet reads as a book; the girl's office suit and game-show jumpsuit look alike. |
 
 ## External references (not stored)
 

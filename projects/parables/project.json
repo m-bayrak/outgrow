@@ -92,6 +92,18 @@
       "image": "media/parables/studies/s1g.jpg",
       "source": "projects/parables/references/images/pebbles-sheet-01b-g-big-heads.png",
       "note": "The most expressive faces, but a generic cartoon look and hard to draw in code."
+    },
+    {
+      "id": "s2",
+      "title": "Sheet 2 — four eras",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "s1f",
+      "group": "Character sheets",
+      "status": "proposed",
+      "image": "media/parables/studies/s2.jpg",
+      "source": "projects/parables/references/images/pebbles-sheet-02-four-eras-f.png",
+      "note": "The four eras in direction F: the same faces and bodies, only costumes and the container change; the pebbles identical in every era."
     }
   ]
 }
