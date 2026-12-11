@@ -200,6 +200,18 @@
       "image": "media/parables/studies/q1.jpg",
       "source": "projects/parables/references/images/pebbles-quality-test-frame0-sheet.jpg",
       "note": "Left to right: the concept frame B1; a coded frame 0 staged from it; a coded frame 0 staged from the brief's words alone, with the same drawing kit. Below, the same at phone-feed size: the concept-led still reads as a story (king, crown, girl, pebble), the brief-led one as a hand over a bag."
+    },
+    {
+      "id": "q2",
+      "title": "Frame 0 from layers — raster against vector",
+      "author": "claude",
+      "date": "2026-12-11",
+      "parent": "q1",
+      "group": "Frame 0",
+      "status": "explored",
+      "image": "media/parables/studies/q2.jpg",
+      "source": "projects/parables/references/images/pebbles-frame0-png-vs-svg-sheet.jpg",
+      "note": "Frame 0 rebuilt from the owner's generated layers and animated in code. Top: raster layers (left) and the same layers traced to vector (right), identical at full size. Bottom, at 2.5× zoom: raster (soft but clean), detailed vector (fringes along thin lines), clean vector (crisp cut-paper shapes, small details lost)."
     }
   ]
 }
