@@ -40,7 +40,7 @@ PALETTE (our own; keep it).
 
 CHARACTERS (keep the one trait of each in every era).
 - THE GIRL, the hero: a clearly adult young woman (about 25), calm and clever, never scared, never mocked. Orange clothes in every era; a long dark braid over one shoulder, visible in front of her orange clothes. Tall, slim, upright.
-- THE KING: a tiny head on a huge sloping pear-shaped body; crimson clothes in every era; an oversized three-pointed lemon-yellow crown (or a crown motif when he cannot wear one); a heavy ring on his right hand. Comic, smug, a little pompous; not monstrous.
+- THE KING: a tiny head on a huge sloping pear-shaped body; crimson clothes in every era; an oversized three-pointed lemon-yellow crown in the palace (in other eras a crown motif instead, and then his head is complete: a small rounded skull with neat hair, never cut flat on top where the crown would sit); a heavy ring on his right hand. Comic, smug, a little pompous; not monstrous.
 - THE FATHER: very tall and thin, stooped, worried; carries a huge EMPTY purse (a soft cloth pouch with drawstrings, never a basket; or an empty wallet) hanging open.
 - WITNESSES: two figures who always watch, muted plum and slate clothes: two courtiers in the palace, two colleagues in the office, a studio audience in the game show, a jury in the courtroom.
 
@@ -91,13 +91,13 @@ The girl's long braid must be visible in front view (over her shoulder, contrast
 
 ### SHEET 2 — the four eras (in direction F)
 
-The owner chose direction F (`references/images/pebbles-sheet-01b-f-editorial.png`); attach it. E (shadow puppets) is kept in reserve for a later parable.
+The owner chose direction F (`references/images/pebbles-sheet-01b-f-editorial.png`); attach it. E (shadow puppets) is kept in reserve for a later parable. First run: `references/images/pebbles-sheet-02-four-eras-f.png` (study `s2`), approved by the owner with one fix: without the crown the king's head looked cut off at the top. The prompt below now asks for a complete head; for a re-run, attach `s2` too and ask to change only the king's head in the office, game show and courtroom rows.
 
 ```text
 Using the SHARED STYLE above and the attached direction F sheet (keep its drawing manner, faces and proportions exactly; the girl's braid visible in front of her clothes; the father's purse a soft cloth pouch, never a basket), make a landscape sheet, 3:2, on flat cream #f6ead2, a grid of 4 rows (eras) by 5 columns, each row labelled at the left in small black text: PALACE, OFFICE, GAME SHOW, COURTROOM.
 Columns: the girl, the king, the father, the witnesses, and THE CONTAINER the pebbles go into.
 - PALACE: girl in a simple orange dress; king in a crimson cloak with the big crown; father in a patched tunic with a huge empty purse; two courtiers; a small dark velvet drawstring bag.
-- OFFICE: girl in an orange suit; king as the boss in a crimson suit, a crown logo on his tie, a tiny crown pin; father as a clerk holding an empty open wallet; two colleagues with coffee cups; a plain cream paper envelope on a desk.
+- OFFICE: girl in an orange suit; king as the boss in a crimson suit, a crown logo on his tie, a tiny crown pin, no crown on his head and his head complete (rounded skull, neat hair, not cut flat on top); father as a clerk holding an empty open wallet; two colleagues with coffee cups; a plain cream paper envelope on a desk.
 - GAME SHOW: girl as a contestant in an orange jumpsuit with a round badge; king as the host in a crimson tuxedo, microphone with a crown-shaped head; father in the front row of the audience holding an empty purse; a studio audience of simple plum and slate figures; a small transparent lottery drum on a stand.
 - COURTROOM: girl in an orange coat at the bench; king as the plaintiff in a crimson robe, a crown embroidered on his chest; father as the defendant, empty purse in his lap; a jury of simple figures in two rows; a clear plastic evidence bag with a seal strip.
 Below the grid, one row: the three pebbles (two black, one white) at real size next to each container, identical in every era.
