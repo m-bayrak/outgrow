@@ -11,7 +11,7 @@ Concept frames for the first parable (script and beats in `BRIEF.md`), written b
 
 How to run them:
 
-1. **Sheet first.** Paste the SHARED STYLE block (under *Prompt*) together with SHEET 1 and get its three style alternatives. Choose one style. Then run SHEET 2 (eras) and SHEET 3 (props and the two worlds) in that style, attaching the chosen SHEET 1 image.
+1. **Sheet first.** Paste the SHARED STYLE block (under *Prompt*) together with SHEET 1 and get its three style alternatives. Choose one style. Then run SHEET 2 (eras) and SHEET 3 (props and the two worlds) in that style, attaching the chosen SHEET 1 image. Done so far: SHEET 1 and SHEET 1b; the owner chose direction F (study `s1f`), and the SHARED STYLE block now names it.
 2. **Every later shot:** attach the chosen sheets as reference images, paste the SHARED STYLE block and one shot. Each shot asks for 2–3 alternatives; ask for them as separate images, one per message if ChatGPT merges them.
 3. Save the results as PNG and send their paths (chat attachments are recompressed). File names: `pebbles-sheet-01-a-<word>.png`, `pebbles-shot-01-b-<word>.png`, and so on.
 
@@ -26,7 +26,8 @@ FORMAT. Vertical 9:16 frame, 1080 x 1920, unless the prompt asks for a sheet. Ke
 
 TWO WORLDS. Every frame is one of two worlds, never a blend.
 
-(1) THE EARTHLY WORLD. A warm, saturated, flat illustrated scene: bold simple shapes, clean edges, one soft shadow tone per colour, no texture noise, no photorealism, no 3D render look, no gradients except a soft glow where stated. Characters are simple and graphic, readable from their silhouette, with small dot eyes and clear eyebrows that carry the expression. The scene sits inside a FLOATING FRAME: an irregular, slightly tilted window (1–3 degrees) with cropped, uneven straight-cut edges, as if cut from paper with a few quick scissor strokes, covering about 80–90% of the canvas. Characters and props are cropped by its edges like a film still; one element may break out over the edge for emphasis. Around the floating frame is pure flat black #000000, with one thin white contour line (#ffffff) following the frame's edge a few pixels outside it.
+(1) THE EARTHLY WORLD. A warm, saturated, flat illustrated scene: bold simple shapes, clean edges, one soft shadow tone per colour, no texture noise, no photorealism, no 3D render look, no gradients except a soft glow where stated. Drawing manner: ELONGATED EDITORIAL (the chosen direction F, see the attached sheet): tall, stylised, long-limbed figures with small heads and bold diagonal poses, like a mid-century modern editorial illustration; flat colour laid slightly off-register over the shapes; simple line accents only for the features; generous negative space.
+CAMERA: close shots use a WIDE-ANGLE look: what is nearest the lens is strongly enlarged by perspective (a hand reaching for the bag, the king's ringed palm, a pebble), the rest of the scene recedes fast behind it, as if shot with a wide lens close up. Use it for every shot where a hand, the bag or a pebble is in the foreground. The scene sits inside a FLOATING FRAME: an irregular, slightly tilted window (1–3 degrees) with cropped, uneven straight-cut edges, as if cut from paper with a few quick scissor strokes, covering about 80–90% of the canvas. Characters and props are cropped by its edges like a film still; one element may break out over the edge for emphasis. Around the floating frame is pure flat black #000000, with one thin white contour line (#ffffff) following the frame's edge a few pixels outside it.
 
 (2) THE RED DIMENSION (her thinking). A flat deep red ground #8a0c13 filling the whole canvas, no gradient, no vignette, no texture, no floating frame. Everything in it is drawn with families of thin, precise, continuous white contour lines (#ffffff, about 2.4 px at 1080 px width), 15–30 parallel lines per form, evenly spaced like a topographic map; smooth, unbroken, never sketchy, no fills, no shading. The one glowing element is THE SOUL: a bright orange point #ff6a00 with a soft halo, short orange sparks flying off it; where it touches lines they flash orange and a ripple bends them (the lines never break). Hands, the bag and paths appear here only as white contour lines. The PEBBLES are the one exception: they look exactly as in the earthly world.
 
@@ -38,9 +39,9 @@ PALETTE (our own; keep it).
 - THE PEBBLES never change in any era or world: smooth, slightly flattened river pebbles, small (a fingertip in size). Black pebbles matte #111111 with one small white highlight; the white pebble cream-white #f4f1ea with a faint shadow.
 
 CHARACTERS (keep the one trait of each in every era).
-- THE GIRL, the hero: a clearly adult young woman (about 25), calm and clever, never scared, never mocked. Orange clothes in every era; a long dark braid over one shoulder. Slim, upright.
-- THE KING: small head on a big pear-shaped body; crimson clothes in every era; an oversized three-pointed lemon-yellow crown (or a crown motif when he cannot wear one); a heavy ring on his right hand. Comic, smug, a little pompous; not monstrous.
-- THE FATHER: very tall and thin, stooped, worried; carries a huge EMPTY purse (or empty wallet) hanging open.
+- THE GIRL, the hero: a clearly adult young woman (about 25), calm and clever, never scared, never mocked. Orange clothes in every era; a long dark braid over one shoulder, visible in front of her orange clothes. Tall, slim, upright.
+- THE KING: a tiny head on a huge sloping pear-shaped body; crimson clothes in every era; an oversized three-pointed lemon-yellow crown (or a crown motif when he cannot wear one); a heavy ring on his right hand. Comic, smug, a little pompous; not monstrous.
+- THE FATHER: very tall and thin, stooped, worried; carries a huge EMPTY purse (a soft cloth pouch with drawstrings, never a basket; or an empty wallet) hanging open.
 - WITNESSES: two figures who always watch, muted plum and slate clothes: two courtiers in the palace, two colleagues in the office, a studio audience in the game show, a jury in the courtroom.
 
 TEXT. Only when a prompt gives exact words. Inter Tight ExtraBold (800), tight letter spacing, left-aligned, English, spelled exactly as given, white #ffffff, set on the black ground outside the floating frame (or on the red ground in the red dimension), large, never over a face. One word may be orange #ff6a00 when the prompt says so. No other text, signs, logos, letters or watermarks anywhere.
@@ -88,10 +89,12 @@ Sections of each sheet, left to right:
 The girl's long braid must be visible in front view (over her shoulder, contrasting with her dress).
 ```
 
-### SHEET 2 — the four eras (after choosing a style)
+### SHEET 2 — the four eras (in direction F)
+
+The owner chose direction F (`references/images/pebbles-sheet-01b-f-editorial.png`); attach it. E (shadow puppets) is kept in reserve for a later parable.
 
 ```text
-Using the SHARED STYLE above and the attached SHEET 1 (keep the chosen drawing manner, faces and proportions exactly), make a landscape sheet, 3:2, on flat cream #f6ead2, a grid of 4 rows (eras) by 5 columns, each row labelled at the left in small black text: PALACE, OFFICE, GAME SHOW, COURTROOM.
+Using the SHARED STYLE above and the attached direction F sheet (keep its drawing manner, faces and proportions exactly; the girl's braid visible in front of her clothes; the father's purse a soft cloth pouch, never a basket), make a landscape sheet, 3:2, on flat cream #f6ead2, a grid of 4 rows (eras) by 5 columns, each row labelled at the left in small black text: PALACE, OFFICE, GAME SHOW, COURTROOM.
 Columns: the girl, the king, the father, the witnesses, and THE CONTAINER the pebbles go into.
 - PALACE: girl in a simple orange dress; king in a crimson cloak with the big crown; father in a patched tunic with a huge empty purse; two courtiers; a small dark velvet drawstring bag.
 - OFFICE: girl in an orange suit; king as the boss in a crimson suit, a crown logo on his tie, a tiny crown pin; father as a clerk holding an empty open wallet; two colleagues with coffee cups; a plain cream paper envelope on a desk.
@@ -116,7 +119,7 @@ Between the halves, a thin vertical white line. No other text.
 
 ```text
 Using the SHARED STYLE above and the attached sheets: the earthly world, the palace, inside the floating frame. This is the thumbnail of the film: it must read on a phone at a glance. Who is in trouble and why: the girl sees that the king has put TWO black pebbles in the bag.
-Action already under way: the king's huge hand with the heavy ring, palm tilted, has just let go of two black pebbles; the second black pebble is in the air, rolling off his fingertips into the open mouth of the small velvet bag, a short motion trail behind it; the first is already half inside. The girl's eyes follow the falling pebble: a sharp sideways glance, eyebrows set, she has noticed. The girl's orange is the brightest thing in the frame.
+Action already under way: the king's huge hand with the heavy ring, palm tilted, has just let go of two black pebbles; the second black pebble is in the air directly above the open mouth of the small velvet bag, falling straight into it (never beside it or past it), a short vertical motion trail behind it; the first is already visible inside the bag. The girl's eyes follow the falling pebble: a sharp sideways glance, eyebrows set, she has noticed. The girl's orange is the brightest thing in the frame.
 On the black ground above the floating frame, at about 6–18% of the height, left-aligned, huge, two lines and no other text:
 BOTH BLACK.
 HOW DOES SHE WIN?

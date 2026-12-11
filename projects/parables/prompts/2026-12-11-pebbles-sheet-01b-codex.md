@@ -2,7 +2,7 @@
 date: 2026-12-11
 author: codex
 tool: Codex image generation (built-in image_gen)
-used_for: []
+used_for: ["s1d","s1e","s1f","s1g"]
 ---
 
 # Pebbles SHEET 1b — Codex's prompts for directions D–G

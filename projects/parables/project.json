@@ -2,7 +2,96 @@
   "id": "parables",
   "title": "Parables",
   "statement": "Old parables of wit, one per short: someone small beats a rigged game by changing the question.",
-  "format": { "width": 1080, "height": 1920, "fps": 60 },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
   "versions": [],
-  "studies": []
+  "studies": [
+    {
+      "id": "s1a",
+      "title": "Sheet A — flat paper-cut",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": null,
+      "group": "Character sheets",
+      "status": "superseded",
+      "image": "media/parables/studies/s1a.jpg",
+      "source": "projects/parables/references/images/pebbles-sheet-01-a-paper-cut.png",
+      "note": "First character sheet; B and C were drawn from it, so the three are one design in three finishes."
+    },
+    {
+      "id": "s1b",
+      "title": "Sheet B — bold graphic line",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": null,
+      "group": "Character sheets",
+      "status": "superseded",
+      "image": "media/parables/studies/s1b.jpg",
+      "source": "projects/parables/references/images/pebbles-sheet-01-b-graphic-line.png",
+      "note": "The same design as A with dark ink outlines."
+    },
+    {
+      "id": "s1c",
+      "title": "Sheet C — soft rounded",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": null,
+      "group": "Character sheets",
+      "status": "superseded",
+      "image": "media/parables/studies/s1c.jpg",
+      "source": "projects/parables/references/images/pebbles-sheet-01-c-soft-rounded.png",
+      "note": "The same design as A with rounded forms."
+    },
+    {
+      "id": "s1d",
+      "title": "Direction D — geometric primitives",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": null,
+      "group": "Character sheets",
+      "status": "explored",
+      "image": "media/parables/studies/s1d.jpg",
+      "source": "projects/parables/references/images/pebbles-sheet-01b-d-geometric.png",
+      "note": "Characters from pure shapes; easy to code, but the girl reads young."
+    },
+    {
+      "id": "s1e",
+      "title": "Direction E — shadow-puppet theatre",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": null,
+      "group": "Character sheets",
+      "status": "explored",
+      "image": "media/parables/studies/s1e.jpg",
+      "source": "projects/parables/references/images/pebbles-sheet-01b-e-shadow-puppet.png",
+      "note": "Jointed silhouettes with pivot dots; the most distinctive look and the clearest frame-0 thumbnail. Kept in reserve for a later parable."
+    },
+    {
+      "id": "s1f",
+      "title": "Direction F — elongated editorial",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": null,
+      "group": "Character sheets",
+      "status": "chosen",
+      "image": "media/parables/studies/s1f.jpg",
+      "source": "projects/parables/references/images/pebbles-sheet-01b-f-editorial.png",
+      "note": "Chosen by the owner: tall stylised figures, the most adult girl, a comic pear-shaped king."
+    },
+    {
+      "id": "s1g",
+      "title": "Direction G — big heads and hands",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": null,
+      "group": "Character sheets",
+      "status": "explored",
+      "image": "media/parables/studies/s1g.jpg",
+      "source": "projects/parables/references/images/pebbles-sheet-01b-g-big-heads.png",
+      "note": "The most expressive faces, but a generic cartoon look and hard to draw in code."
+    }
+  ]
 }
