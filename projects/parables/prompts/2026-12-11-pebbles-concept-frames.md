@@ -13,7 +13,8 @@ How to run them:
 
 1. **Sheet first.** Paste the SHARED STYLE block (under *Prompt*) together with SHEET 1 and get its three style alternatives. Choose one style. Then run SHEET 2 (eras) and SHEET 3 (props and the two worlds) in that style, attaching the chosen SHEET 1 image. Done so far: SHEET 1 and SHEET 1b; the owner chose direction F (study `s1f`), and the SHARED STYLE block now names it.
 2. **Every later shot:** attach the chosen sheets as reference images, paste the SHARED STYLE block and one shot. Each shot asks for 2–3 alternatives; ask for them as separate images, one per message if ChatGPT merges them.
-3. Save the results as PNG and send their paths (chat attachments are recompressed). File names: `pebbles-sheet-01-a-<word>.png`, `pebbles-shot-01-b-<word>.png`, and so on.
+3. **Frame or no frame (open question).** The owner is not yet sure the floating frame helps. For SHOT 1, SHOT 2 and SHOT 11, after the alternatives, ask for one more image of the best alternative with this line added: "FULL-BLEED VARIANT: no floating frame and no black border; the scene fills the whole 9:16 canvas edge to edge; any caption sits on a dark ink #1a1020 band across the top 18% of the canvas." Name it `…-fullbleed.png`. Compare the pairs at thumbnail size.
+4. Save the results as PNG and send their paths (chat attachments are recompressed). File names: `pebbles-sheet-01-a-<word>.png`, `pebbles-shot-01-b-<word>.png`, and so on.
 
 Shot numbers follow the film's order. *Key* shots carry the story; *insert* shots are the contrast cuts (≤1 s each, their times are suggestions); *match* shots are the same composition in all four eras. Add the study ids to `used_for` once images are chosen.
 
