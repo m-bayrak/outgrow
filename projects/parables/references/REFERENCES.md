@@ -12,6 +12,7 @@
 | `pebbles-sheet-01b-f-editorial.png` (Codex, 2026-12-11) | **Chosen.** SHEET 1b, direction F, elongated editorial: the most elegant and adult girl; frame 0 reads well; harder to code than D or E. |
 | `pebbles-sheet-01b-g-big-heads.png` (Codex, 2026-12-11) | SHEET 1b, direction G, big heads and hands: the most expressive faces at thumbnail size, but a generic cartoon look and the hardest to draw in code. |
 | `pebbles-sheet-02-four-eras-f.png` (Codex, 2026-12-11) | SHEET 2, the four eras in direction F. Faces and bodies hold across eras; pebbles identical. **Chosen** by the owner. To fix: without the crown (office, game show, courtroom) the king's head looks cut off flat on top; draw a complete small head. Crown motifs outside the palace stay. Minor: the office wallet reads as a book. |
+| `pebbles-sheet-03-two-worlds-f.png` (Codex, 2026-12-11) | SHEET 3, the two worlds. Take: the crown breaking out over the floating frame; the red dimension as drawn (the bag as a dense family of white contour lines narrowing at the neck, two solid black pebbles inside, the hand in white lines, the soul at the fingertip with short sparks and the lines near it turning orange) as the main reference for coding that world. Fix: the girl looks at the king dreamily, which reads as romance; in every shot she watches his hand or the bag, sharp and calm. |
 
 ## External references (not stored)
 

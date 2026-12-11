@@ -104,6 +104,18 @@
       "image": "media/parables/studies/s2.jpg",
       "source": "projects/parables/references/images/pebbles-sheet-02-four-eras-f.png",
       "note": "The four eras in direction F, approved by the owner: the same faces and bodies, only costumes and the container change; the pebbles identical. Fix: without the crown the king's head looks cut off at the top."
+    },
+    {
+      "id": "s3",
+      "title": "Sheet 3 — props and the two worlds",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "s2",
+      "group": "Character sheets",
+      "status": "proposed",
+      "image": "media/parables/studies/s3.jpg",
+      "source": "projects/parables/references/images/pebbles-sheet-03-two-worlds-f.png",
+      "note": "Left: a palace scene in the floating frame, the crown breaking out over its edge, three frame-edge variants (clean cuts, torn paper, two cards). Right: the red dimension, the bag as a family of white contour lines with two black pebbles, the soul at the girl's fingertip."
     }
   ]
 }
