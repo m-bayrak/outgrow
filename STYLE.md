@@ -51,6 +51,8 @@ Learned from the first published shorts (YouTube Shorts, December 2026): viewers
 - **Frame 0 moves at once.** Sparks from a strike are already in flight and a wave is already rolling through the lines on the first frame, so something visibly changes within the first 0.3 s. The soul is large and bright enough to be the first thing the eye finds, and the scene fills the frame: no large empty area at the start.
 - **The thumbnail test.** Scaled down to a phone feed, frame 0 must read as a picture. The main subject fills most of the frame; never open on a near-black frame with a small point or a thin line (Straight Nail did, and it lost more viewers at the start than any other film, although it moved from frame 0).
 - **Frame 0 is the strongest image of the film**: the protagonist close and large, the brightest colour, the action already under way. It is a promise of what the film holds, not the start of a build-up.
+- **Frame 0 reads without the rest of the film.** A viewer who knows nothing must see who is in trouble and why: a recognisable object, creature or person, not an abstract shape that only the next shot explains. Plato's Cave opened on the giant shadow of a chain link, which reads as an unknown black shape, and kept the fewest viewers at the start of all five shorts.
+- **The question is on screen at frame 0.** A title alone is a label, not a reason to stop. Put the question or the situation (about the viewer, in plain words) in the first frame with the name; split later words across cuts only after it.
 - **A second hook at 1.5–2 s**: a cut to a different scale, world or angle (see *Montage*), for viewers still deciding.
 - **End within 3 s of the final words.** Hold the final read 2–3 s, then cut, so the platform loops straight back to the start. No call-to-action screen ("meaning in the comments", "follow for more") and no epilogue after the message; a question for viewers goes in the pinned comment, not in the film.
 - **Loop through an object.** The last frame returns the object or image of the first, so the restart reads as one film (the seed that is planted at the start is the seed in the hand at the end).
@@ -70,6 +72,8 @@ Learned from the first four shorts (each one unbroken shot) and from studying wi
 - **Vary the angle, not only the distance.** Through the protagonist's eyes (a fisheye or compound-eye view); from above, like a map or a plan; macro; a cross-section; a symmetrical front portrait, like a plate in a scientific atlas; a low horizon; a long view with depth.
 - **Lines as an instrument.** Our thin white lines can measure and explain over the scene: a dotted trajectory, a target reticle, an angle, a vector from source to goal, tally marks counting days, a blueprint with dimensions. One instrument per shot, drawn in, never a static overlay.
 - **Two worlds that alternate.** A full, bright, close shot of the protagonist against a dark diagram of fine lines; a cut between them is the strongest change of all.
+- **Simple first.** One story a viewer could retell after one watch. When the picture alone cannot carry it, words do: short captions, or a voice.
+- **The turn lands by the middle.** In a film of 15–25 s the decisive moment comes by about 8 s; no more than about 2 s of diagram shots in a row before the story moves on. Plato's Cave spent 8 s on diagrams before its turn at 12 s, and the average view ended right there.
 - The camera rules above apply inside each shot. Cut on a movement, at its peak, as with shape changes.
 
 ## Typography
