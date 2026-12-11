@@ -5,17 +5,16 @@ d = os.path.expanduser("~/tools/kokoro/")
 k = Kokoro(d + "kokoro-v1.0.onnx", d + "voices-v1.0.bin")
 out, speed = sys.argv[1], float(sys.argv[2])
 lines = [
- ("l01", "Black pebble — she marries the king.", 0.25),
- ("l02", "White — her father's debt is gone.", 0.5),
- ("l03", "\"A fair game,\" says the king.", 0.6),
- ("l04", "But she saw him pick up two black ones.", 0.7),
- ("l05", "Refuse — her father goes to prison.", 0.3),
- ("l06", "Call him a cheat — she goes with him.", 0.6),
- ("l07", "So she plays.", 0.9),
- ("l08", "Oops.", 0.8),
- ("l09", "\"Never mind. The one left in the bag will tell us which I drew.\"", 0.6),
- ("l10", "It's black.", 0.3),
- ("l11", "So hers was white.", 0.0),
+ ("a01", "Both black. She noticed.", 0.6),
+ ("a02", "White: debt forgiven. Black: marry the king.", 0.3),
+ ("a03", "Refuse: Dad's jailed.", 0.4),
+ ("a04", "She dropped hers.", 0.5),
+ ("a05", "\"Show us the one left.\"", 0.6),
+ ("a06", "Black.", 0.5),
+ ("a07", "He'd promised one of each.", 0.3),
+ ("a08", "So hers was white.", 0.6),
+ ("a09", "Unless His Majesty fancied confessing.", 0.4),
+ ("a10", "Debt forgiven. Wedding cancelled.", 0.0),
 ]
 t, parts, sr, rows = 0.0, [], 24000, []
 for i, text, gap in lines:
