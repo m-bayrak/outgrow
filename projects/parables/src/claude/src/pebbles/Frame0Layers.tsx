@@ -65,6 +65,22 @@ const ABOVE: Poly = [
   [1030, 360],
   [40, 420],
 ];
+// The king's head: its neck centred in the dark collar of the body layer, the neck's
+// cut end below the collar's front edge (measured from the body layer, in canvas px).
+const HEAD = { x: 713, y: 333, w: 340 };
+const COLLAR_FRONT: Poly = [
+  [0, 0],
+  [1080, 0],
+  [1080, 751],
+  [873, 751],
+  [853, 751],
+  [833, 748],
+  [813, 743],
+  [794, 735],
+  [774, 723],
+  [754, 708],
+  [0, 708],
+];
 const pts = (p: Poly) => p.map((q) => q.join(",")).join(" ");
 const clip = (p: Poly) => `polygon(${p.map(([x, y]) => `${x}px ${y}px`).join(",")})`;
 const outer = (p: Poly, d: number) => {
@@ -107,8 +123,11 @@ export const Frame0Layers: React.FC<{ kind: "png" | "svg"; zoom?: number }> = ({
   const scene = (
     <div style={camStyle}>
       <Put kind={kind} l={L.bg} x={0} y={0} w={1080} />
-      <Put kind={kind} l={winking ? L.wink : L.head} x={705} y={300} w={340} origin={[0.33, 0.97]} style={headStyle} />
       <Put kind={kind} l={L.body} x={250} y={690} w={850} />
+      {/* the head sits in the dark collar: drawn over the body, its neck cut by the collar's front edge */}
+      <div style={{ position: "absolute", inset: 0, clipPath: clip(COLLAR_FRONT) }}>
+        <Put kind={kind} l={winking ? L.wink : L.head} x={HEAD.x} y={HEAD.y} w={HEAD.w} origin={[0.3, 0.98]} style={headStyle} />
+      </div>
       <Put kind={kind} l={L.hand} x={300} y={770} w={640} origin={[0.05, 0.3]} style={handStyle} />
       <Put kind={kind} l={L.girl} x={-30} y={720} w={480} origin={[0.5, 0.9]} style={girlStyle} />
       {landed && <Put kind={kind} l={L.pebble} x={590} y={pebY - 24} w={70} />}
@@ -127,7 +146,7 @@ export const Frame0Layers: React.FC<{ kind: "png" | "svg"; zoom?: number }> = ({
         {/* the crown breaks out over the top edge of the frame */}
         <div style={{ position: "absolute", inset: 0, clipPath: clip(ABOVE) }}>
           <div style={camStyle}>
-            <Put kind={kind} l={winking ? L.wink : L.head} x={705} y={300} w={340} origin={[0.33, 0.97]} style={headStyle} />
+            <Put kind={kind} l={winking ? L.wink : L.head} x={HEAD.x} y={HEAD.y} w={HEAD.w} origin={[0.3, 0.98]} style={headStyle} />
           </div>
         </div>
       </div>
