@@ -220,10 +220,10 @@
       "date": "2026-12-11",
       "parent": "f1b1",
       "group": "Era burst",
-      "status": "chosen",
+      "status": "superseded",
       "image": "media/parables/studies/f2a.jpg",
       "source": "projects/parables/references/images/pebbles-shot-02-a-side-view.png",
-      "note": "The hand drops the two pebbles into the container from the upper right; same pose in all four eras. Containers and sets read at thumbnail size; the closest match to frame 0's gesture. Chosen by the owner for the layers."
+      "note": "The hand drops the two pebbles into the container from the upper right; same pose in all four eras. Containers and sets read at thumbnail size; the closest match to frame 0's gesture. Chosen by the owner, then its hand was redrawn (`f2a2`): here the fingers fan out of the back of the hand with no knuckles, the thumb is missing and the ring sits on the knuckle."
     },
     {
       "id": "f2b",
@@ -296,6 +296,18 @@
       "image": "media/parables/studies/f2d0.jpg",
       "source": "projects/parables/references/images/pebbles-shot-02-d0-cascade.png",
       "note": "Codex's first take on D, before the correction to a tight pile: four cards cascading down the canvas, every era readable. A reference for the card stack as motion; the hand comes from the left, unlike A."
+    },
+    {
+      "id": "f2a2",
+      "title": "Era burst — A, hand fixed",
+      "author": "codex",
+      "date": "2026-12-13",
+      "parent": "f2a",
+      "group": "Era burst",
+      "status": "chosen",
+      "image": "media/parables/studies/f2a2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-02-a2-hand-fix.png",
+      "note": "A with the hand redrawn: the back of a right hand with four knuckles, four jointed fingers, the thumb below near the wrist, the ring on the ring finger; the same hand in all four eras. The reference for the era-burst layers."
     }
   ]
 }
