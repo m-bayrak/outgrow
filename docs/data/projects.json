@@ -1117,10 +1117,10 @@
           "date": "2026-12-11",
           "parent": "f1b1",
           "group": "Era burst",
-          "status": "proposed",
+          "status": "chosen",
           "image": "media/parables/studies/f2a.jpg",
           "source": "projects/parables/references/images/pebbles-shot-02-a-side-view.png",
-          "note": "The hand drops the two pebbles into the container from the upper right; same pose in all four eras. Containers and sets read at thumbnail size; the closest match to frame 0's gesture.",
+          "note": "The hand drops the two pebbles into the container from the upper right; same pose in all four eras. Containers and sets read at thumbnail size; the closest match to frame 0's gesture. Chosen by the owner for the layers.",
           "prompts": [
             {
               "file": "projects/parables/prompts/2026-12-11-pebbles-shot-02-codex.md",
@@ -1227,10 +1227,10 @@
           "date": "2026-12-13",
           "parent": "f1b1",
           "group": "Era burst",
-          "status": "proposed",
+          "status": "explored",
           "image": "media/parables/studies/f2c0.jpg",
           "source": "projects/parables/references/images/pebbles-shot-02-c0-close.png",
-          "note": "Codex's first take on C, before the correction to extreme macro: a wide-angle close shot, the ringed hand and the two pebbles large, the container's mouth at the bottom. The most consistent hand and pebbles across eras; the drum is the weakest read.",
+          "note": "Codex's first take on C, before the correction to extreme macro: a wide-angle close shot, the ringed hand and the two pebbles large, the container's mouth at the bottom. The most consistent hand and pebbles across eras; but the hand's geometry is wrong (owner), and the drum is the weakest read.",
           "prompts": [
             {
               "file": "projects/parables/prompts/2026-12-11-pebbles-shot-02-codex.md",
