@@ -308,6 +308,18 @@
       "image": "media/parables/studies/f2a2.jpg",
       "source": "projects/parables/references/images/pebbles-shot-02-a2-hand-fix.png",
       "note": "A with the hand redrawn: the back of a right hand with four knuckles, four jointed fingers, the thumb below near the wrist, the ring on the ring finger; the same hand in all four eras. The reference for the era-burst layers."
+    },
+    {
+      "id": "q3",
+      "title": "Era burst from layers — coded stills",
+      "author": "claude",
+      "date": "2026-12-13",
+      "parent": "f2a2",
+      "group": "Era burst",
+      "status": "proposed",
+      "image": "media/parables/studies/q3.jpg",
+      "source": "projects/parables/references/images/pebbles-shot02-burst-coded-sheet.jpg",
+      "note": "SHOT 2 built in code from the owner's twelve generated layers (EraBurst): each era a floating-frame card landing on the last, 0.2 s each, the pebbles falling across the cuts into the evidence bag. Top: nine frames over 0.8 s. Bottom, at phone-feed size: the coded eras (left) against concept A2 (right)."
     }
   ]
 }
