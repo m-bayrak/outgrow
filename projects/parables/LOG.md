@@ -22,3 +22,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - With the owner: both raster and vector layers are usable; raster is the base, vector by shot (BRIEF decision). Coarser tracing merges a pupil that touches the hair; fine tracing keeps it.
 - Fix from the owner: the king's head and neck sat apart from the body; the neck now sinks into the collar (head behind the body), with a smaller bob around the neck base.
 - The king's head now sits in the dark collar: drawn over the body, its neck cut by the collar's front edge (`COLLAR_FRONT` in `Frame0Layers.tsx`); almost no neck shows. The generated neck is as wide as the collar opening, so the collar's dark inside is covered.
+- Owner: the dark inside of the collar should show around the neck (better look); kept as is for frame 0 for now; the layer prompts' COMMON block now asks for a wide collar and a narrower neck (BRIEF decision).

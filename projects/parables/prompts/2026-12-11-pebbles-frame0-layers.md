@@ -7,7 +7,7 @@ used_for: []
 
 # The pebbles parable — frame 0 as separate layers
 
-After the frame-0 quality test the owner judged the hand-coded SVG characters unprofessional next to the generated concepts. To compare two ways of building the earthly world from generated images (1: animate the raster layers in Remotion; 2: vectorise the same layers and animate the SVG), frame 0 is generated again as separate layers, matching concept B1 (`references/images/pebbles-shot-01-b1-over-shoulder.png`).
+After the frame-0 quality test the owner judged the hand-coded SVG characters unprofessional next to the generated concepts. To compare two ways of building the earthly world from generated images (1: animate the raster layers in Remotion; 2: vectorise the same layers and animate the SVG), frame 0 is generated again as separate layers, matching concept B1 (`references/images/pebbles-shot-01-b1-over-shoulder.png`). Use the COMMON block for the layers of every later shot too. The line about the neck and the collar was added after the first run (2026-12-13), at the owner's request.
 
 How to run: attach B1 and the direction F sheet (`pebbles-sheet-01b-f-editorial.png`) to every request, paste the COMMON block and one layer. One image per layer. Save as `pebbles-f0-layer-<name>.png` (names below) and send the folder path.
 
@@ -15,7 +15,7 @@ How to run: attach B1 and the direction F sheet (`pebbles-sheet-01b-f-editorial.
 
 ```text
 COMMON (for every layer)
-Recreate ONE element of the attached frame-0 image (B1) as a separate layer for animation. Match B1 exactly: the same drawing manner (direction F, elongated editorial, flat colour slightly off-register, thin dark accent lines), the same character design, colours, proportions, angle and pose. Draw the element COMPLETE and UNCROPPED, even the parts that B1 hides behind other things or the frame edge, with some margin around it. Background: perfectly flat pure green #00ff00 filling the whole image, no shadow on it, no floor, no other objects, no text, no frame. Do not use green anywhere in the element. Vertical 9:16 unless stated.
+Recreate ONE element of the attached frame-0 image (B1) as a separate layer for animation. Match B1 exactly: the same drawing manner (direction F, elongated editorial, flat colour slightly off-register, thin dark accent lines), the same character design, colours, proportions, angle and pose. Draw the element COMPLETE and UNCROPPED, even the parts that B1 hides behind other things or the frame edge, with some margin around it. Background: perfectly flat pure green #00ff00 filling the whole image, no shadow on it, no floor, no other objects, no text, no frame. Do not use green anywhere in the element. Vertical 9:16 unless stated. Where a head joins a body: the body layer has a wide, dark collar opening; the head layer has a short neck clearly narrower than that opening, so the dark inside of the collar stays visible around the neck.
 
 LAYER bg — "pebbles-f0-layer-bg.png": the palace interior of B1 without any characters, bag or table: teal arches, cream columns, sand stairs, a cream table top. Fill the whole 9:16 image edge to edge (no green), a little wider than B1's view so the camera can move.
 
