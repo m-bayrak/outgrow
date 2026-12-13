@@ -143,14 +143,16 @@ Make 3 separate grid images, one per composition:
   D — STACK OF CARDS: one vertical 9:16 image instead of a grid: the four eras as four floating-frame cards dropped one on top of another on the black ground, each slightly rotated and offset, the newest (courtroom) on top and complete, the edges of the palace, office and game-show cards showing beneath it; the same gesture and composition on every card, so the edges that show line up.
 ```
 
-### SHOT 3 — 1.8 s, red dimension: the bag as a closed contour (key)
+### SHOT 3 — 1.8–2.3 s, red dimension: the bag as a closed contour (key; contrast cut)
+
+Rewritten on 2026-12-13 after the era burst was built: it is a 0.5 s cut from the last era card (the courtroom: two black pebbles inside the evidence bag, near the middle of the screen, a little below centre) into the red dimension, then back to the palace. The right half of SHEET 3 is the main reference. Attach SHEET 3 (`pebbles-sheet-03-two-worlds-f.png`) and the coded era-burst sheet (`pebbles-shot02-burst-coded-sheet.jpg`, its last frames show where the pebbles are at the cut).
 
 ```text
-Using the SHARED STYLE above and the attached sheets: the red dimension. The bag seen as a closed family of white contour lines, like a topographic island, filling the middle of the frame (about 30–75% of the height). Inside it, two solid black pebbles, exactly as in the earthly world, side by side. The orange soul is at the edge of the island, outside it, pressing against the contour lines: where it touches, the lines flash orange and ripple inward. No text.
+Using the SHARED STYLE above and the attached sheets: the red dimension, as on the right half of SHEET 3. A vertical 9:16 image, full-bleed, no floating frame, no black border. The flat deep red ground #8a0c13 fills the whole canvas. The palace's velvet drawstring bag drawn ONLY as a closed family of about 20 thin, evenly spaced, unbroken white #ffffff contour lines, like a topographic island, with its gathered neck, the drawstring and two tassels also in white lines; no fills, no shading. Inside it the same two solid black pebbles as in the earthly world (flattened ovals, matte #111111, one small white highlight each), side by side, at the centre of the canvas a little below the middle (about 55–65% of the height), large enough to read on a phone. The bag fills the middle of the frame, about 25–80% of the height; keep the bottom 20% free of key elements. The orange soul #ff6a00, a bright point with a soft halo and short sparks, strikes the bag at its mouth from outside: where it touches, the nearest lines flash orange and a ripple runs through the contour lines inward toward the pebbles; the lines bend but never break. No hand, no people, no text.
 Make 3 separate images:
-  A — the island seen from above, closed and tight; the soul small and bright at its left edge.
-  B — the island as a cross-section of the bag, the drawstring at the top as a knot of tight lines; the soul circling it on a dotted path.
-  C — two islands: a large dim outline of the promised bag (one black, one white pebble shown as an empty white outline) and, overlapping it, the real bag with two black pebbles; the soul at the point where the two outlines disagree.
+  A — CUT ON THE PEBBLES: the bag seen from the side as on SHEET 3, the pebbles at exactly the spot described above; the soul hits the top of the mouth, the ripple runs down through the lines toward the pebbles.
+  B — FROM ABOVE: looking down into the open bag: the mouth as a tight topographic island of closed rings around the two pebbles at its centre, the drawstring a knot of tight lines at one side; the soul presses on the outermost ring at the left.
+  C — CLOSE: so near that only the lower part of the bag shows: the curved contour lines fill the frame and wrap around the two pebbles, large; the soul enters from the top edge, its ripple bending the lines above the pebbles.
 ```
 
 ### SHOT 4 — 2.3–4.0 s, the rules and the wink (key; comic)
