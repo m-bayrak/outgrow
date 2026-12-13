@@ -52,18 +52,50 @@ const Put: React.FC<{ l: Layer; x: number; y: number; w: number; src?: string; s
   );
 };
 
+// The pebbles fall once through the whole burst (top-left y of the first pebble):
+// the lower one drops into the lottery drum, the upper one into the evidence bag.
+const FALL_FROM = 905;
+const FALL_BY = 335;
+const GAP = 170; // the second pebble below the first
+const PEB_W = 140;
+const PEB_C = 50; // a pebble's centre below its top
+const fallY = (t: number) => FALL_FROM + FALL_BY * Easing.in(Easing.quad)(Math.min(t / 0.8, 1));
+/** When a pebble whose top sits `below` the first pebble's has its centre at y. */
+const crossAt = (y: number, below: number) => 0.8 * Math.sqrt(Math.max(0, (y - below - PEB_C - FALL_FROM) / FALL_BY));
+
+// Opaque containers are drawn again over the pebbles from their front edge down
+// (the *-front.png made by prep-layers.py), so the pebbles fall in, not behind.
+const FRONT: Partial<Record<Era, string>> = { palace: "pebbles-f2-palace-container-front", office: "pebbles-f2-office-container-front" };
+// The containers react when a pebble passes their mouth (scene y): a bag sags, the
+// drum wobbles on its stand.
+const ENTRY_Y: Record<Era, number> = { palace: 1300, office: 1280, show: 1230, court: 1215 };
+const REACT: Record<Era, "sag" | "wobble"> = { palace: "sag", office: "sag", show: "wobble", court: "sag" };
+
 const Scene: React.FC<{ era: Era; t: number }> = ({ era, t }) => {
-  const p = Math.min(t / 0.8, 1); // progress of the whole burst
-  // the pebbles keep falling across the cuts and end inside the evidence bag
-  const fall = Easing.in(Easing.quad)(p);
-  const y1 = interpolate(fall, [0, 1], [905, 1190]);
-  const y2 = y1 + 150;
-  const pebW = 140;
-  const lift = interpolate(p, [0, 1], [0, -18]);
+  const y1 = fallY(t);
+  const y2 = y1 + GAP;
+  const lift = interpolate(t, [0, 0.8], [0, -18], { extrapolateRight: "clamp" });
   const c = CONTAINER[era];
   const cw = CONTAINER_W[era];
   const cx = 540 - cw / 2;
+  const ch = ((c.box[3] - c.box[1]) * cw) / (c.box[2] - c.box[0]);
   const tint = INSIDE_TINT[era];
+  const front = FRONT[era];
+  // reaction: a damped spring from the moment a pebble passes the mouth
+  const hits = [crossAt(ENTRY_Y[era], GAP), crossAt(ENTRY_Y[era], 0)].filter((h) => t >= h && h >= ERAS.indexOf(era) * 0.2);
+  const spring = hits.reduce((a, h) => a + Math.exp(-(t - h) * 9) * Math.sin((t - h) * 34), 0);
+  const react: React.CSSProperties = {
+    position: "absolute",
+    inset: 0,
+    transformOrigin: `540px ${MOUTH_Y + ch}px`,
+    transform: REACT[era] === "wobble" ? `rotate(${spring * 2.2}deg)` : `scale(${1 + spring * 0.035}, ${1 - spring * 0.05})`,
+  };
+  const pebbles = (
+    <>
+      <Put l={PEBBLE} x={540 - PEB_W / 2} y={y1} w={PEB_W} style={{ transform: "rotate(-12deg)" }} />
+      <Put l={PEBBLE} x={540 - PEB_W / 2 + 6} y={y2} w={PEB_W} style={{ transform: "rotate(-8deg)" }} />
+    </>
+  );
   return (
     <>
       <Img
@@ -79,11 +111,26 @@ const Scene: React.FC<{ era: Era; t: number }> = ({ era, t }) => {
           <line key={dx} x1={540 + dx} y1={y1 - 70 - i * 6} x2={540 + dx} y2={y1 - 30 - (i % 2) * 8} stroke={C.ink} strokeWidth={5} strokeLinecap="round" />
         ))}
       </svg>
-      {/* pebbles under the container: they vanish into an opaque mouth, show through clear plastic */}
-      <Put l={PEBBLE} x={540 - pebW / 2} y={y1} w={pebW} style={{ transform: "rotate(-12deg)" }} />
-      <Put l={PEBBLE} x={540 - pebW / 2 + 6} y={y2 + 10} w={pebW} style={{ transform: "rotate(-8deg)" }} />
-      {tint && <Put l={c} x={cx} y={MOUTH_Y} w={cw} src={`f2/png/${tint}.png`} style={{ opacity: 0.16 }} />}
-      <Put l={c} x={cx} y={MOUTH_Y} w={cw} />
+      {front ? (
+        <>
+          <div style={react}>
+            <Put l={c} x={cx} y={MOUTH_Y} w={cw} />
+          </div>
+          {pebbles}
+          <div style={react}>
+            <Put l={c} x={cx} y={MOUTH_Y} w={cw} src={`f2/png/${front}.png`} />
+          </div>
+        </>
+      ) : (
+        <>
+          {/* clear plastic: the pebbles show through it */}
+          {pebbles}
+          <div style={react}>
+            {tint && <Put l={c} x={cx} y={MOUTH_Y} w={cw} src={`f2/png/${tint}.png`} style={{ opacity: 0.16 }} />}
+            <Put l={c} x={cx} y={MOUTH_Y} w={cw} />
+          </div>
+        </>
+      )}
       <Img
         src={staticFile(`f2/png/pebbles-f2-${era}-hand.png`)}
         style={{
