@@ -98,7 +98,7 @@ export const Frame0Layers: React.FC<{ kind: "png" | "svg"; zoom?: number }> = ({
   const handStyle: React.CSSProperties = { transform: `translate(${-14 * lift}px, ${-46 * lift}px) rotate(${-4 * lift}deg)` };
   // the king winks at us at 1.25–1.75 s; a small smug bob of the head
   const winking = t >= 1.25 && t < 1.75;
-  const headStyle: React.CSSProperties = { transform: `rotate(${Math.sin(t * 3) * 1.2}deg)` };
+  const headStyle: React.CSSProperties = { transform: `rotate(${Math.sin(t * 3) * 0.8}deg)` };
   // the girl's slow intake of breath
   const girlStyle: React.CSSProperties = { transform: `rotate(${interpolate(t, [0, 2], [0, 1.2])}deg)` };
   // the floating frame drifts a little
@@ -107,7 +107,7 @@ export const Frame0Layers: React.FC<{ kind: "png" | "svg"; zoom?: number }> = ({
   const scene = (
     <div style={camStyle}>
       <Put kind={kind} l={L.bg} x={0} y={0} w={1080} />
-      <Put kind={kind} l={winking ? L.wink : L.head} x={640} y={250} w={340} origin={[0.45, 0.9]} style={headStyle} />
+      <Put kind={kind} l={winking ? L.wink : L.head} x={705} y={300} w={340} origin={[0.33, 0.97]} style={headStyle} />
       <Put kind={kind} l={L.body} x={250} y={690} w={850} />
       <Put kind={kind} l={L.hand} x={300} y={770} w={640} origin={[0.05, 0.3]} style={handStyle} />
       <Put kind={kind} l={L.girl} x={-30} y={720} w={480} origin={[0.5, 0.9]} style={girlStyle} />
@@ -127,7 +127,7 @@ export const Frame0Layers: React.FC<{ kind: "png" | "svg"; zoom?: number }> = ({
         {/* the crown breaks out over the top edge of the frame */}
         <div style={{ position: "absolute", inset: 0, clipPath: clip(ABOVE) }}>
           <div style={camStyle}>
-            <Put kind={kind} l={winking ? L.wink : L.head} x={640} y={250} w={340} origin={[0.45, 0.9]} style={headStyle} />
+            <Put kind={kind} l={winking ? L.wink : L.head} x={705} y={300} w={340} origin={[0.33, 0.97]} style={headStyle} />
           </div>
         </div>
       </div>
