@@ -2,7 +2,7 @@
 date: 2026-12-13
 author: claude
 tool: Codex or ChatGPT image generation
-used_for: []
+used_for: ["f2a2"]
 ---
 
 # The pebbles parable — SHOT 2, the era burst, as separate layers
@@ -40,3 +40,13 @@ LAYER office-bg — "pebbles-f2-office-bg.png": the pale olive #b9b98a wall and 
 LAYER show-bg — "pebbles-f2-show-bg.png": the plum backdrop with the flat yellow arcs of round white bulbs at the top left and the right, a plain plum floor.
 LAYER court-bg — "pebbles-f2-court-bg.png": the cream wall and the dark wood #5a3220 panelled bench across the middle, a dark wood surface below, on which the evidence bag will stand.
 ```
+
+## How it was run (2026-12-13)
+
+The owner ran the layers one by one in Codex, in this order: the four hands, the four containers, the four backgrounds. Changes from the prompt above, kept here so the next shot can start from them:
+
+- Hands: the office, game-show and courtroom requests also carried the finished palace hand as an attachment, with this line before the LAYER line: "The attached pebbles-f2-palace-hand.png is the MASTER: copy its hand exactly — the same fingers, thumb, ring, pose, size and position in the image, the same wrist line and the same image size. Change ONLY the sleeve." The three hands matched the palace hand almost to the pixel.
+- Courtroom hand, three takes: the first had a cream shirt cuff (like the office and the show), the second went back to the palace sleeve; the third, kept, asked for "a wide crimson robe sleeve with 3–4 deep vertical pleats from the shoulder to the edge of the sleeve, darker shadows between them, no cuff, no cream shirt".
+- Palace bag: the frame-0 bag layer was attached as well, and the bag asked to be the same bag, empty.
+- Drum and evidence bag: "Every see-through area is the pure green #00ff00 background, NOT filled with any tint"; both key cleanly.
+- Backgrounds: the office and show floors came out low (desk top at ~77 %, floor at ~84 % of the height) and are moved up in code. The courtroom background added a LAYOUT line ("the top edge of the bench at about 45 % of the height; the front edge of the wood surface at about 62 %; every shape runs off the image edges or ends on another shape — nothing stops in mid-air; keep the middle third plain") and came out right; use such a line for every later background.
