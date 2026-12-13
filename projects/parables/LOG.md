@@ -23,3 +23,8 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Fix from the owner: the king's head and neck sat apart from the body; the neck now sinks into the collar (head behind the body), with a smaller bob around the neck base.
 - The king's head now sits in the dark collar: drawn over the body, its neck cut by the collar's front edge (`COLLAR_FRONT` in `Frame0Layers.tsx`); almost no neck shows. The generated neck is as wide as the collar opening, so the collar's dark inside is covered.
 - Owner: the dark inside of the collar should show around the neck (better look); kept as is for frame 0 for now; the layer prompts' COMMON block now asks for a wide collar and a narrower neck (BRIEF decision).
+
+## 2026-12-13 · claude · claude/parables-concept-frames-3ca41e
+- SHOT 2 (era burst) concepts from the owner: A side view, B top-down, C macro, D stack of cards, in `references/images/pebbles-shot-02-*.png`; studies `f2a`–`f2d` (group "Era burst", parent `f1b1`); Codex's prompts in `prompts/2026-12-11-pebbles-shot-02-codex.md`; REFERENCES row.
+- Judged at full size and at ~110 px per panel next to frame 0: A reads best (containers and sets recognisable, the same gesture as frame 0); B's drum and evidence bag lose their shapes from above; C keeps the pebbles but the eras become colour fields; D reads only its top card as a still. Claude's pick: A's content with D's motion (each era a card landing on the last), C as an optional last beat into the red dimension.
+- Open: the owner's choice; then the layer prompt for SHOT 2.

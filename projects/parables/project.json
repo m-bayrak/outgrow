@@ -212,6 +212,54 @@
       "image": "media/parables/studies/q2.jpg",
       "source": "projects/parables/references/images/pebbles-frame0-png-vs-svg-sheet.jpg",
       "note": "Frame 0 rebuilt from the owner's generated layers and animated in code. Top: raster layers (left) and the same layers traced to vector (right), identical at full size. Bottom, at 2.5× zoom: raster (soft but clean), detailed vector (fringes along thin lines), clean vector (crisp cut-paper shapes, small details lost)."
+    },
+    {
+      "id": "f2a",
+      "title": "Era burst — A, side view",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "f1b1",
+      "group": "Era burst",
+      "status": "proposed",
+      "image": "media/parables/studies/f2a.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-02-a-side-view.png",
+      "note": "The hand drops the two pebbles into the container from the upper right; same pose in all four eras. Containers and sets read at thumbnail size; the closest match to frame 0's gesture."
+    },
+    {
+      "id": "f2b",
+      "title": "Era burst — B, top-down",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "f1b1",
+      "group": "Era burst",
+      "status": "explored",
+      "image": "media/parables/studies/f2b.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-02-b-top-down.png",
+      "note": "Looking down into the open container. The hand and pebbles hold, but seen from above the drum and the evidence bag lose their shapes."
+    },
+    {
+      "id": "f2c",
+      "title": "Era burst — C, macro",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "f1b1",
+      "group": "Era burst",
+      "status": "explored",
+      "image": "media/parables/studies/f2c.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-02-c-macro.png",
+      "note": "The two pebbles fill each panel; only the ring and the container's rim show. Strongest 'the pebbles never change', but the eras are only colour fields."
+    },
+    {
+      "id": "f2d",
+      "title": "Era burst — D, stack of cards",
+      "author": "codex",
+      "date": "2026-12-11",
+      "parent": "f1b1",
+      "group": "Era burst",
+      "status": "explored",
+      "image": "media/parables/studies/f2d.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-02-d-stack-of-cards.png",
+      "note": "Four cards in one pile, the courtroom on top. As a still only the top card reads; the stack works as motion (each card landing on the last), not as one image."
     }
   ]
 }
