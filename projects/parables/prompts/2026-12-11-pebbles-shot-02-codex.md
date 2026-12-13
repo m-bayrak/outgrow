@@ -2,12 +2,12 @@
 date: 2026-12-11
 author: codex
 tool: Codex image generation (built-in image_gen)
-used_for: ["f2a","f2b","f2c","f2d"]
+used_for: ["f2a","f2b","f2c","f2d","f2b0","f2c0","f2d0"]
 ---
 
 # Pebbles SHOT 2 — Codex's prompts for the era burst
 
-Codex's own expanded prompts for SHOT 2 of `2026-12-11-pebbles-concept-frames.md` (alternatives A–D), with its targeted corrections for B, C and D. Run by the owner with SHEET 2, direction F and frame-0 concept B1 as references. Results: `references/images/pebbles-shot-02-{a-side-view,b-top-down,c-macro,d-stack-of-cards}.png`.
+Codex's own expanded prompts for SHOT 2 of `2026-12-11-pebbles-concept-frames.md` (alternatives A–D), with its targeted corrections for B, C and D (the first takes before the corrections are `pebbles-shot-02-{b0-oblique,c0-close,d0-cascade}.png`). Run by the owner with SHEET 2, direction F and frame-0 concept B1 as references. Results: `references/images/pebbles-shot-02-{a-side-view,b-top-down,c-macro,d-stack-of-cards}.png`.
 
 ## Prompt
 

@@ -230,7 +230,7 @@
       "title": "Era burst — B, top-down",
       "author": "codex",
       "date": "2026-12-11",
-      "parent": "f1b1",
+      "parent": "f2b0",
       "group": "Era burst",
       "status": "explored",
       "image": "media/parables/studies/f2b.jpg",
@@ -242,7 +242,7 @@
       "title": "Era burst — C, macro",
       "author": "codex",
       "date": "2026-12-11",
-      "parent": "f1b1",
+      "parent": "f2c0",
       "group": "Era burst",
       "status": "explored",
       "image": "media/parables/studies/f2c.jpg",
@@ -254,12 +254,48 @@
       "title": "Era burst — D, stack of cards",
       "author": "codex",
       "date": "2026-12-11",
-      "parent": "f1b1",
+      "parent": "f2d0",
       "group": "Era burst",
       "status": "explored",
       "image": "media/parables/studies/f2d.jpg",
       "source": "projects/parables/references/images/pebbles-shot-02-d-stack-of-cards.png",
       "note": "Four cards in one pile, the courtroom on top. As a still only the top card reads; the stack works as motion (each card landing on the last), not as one image."
+    },
+    {
+      "id": "f2b0",
+      "title": "Era burst — B, first take (oblique)",
+      "author": "codex",
+      "date": "2026-12-13",
+      "parent": "f1b1",
+      "group": "Era burst",
+      "status": "explored",
+      "image": "media/parables/studies/f2b0.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-02-b0-oblique.png",
+      "note": "Codex's first take on B, before the correction to a true overhead view: a steep three-quarter view. Reads better than the corrected B, but less clearly than A."
+    },
+    {
+      "id": "f2c0",
+      "title": "Era burst — C, first take (close)",
+      "author": "codex",
+      "date": "2026-12-13",
+      "parent": "f1b1",
+      "group": "Era burst",
+      "status": "proposed",
+      "image": "media/parables/studies/f2c0.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-02-c0-close.png",
+      "note": "Codex's first take on C, before the correction to extreme macro: a wide-angle close shot, the ringed hand and the two pebbles large, the container's mouth at the bottom. The most consistent hand and pebbles across eras; the drum is the weakest read."
+    },
+    {
+      "id": "f2d0",
+      "title": "Era burst — D, first take (cascade)",
+      "author": "codex",
+      "date": "2026-12-13",
+      "parent": "f1b1",
+      "group": "Era burst",
+      "status": "explored",
+      "image": "media/parables/studies/f2d0.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-02-d0-cascade.png",
+      "note": "Codex's first take on D, before the correction to a tight pile: four cards cascading down the canvas, every era readable. A reference for the card stack as motion; the hand comes from the left, unlike A."
     }
   ]
 }
