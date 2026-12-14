@@ -10,8 +10,9 @@ import { AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig } fr
 import { C, Caption } from "./draw";
 import { ABOVE, COLLAR_FRONT, FRAME, HEAD, L, type Layer, Put, clip, outer } from "./Frame0Layers";
 
-// The king's right hand, palm up: thumb on the near (lower) edge, ring on the ring finger.
-const PALM: Layer = { file: "pebbles-f4-palm-2", size: [2048, 2048], box: [95, 716, 1953, 1332] };
+// The king's right hand, half turned, reaching out to his right (screen left), toward the girl.
+// Codex drew it pointing right, which made it a left hand; mirrored left to right it is his right hand.
+const PALM: Layer = { file: "pebbles-f4-palm-3-mirror", size: [2048, 2048], box: [119, 588, 1950, 1342] };
 const CUT = 0.8; // seconds: A → B
 const ease = Easing.inOut(Easing.cubic);
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -66,7 +67,7 @@ const Floating: React.FC<{ t: number; scene: React.ReactNode; over?: React.React
 const ShotA: React.FC<{ t: number }> = ({ t }) => {
   // the palm swings open over the bag
   const open = interpolate(t, [0, 0.3], [0, 1], { ...cl, easing: Easing.out(Easing.back(1.6)) });
-  const palmStyle: React.CSSProperties = { transform: `translate(${-40 * (1 - open)}px, ${30 * (1 - open)}px) rotate(${14 * (1 - open)}deg)` };
+  const palmStyle: React.CSSProperties = { transform: `translate(${40 * (1 - open)}px, ${30 * (1 - open)}px) rotate(${-14 * (1 - open)}deg)` };
   // the head looks at the bag, then turns to us and winks
   const wink = t >= 0.42;
   const turn = wink ? -3 * Math.exp(-(t - 0.42) * 12) : Math.sin(t * 3) * 0.8;
@@ -85,10 +86,10 @@ const ShotA: React.FC<{ t: number }> = ({ t }) => {
     <div style={cam}>
       <Put kind="png" l={L.bg} x={-140} y={-250} w={1360} />
       <King wink={wink} headTurn={turn} sweat={0} sweatY={0} />
-      <Put kind="png" l={L.bag} x={410} y={1150} w={440} origin={[0.5, 1]} />
-      <Put kind="png" dir="f4" l={PALM} x={360} y={930} w={560} origin={[0, 0.45]} style={palmStyle} />
+      <Put kind="png" l={L.bag} x={410} y={1230} w={440} origin={[0.5, 1]} />
+      <Put kind="png" dir="f4" l={PALM} x={450} y={1040} w={480} origin={[1, 0.55]} style={palmStyle} />
       <Put kind="png" l={L.girl} x={-30} y={720} w={480} origin={[0.5, 0.9]} />
-      <Gaze from={[418, 1004]} to={[650, 1015]} p={gaze} />
+      <Gaze from={[418, 1004]} to={[680, 1130]} p={gaze} />
     </div>
   );
   const over = (
@@ -126,9 +127,9 @@ const ShotB: React.FC<{ t: number }> = ({ t }) => {
       <Put kind="png" l={L.bg} x={-560} y={-760} w={2200} />
       <Put kind="png" l={L.girl} x={40} y={692} w={300} />
       {king}
-      <Put kind="png" dir="f4" l={PALM} x={-60} y={1060} w={760} origin={[0, 0.45]} />
-      <Put kind="png" l={L.bag} x={620} y={1230} w={340} origin={[0.5, 1]} style={bagStyle} />
-      <Gaze from={[326, 872]} to={[320, 1175]} p={1} w={5} />
+      <Put kind="png" dir="f4" l={PALM} x={120} y={1040} w={760} origin={[1, 0.55]} />
+      <Put kind="png" l={L.bag} x={300} y={1320} w={340} origin={[0.5, 1]} style={bagStyle} />
+      <Gaze from={[326, 872]} to={[500, 1190]} p={1} w={5} />
     </div>
   );
   // the crown breaks out over the top edge of the frame

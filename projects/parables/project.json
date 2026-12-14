@@ -496,10 +496,22 @@
       "date": "2026-12-14",
       "parent": "q11",
       "group": "Rules and wink",
-      "status": "proposed",
+      "status": "superseded",
       "image": "media/parables/studies/q12.jpg",
       "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-b.jpg",
       "note": "After the owner's review of q11: a new palm from Codex, a right hand turned palm up with the thumb along the near edge and the ring on the ring finger (the first palm was a left hand and looked twisted). The girl's gaze starts at her eye; in the close-up she is larger and cut at the chest by the king's shoulder, so she no longer looks armless."
+    },
+    {
+      "id": "q13",
+      "title": "Rules and wink, the half-turned palm — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "q12",
+      "group": "Rules and wink",
+      "status": "proposed",
+      "image": "media/parables/studies/q13.jpg",
+      "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-c.jpg",
+      "note": "After the owner's review of q12 (the hand turned too far): palm take 3, half turned and cupped, mirrored in code so it is his right hand reaching out to his right, toward the girl, over the bag. Her gaze runs from her eye to the palm."
     }
   ]
 }
