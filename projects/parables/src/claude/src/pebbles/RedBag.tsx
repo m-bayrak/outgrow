@@ -2,8 +2,8 @@
 // velvet bag seen from above, drawn in code as continuous white lines after
 // Codex's concept B (references/images/pebbles-shot-03-b-from-above.png). Its
 // shape is measured from Codex's clean plate (scripts/bag-outline.py →
-// bagOutline.ts): the empty centre and the outer silhouette. Between them run 19
-// evenly spaced rings of the mouth; below the rim, 5 lines of the bag's side.
+// bagOutline.ts): the empty centre and the outer silhouette. Between them run 15
+// evenly spaced rings of the mouth; below the rim, 6 lines of the bag's side.
 // The knot and both tassels are drawn whole, inside the phone frame. The soul
 // strikes the rim at the upper left, the rings stack and flash orange, a ripple
 // runs inward to the two pebbles (frame 0's drawing) and they rattle.
@@ -33,7 +33,7 @@ const hash = (n: number) => {
 const RED = "#8a0c13";
 const WHITE = "#ffffff";
 const ORANGE = "#ff6a00";
-const LINE_W = 3;
+const LINE_W = 3.6;
 
 // Plate pixels → screen: the bag (plate x 31–1360) lands at x 65–915.
 const K = 0.64;
@@ -56,12 +56,39 @@ const sideWeight = (theta: number) => {
   return deg <= 15 || deg >= 205 ? 0 : Math.pow(Math.sin((Math.PI * (deg - 15)) / 190), 1.3);
 };
 const rimR = (theta: number) => radius(OUTER, theta) - SIDE_DEPTH * sideWeight(theta);
-const RINGS = 19;
-const SIDE = 5;
+const RINGS = 15;
+const SIDE = 6;
 /** Radius of mouth ring i (0 = around the pebbles, RINGS − 1 = the rim); gaps narrow outward as in B. */
 const ringR = (i: number, theta: number) => lerp(radius(INNER, theta), rimR(theta), Math.pow(i / (RINGS - 1), 0.85));
-/** Radius of side line j (1 … SIDE, outermost last). */
-const sideR = (j: number, theta: number) => lerp(rimR(theta), radius(OUTER, theta), j / SIDE);
+/** A smooth, low-harmonic copy of an outline: the bag's side has no gathers. */
+const lowpass = (arr: number[], harmonics: number) => {
+  const n = arr.length;
+  const out = new Array<number>(n).fill(0);
+  for (let h = 0; h <= harmonics; h++) {
+    let a = 0;
+    let b = 0;
+    for (let i = 0; i < n; i++) {
+      a += (arr[i] * Math.cos((TAU * h * i) / n) * 2) / n;
+      b += (arr[i] * Math.sin((TAU * h * i) / n) * 2) / n;
+    }
+    if (h === 0) a /= 2;
+    for (let i = 0; i < n; i++) out[i] += a * Math.cos((TAU * h * i) / n) + b * Math.sin((TAU * h * i) / n);
+  }
+  return out;
+};
+const OUTER_SMOOTH = lowpass(OUTER, 3);
+const BELLY_SAG = 40;
+/**
+ * Radius of side line j (1 … SIDE): the bag's round belly seen below the mouth.
+ * Smooth arcs, not copies of the gathered rim; they crowd toward the bottom edge,
+ * where the surface turns away, and run up under the rim at both ends.
+ */
+const sideR = (j: number, theta: number) => {
+  const w = clamp(sideWeight(theta) * 3);
+  const top = lerp(rimR(theta), radius(OUTER_SMOOTH, theta) - SIDE_DEPTH * sideWeight(theta), w);
+  const bottom = lerp(radius(OUTER, theta), radius(OUTER_SMOOTH, theta) + BELLY_SAG * sideWeight(theta), w);
+  return lerp(top, bottom, 1 - Math.pow(1 - j / SIDE, 1.7));
+};
 const polar = (r: number, theta: number) => toScreen(CENTRE.x + r * Math.cos(theta), CENTRE.y + r * Math.sin(theta));
 
 // The pebbles side by side in the empty centre, as in concept B.
@@ -174,34 +201,101 @@ const orangeRuns = (pts: LinePoint[]) => {
   return runs;
 };
 
-// The drawstring knot sits on the rim at the lower right; both tassels hang down
-// from it, whole and inside the frame (Codex cut the right one at the image edge).
-const KNOT_THETA = (20 / 360) * TAU;
-const KNOT = polar(rimR(KNOT_THETA), KNOT_THETA);
-const knotLoops = [0, 1, 2, 3].map((j) => ({ rx: 20 + 11 * j, ry: 15 + 8 * j, rot: -30 + 12 * j }));
-/** A hanging cord (three lines) ending in a tassel. */
-const tassel = (from: Vec, to: Vec, bend: number, sway: number) => {
-  const mid = { x: (from.x + to.x) / 2 + bend, y: (from.y + to.y) / 2 };
-  const cords: string[] = [];
-  for (let j = -1; j <= 1; j++) {
-    const pts: Vec[] = [];
-    for (let s = 0; s <= 30; s++) {
-      const k = s / 30;
-      const a = { x: lerp(from.x, mid.x, k), y: lerp(from.y, mid.y, k) };
-      const b = { x: lerp(mid.x, to.x + sway, k), y: lerp(mid.y, to.y, k) };
-      pts.push({ x: lerp(a.x, b.x, k) + j * 8, y: lerp(a.y, b.y, k) });
-    }
-    cords.push(openPath(pts));
+// The drawstring: a rope drawn as an outlined tube (two edge lines and a centre
+// strand, as in concept B). Two runs of it come along the rim into the knot, three
+// coils wrap round it, and two cords hang down to tassels with bound heads and
+// fanned fringe, whole and inside the frame (Codex cut the right one off).
+const KNOT_THETA = (26 / 360) * TAU;
+const KNOT = polar(rimR(KNOT_THETA) + 26, KNOT_THETA);
+const ROPE_W = 32;
+const add = (a: Vec, x: number, y: number): Vec => ({ x: a.x + x, y: a.y + y });
+/** A smooth path through points (Catmull–Rom as cubic Béziers). */
+const spline = (pts: Vec[]) => {
+  let d = `M${f1(pts[0].x)} ${f1(pts[0].y)}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[Math.max(0, i - 1)];
+    const p1 = pts[i];
+    const p2 = pts[i + 1];
+    const p3 = pts[Math.min(pts.length - 1, i + 2)];
+    d += `C${f1(p1.x + (p2.x - p0.x) / 6)} ${f1(p1.y + (p2.y - p0.y) / 6)} ${f1(p2.x - (p3.x - p1.x) / 6)} ${f1(p2.y - (p3.y - p1.y) / 6)} ${f1(p2.x)} ${f1(p2.y)}`;
   }
-  const end = { x: to.x + sway, y: to.y };
-  const knob = { cx: end.x, cy: end.y + 8, rx: 19, ry: 13 };
-  const fringe: string[] = [];
-  for (let j = 0; j < 7; j++) {
-    const fx = (j - 3) * 9;
-    fringe.push(openPath([{ x: end.x + fx * 0.4, y: end.y + 24 }, { x: end.x + fx * 1.3 + sway * 0.4, y: end.y + 125 }]));
-  }
-  fringe.push(openPath([{ x: end.x - 3 * 11.7 + sway * 0.4, y: end.y + 125 }, { x: end.x + 3 * 11.7 + sway * 0.4, y: end.y + 125 }]));
-  return { cords, fringe, knob };
+  return d;
+};
+/** A rope: a white tube with a red core and a white centre strand. */
+const Rope: React.FC<{ d: string; w?: number; strand?: boolean }> = ({ d, w = ROPE_W, strand = true }) => (
+  <>
+    <path d={d} stroke={WHITE} strokeWidth={w} />
+    <path d={d} stroke={RED} strokeWidth={w - 2 * LINE_W} />
+    {strand ? <path d={d} stroke={WHITE} strokeWidth={LINE_W * 0.9} /> : null}
+  </>
+);
+/** A tassel: its bound head and fanned fringe (the cord is drawn by the knot). */
+const TasselEnd: React.FC<{ head: Vec; len: number }> = ({ head, len }) => {
+  const strands = [-2, -1, 0, 1, 2].map((j) =>
+    spline([add(head, j * 9, 14), add(head, j * 13, 14 + len * 0.5), add(head, j * 19, 14 + len)]),
+  );
+  return (
+    <g>
+      {strands.map((d, j) => (
+        <Rope key={j} d={d} w={17} strand={false} />
+      ))}
+      {/* the bound head: a bead with two wraps */}
+      <ellipse cx={head.x} cy={head.y} rx={33} ry={26} fill={RED} stroke={WHITE} strokeWidth={LINE_W} />
+      {[-8, 6].map((y, j) => (
+        <path key={j} d={`M${f1(head.x - 31)} ${f1(head.y + y)}Q${f1(head.x)} ${f1(head.y + y + 10)} ${f1(head.x + 31)} ${f1(head.y + y)}`} stroke={WHITE} strokeWidth={LINE_W} />
+      ))}
+    </g>
+  );
+};
+/** Points along the rim (just outside it) from one angle to another, in degrees. */
+const alongRim = (from: number, to: number, out: number) =>
+  [0, 1, 2, 3, 4].map((k) => {
+    const th = (lerp(from, to, k / 4) / 360) * TAU;
+    return polar(rimR(th) + out, th);
+  });
+/** One coil of the knot: a tube ellipse. */
+const Coil: React.FC<{ c: Vec; rot: number }> = ({ c, rot }) => {
+  const rx = 27;
+  const ry = 44;
+  const d = `M${-rx} 0A${rx} ${ry} 0 1 1 ${rx} 0A${rx} ${ry} 0 1 1 ${-rx} 0`;
+  return (
+    <g transform={`translate(${f1(c.x)} ${f1(c.y)}) rotate(${rot})`}>
+      <Rope d={d} w={24} />
+    </g>
+  );
+};
+/**
+ * The knot: two cords of the drawstring come out from under the rim, pass through
+ * three coils in a diagonal row and hang down to the tassels. Drawn in two layers:
+ * the back (the cords, under the mouth so they start hidden) and the front (whole
+ * coils over the cords, back to front, and the tassels).
+ */
+const KNOT_COILS = [0, 1, 2].map((j) => add(KNOT, -32 + 30 * j, 16 - 16 * j));
+const knotHeads = (sway: number) => ({ l: add(KNOT, -40 + sway, 250), r: add(KNOT, 36 + sway * 1.3, 200) });
+const KnotBack: React.FC<{ sway: number }> = ({ sway }) => {
+  const c = KNOT_COILS;
+  const h = knotHeads(sway);
+  const cordA = spline([...alongRim(80, 44, -30), c[0], c[1], add(c[1], 2, 64), add(h.l, 0, -64), h.l]);
+  const cordB = spline([...alongRim(-30, 4, -30), add(c[2], 6, -6), c[1], add(c[1], 22, 70), add(h.r, 0, -60), h.r]);
+  return (
+    <g>
+      <Rope d={cordB} w={24} />
+      <Rope d={cordA} w={24} />
+    </g>
+  );
+};
+const KnotFront: React.FC<{ sway: number }> = ({ sway }) => {
+  const h = knotHeads(sway);
+  return (
+    <g>
+      {/* whole coils over the cords, back to front: the cords show through their holes */}
+      {[...KNOT_COILS].reverse().map((p, j) => (
+        <Coil key={j} c={p} rot={-24} />
+      ))}
+      <TasselEnd head={h.l} len={115} />
+      <TasselEnd head={h.r} len={105} />
+    </g>
+  );
 };
 
 // Sparks from the strike: seeded, a pure function of time since the strike.
@@ -228,10 +322,11 @@ const camera = (t: number) => {
   return { zoom, shake: { x: sh * Math.sin(t * 190), y: sh * Math.cos(t * 150) } };
 };
 
-export const RedBag: React.FC = () => {
+/** `still`: the bag alone, before the strike (for approving the drawing). */
+export const RedBag: React.FC<{ still?: boolean }> = ({ still = false }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
-  const t = frame / fps;
+  const t = still ? STRIKE_T - 1 : frame / fps;
 
   const scene = useMemo(() => {
     const rings = Array.from({ length: RINGS }, (_, i) => {
@@ -243,7 +338,7 @@ export const RedBag: React.FC = () => {
     return { rings, side, rim: rings[RINGS - 1].d };
   }, [t]);
 
-  const cam = camera(t);
+  const cam = still ? { zoom: 1, shake: { x: 0, y: 0 } } : camera(t);
   const camT = `translate(${f1(C.x + cam.shake.x)} ${f1(C.y + cam.shake.y)}) scale(${cam.zoom}) translate(${-C.x} ${-C.y})`;
   const soul = soulPos(t);
   const sp = sparks(t);
@@ -255,9 +350,7 @@ export const RedBag: React.FC = () => {
     const s = Math.exp(-dt * 10) * Math.sin(dt * 60 + k);
     return { x: ((p.x - HIT.x) / d) * 9 * s, y: ((p.y - HIT.y) / d) * 9 * s, r: 5 * s };
   });
-  const sway = 5 * Math.sin(t * 9) * Math.exp(-t * 2);
-  const tl = tassel({ x: KNOT.x - 12, y: KNOT.y + 22 }, { x: KNOT.x - 50, y: KNOT.y + 215 }, -18, sway);
-  const tr = tassel({ x: KNOT.x + 10, y: KNOT.y + 22 }, { x: KNOT.x + 20, y: KNOT.y + 170 }, 22, sway * 1.3);
+  const sway = still ? 0 : 5 * Math.sin(t * 9) * Math.exp(-t * 2);
   const [x0, y0, x1, y1] = PEB_IMG.box;
   const ps = PEB_W / (x1 - x0);
 
@@ -274,7 +367,10 @@ export const RedBag: React.FC = () => {
             {scene.side.map((d, i) => (
               <path key={`s${i}`} d={d} />
             ))}
-            {/* the mouth hides the side behind it; its rim is the boldest line, as in B */}
+          </g>
+          <KnotBack sway={sway} />
+          <g stroke={WHITE} strokeWidth={LINE_W}>
+            {/* the mouth hides the side (and the cords' ends) behind it; its rim is the boldest line, as in B */}
             <path d={scene.rim} fill={RED} strokeWidth={LINE_W * 2} />
             {scene.rings.slice(0, -1).map((l, i) => (
               <path key={i} d={l.d} />
@@ -288,24 +384,7 @@ export const RedBag: React.FC = () => {
           {scene.rings.map((l, i) =>
             l.runs.map((r, j) => <path key={`o${i}-${j}`} d={r.d} stroke={ORANGE} strokeWidth={LINE_W * 1.15} opacity={r.level} />),
           )}
-          <g stroke={WHITE} strokeWidth={LINE_W}>
-            {[tl, tr].map((tt, k) => (
-              <g key={`t${k}`}>
-                {[...tt.cords, ...tt.fringe].map((d, j) => (
-                  <path key={j} d={d} />
-                ))}
-                <ellipse {...tt.knob} fill={RED} />
-              </g>
-            ))}
-            <g transform={`translate(${f1(KNOT.x)} ${f1(KNOT.y)})`}>
-              {knotLoops.map((k, j) => (
-                <ellipse key={j} rx={k.rx} ry={k.ry} transform={`rotate(${k.rot})`} fill={j === knotLoops.length - 1 ? RED : "none"} />
-              ))}
-              {knotLoops.slice(0, -1).map((k, j) => (
-                <ellipse key={`i${j}`} rx={k.rx} ry={k.ry} transform={`rotate(${k.rot})`} />
-              ))}
-            </g>
-          </g>
+          <KnotFront sway={sway} />
         </g>
       </svg>
       <div
@@ -339,7 +418,7 @@ export const RedBag: React.FC = () => {
           {sp.map((s, k) => (
             <line key={k} x1={s.x1} y1={s.y1} x2={s.x2} y2={s.y2} stroke={ORANGE} strokeWidth={4} strokeLinecap="round" opacity={s.o} />
           ))}
-          <g transform={`translate(${f1(soul.x)} ${f1(soul.y)})`}>
+          <g transform={`translate(${f1(soul.x)} ${f1(soul.y)})`} opacity={still ? 0 : 1}>
             <circle r={80} fill={ORANGE} opacity={0.55} filter="url(#glow)" />
             <circle r={24} fill={ORANGE} />
             <circle r={9} fill="#fff3e6" />

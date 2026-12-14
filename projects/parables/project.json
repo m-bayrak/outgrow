@@ -404,6 +404,18 @@
       "image": "media/parables/studies/q7.jpg",
       "source": "projects/parables/references/images/pebbles-shot03-red-bag-traced-sheet.jpg",
       "note": "The bag drawn in code again, but with concept B's shape: the empty centre and outer silhouette measured from Codex's clean plate (scripts/bag-outline.py), 19 evenly spaced unbroken rings between them, a bold rim, 5 lines of the bag's side below it, the knot and both tassels whole and inside the frame. The strike, travelling orange, ripple and rattling pebbles act on each line."
+    },
+    {
+      "id": "q8",
+      "title": "Red dimension, the bag redrawn: rope knot and round side — still for approval",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "q7",
+      "group": "Red dimension",
+      "status": "proposed",
+      "image": "media/parables/studies/q8.jpg",
+      "source": "projects/parables/references/images/pebbles-shot03-red-bag-approval.jpg",
+      "note": "After the owner's review of q7: the knot is now rope (outlined tubes): two cords come out from under the rim, pass through three coils in a diagonal row and hang to tassels with bound heads and fanned fringe. The bag's side is its own family of smooth arcs on a round belly, crowding toward the bottom edge, not copies of the gathered rim. 15 rings, thicker lines. Left: the still; middle: concept B; right: the knot close; bottom: both at phone-feed size."
     }
   ]
 }
