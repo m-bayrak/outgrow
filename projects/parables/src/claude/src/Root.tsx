@@ -17,6 +17,18 @@ const Shots23: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → SHOT 3 → SHOT 4 (1.7 s): the draft for timing SHOT 4 after the red cut.
+const Shots234: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={78}>
+      <Shots23 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={102}>
+      <RulesWink />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -30,6 +42,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots23" component={Shots23} {...{ ...still, durationInFrames: 78 }} />
     <Composition id="RedBagStill" component={RedBag} defaultProps={{ still: true }} {...{ ...still, durationInFrames: 1 }} />
     <Composition id="RedBag" component={RedBag} {...{ ...still, durationInFrames: 30 }} />
+    <Composition id="Shots234" component={Shots234} {...{ ...still, durationInFrames: 180 }} />
     <Composition id="RulesWink" component={RulesWink} {...{ ...still, durationInFrames: 102 }} />
   </>
 );

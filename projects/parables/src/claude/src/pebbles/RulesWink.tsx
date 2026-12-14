@@ -125,7 +125,9 @@ const ShotB: React.FC<{ t: number }> = ({ t }) => {
   const bagStyle: React.CSSProperties = {
     transform: `rotate(${4 * droop}deg) scale(${1 - 0.02 * inhale + 0.08 * droop}, ${1 + 0.04 * inhale - 0.16 * droop})`,
   };
-  const cam: React.CSSProperties = { position: "absolute", inset: 0, transform: `scale(${jolt})`, transformOrigin: "600px 700px" };
+  // the king stays frozen; the camera keeps creeping in so the hold never goes dead
+  const creep = interpolate(u, [0, 0.9], [1, 1.05], cl);
+  const cam: React.CSSProperties = { position: "absolute", inset: 0, transform: `scale(${jolt * creep})`, transformOrigin: "640px 760px" };
   const king = (
     <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, transformOrigin: "0 0", transform: `translate(${KING_B.tx}px, ${KING_B.ty}px) scale(${S})` }}>
       <King wink headTurn={0} sweat={sweat} sweatY={sweatY} />
