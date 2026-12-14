@@ -1625,10 +1625,22 @@
           "date": "2026-12-14",
           "parent": "q14",
           "group": "Rules and wink",
-          "status": "proposed",
+          "status": "superseded",
           "image": "media/parables/studies/q15.jpg",
           "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-e.jpg",
           "note": "After six Codex takes of a turned-over palm (none both natural and anatomically clean), SHOT 4 keeps frame 0's own hand, the one that just dropped the pebble: it lifts from the bag with a casual twist of the wrist while the king winks, and the girl's gaze runs to it. No new layers."
+        },
+        {
+          "id": "q16",
+          "title": "Rules and wink, the hand over the bag — stills",
+          "author": "claude",
+          "date": "2026-12-14",
+          "parent": "q15",
+          "group": "Rules and wink",
+          "status": "proposed",
+          "image": "media/parables/studies/q16.jpg",
+          "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-f.jpg",
+          "note": "Owner on q15: in the close-up the bag sat on top of the hand. Now the hand is drawn over the bag, its fingers in the mouth, and the bag is scaled to the hand as in the medium shot."
         }
       ]
     },

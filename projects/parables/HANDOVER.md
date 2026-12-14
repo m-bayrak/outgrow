@@ -2,7 +2,7 @@
 
 ## Now
 - Making the pebbles parable shot by shot, each in code from Codex plates. SHOT 1–3 are done at draft stage.
-- SHOT 4 (2.3–4.0 s, 1.7 s): coded stills `q15` (composition `RulesWink`, `src/pebbles/RulesWink.tsx`) wait for the owner's review.
+- SHOT 4 (2.3–4.0 s, 1.7 s): coded stills `q16` (composition `RulesWink`, `src/pebbles/RulesWink.tsx`) wait for the owner's review.
 
 ## Approved
 - Style F, elongated editorial (`s1f`); frame 0 = B, over her shoulder (`f1b1`).
@@ -29,7 +29,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- The owner reviews `q15`.
+- The owner reviews `q16`.
 - After approval: a half-size draft joined after `Shots23`.
 
 ## Traps

@@ -136,8 +136,9 @@ const ShotB: React.FC<{ t: number }> = ({ t }) => {
       <Put kind="png" l={L.bg} x={-560} y={-760} w={2200} />
       <Put kind="png" l={L.girl} x={40} y={692} w={300} />
       {king}
+      {/* the bag under the hand: its fingers hang over the mouth */}
+      <Put kind="png" l={L.bag} x={420} y={1300} w={520} origin={[0.5, 1]} style={bagStyle} />
       <Put kind="png" l={L.hand} {...at(L.hand, { left: -105, top: 680, s: 0.5 })} />
-      <Put kind="png" l={L.bag} x={480} y={1330} w={340} origin={[0.5, 1]} style={bagStyle} />
       <Gaze from={[326, 872]} to={[330, 1090]} p={1} w={5} />
     </div>
   );
