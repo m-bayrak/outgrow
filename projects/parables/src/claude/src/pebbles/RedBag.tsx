@@ -316,7 +316,7 @@ const sparks = (t: number) => {
 // Camera: a shake at the cut, a slight push-in that keeps the tassels in frame.
 const C: Vec = { x: 540, y: 1000 };
 const camera = (t: number) => {
-  const zoom = 1 + 0.03 * outCubic(t / 0.5);
+  const zoom = 1 + 0.05 * outCubic(t / 0.8); // runs the whole 0.8 s hold
   const sh = 9 * Math.exp(-Math.max(0, t - STRIKE_T) / 0.05);
   return { zoom, shake: { x: sh * Math.sin(t * 190), y: sh * Math.cos(t * 150) } };
 };
@@ -418,7 +418,8 @@ export const RedBag: React.FC<{ still?: boolean }> = ({ still = false }) => {
             <line key={k} x1={s.x1} y1={s.y1} x2={s.x2} y2={s.y2} stroke={ORANGE} strokeWidth={4} strokeLinecap="round" opacity={s.o} />
           ))}
           <g transform={`translate(${f1(soul.x)} ${f1(soul.y)})`} opacity={still ? 0 : 1}>
-            <circle r={80} fill={ORANGE} opacity={0.55} filter="url(#glow)" />
+            {/* after the recoil the soul keeps pulsing against the rim */}
+            <circle r={80 * (1 + 0.18 * Math.sin(Math.max(0, t - 0.3) * 14))} fill={ORANGE} opacity={0.55} filter="url(#glow)" />
             <circle r={24} fill={ORANGE} />
             <circle r={9} fill="#fff3e6" />
           </g>

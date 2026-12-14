@@ -2,7 +2,7 @@
 
 ## Now
 - Making the pebbles parable shot by shot, each in code from Codex plates. SHOT 1–3 are done at draft stage.
-- SHOT 4 (2.3–4.0 s, 1.7 s): stills `q16` approved; half-size draft `src/claude/out/shots234-draft.mp4` (composition `Shots234` = `Shots23` + `RulesWink`, local) waits for the owner's review.
+- SHOT 4 (2.6–4.3 s, 1.7 s; SHOT 3 now 0.8 s): stills `q16` approved; half-size draft `src/claude/out/shots234-draft.mp4` (composition `Shots234` = `Shots23` + `RulesWink`, local) waits for the owner's review.
 
 ## Approved
 - Style F, elongated editorial (`s1f`); frame 0 = B, over her shoulder (`f1b1`).
@@ -16,7 +16,7 @@
 ## Files
 - `prompts/2026-12-11-pebbles-concept-frames.md`: the SHARED STYLE block and every shot spec (SHOT 4 section).
 - `references/images/pebbles-sheet-02-four-eras-f.png`, `pebbles-shot-01-b1-over-shoulder.png`: references for Codex.
-- `src/claude/src/Root.tsx`: compositions; `Shots23` = EraBurst + RedBag; `Shots234` adds RulesWink.
+- `src/claude/src/Root.tsx`: compositions; `Shots23` = EraBurst + RedBag (48 + 48 frames); `Shots234` adds RulesWink.
 - `src/claude/src/pebbles/EraBurst.tsx`: how Codex plates, the floating frame and the pebbles are staged.
 - `src/claude/src/pebbles/RedBag.tsx`, `bagOutline.ts`: SHOT 3.
 - `src/claude/scripts/prep-layers.py`: keys the plates (`uv run --with pillow --with numpy python scripts/prep-layers.py public/f4`); `public/f0`, `f2`, `f3`, `f4` hold them (git-ignored).

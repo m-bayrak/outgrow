@@ -11,7 +11,7 @@ const Shots23: React.FC = () => (
     <Series.Sequence durationInFrames={48}>
       <EraBurst />
     </Series.Sequence>
-    <Series.Sequence durationInFrames={30}>
+    <Series.Sequence durationInFrames={48}>
       <RedBag />
     </Series.Sequence>
   </Series>
@@ -20,7 +20,7 @@ const Shots23: React.FC = () => (
 // SHOT 2 → SHOT 3 → SHOT 4 (1.7 s): the draft for timing SHOT 4 after the red cut.
 const Shots234: React.FC = () => (
   <Series>
-    <Series.Sequence durationInFrames={78}>
+    <Series.Sequence durationInFrames={96}>
       <Shots23 />
     </Series.Sequence>
     <Series.Sequence durationInFrames={102}>
@@ -39,10 +39,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Frame0Svg" component={Frame0Layers} defaultProps={{ kind: "svg" as const }} {...{ ...still, durationInFrames: 120 }} />
     <Composition id="EraBurst" component={EraBurst} {...{ ...still, durationInFrames: 60 }} />
     <Composition id="EraBurstCuts" component={EraBurst} defaultProps={{ stack: false }} {...{ ...still, durationInFrames: 60 }} />
-    <Composition id="Shots23" component={Shots23} {...{ ...still, durationInFrames: 78 }} />
+    <Composition id="Shots23" component={Shots23} {...{ ...still, durationInFrames: 96 }} />
     <Composition id="RedBagStill" component={RedBag} defaultProps={{ still: true }} {...{ ...still, durationInFrames: 1 }} />
-    <Composition id="RedBag" component={RedBag} {...{ ...still, durationInFrames: 30 }} />
-    <Composition id="Shots234" component={Shots234} {...{ ...still, durationInFrames: 180 }} />
+    <Composition id="RedBag" component={RedBag} {...{ ...still, durationInFrames: 48 }} />
+    <Composition id="Shots234" component={Shots234} {...{ ...still, durationInFrames: 198 }} />
     <Composition id="RulesWink" component={RulesWink} {...{ ...still, durationInFrames: 102 }} />
   </>
 );
