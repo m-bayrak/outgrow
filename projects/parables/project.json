@@ -704,6 +704,30 @@
       "image": "media/parables/studies/f9c.jpg",
       "source": "projects/parables/references/images/pebbles-shot-09-c-two-places.png",
       "note": "Concept for SHOT 9: the bag's lines part around two places, one with a black pebble, one empty and glowing orange under the soul at her fingertip. The clearest image of the answer, which is the beat at 12.4 s (the promised pair, the empty place)."
+    },
+    {
+      "id": "f9b2",
+      "title": "Lines of attention, B: clean plate with a pinch",
+      "author": "codex",
+      "date": "2026-12-14",
+      "group": "Attention",
+      "parent": "f9b",
+      "status": "chosen",
+      "image": "media/parables/studies/f9b2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-09-b0-attention-hand-variant.png",
+      "note": "Codex's clean plate of B (no soul, all lines white) after two takes on the oversized thumb: the hand redrawn as a light pinch above the bag's mouth, all fingers of one proportion."
+    },
+    {
+      "id": "q21",
+      "title": "Lines of attention — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "f9b2",
+      "group": "Attention",
+      "status": "proposed",
+      "image": "media/parables/studies/q21.jpg",
+      "source": "projects/parables/references/images/pebbles-shot09-attention-sheet.jpg",
+      "note": "SHOT 9 from the clean plate: the soul sparks at her pinch, slides into the mouth, down past the pebbles and out along the stream to the field; the lines flash orange behind it. Three framings, cuts at 0.5 and 0.85 s; the field flares at the end."
     }
   ]
 }

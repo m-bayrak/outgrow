@@ -1887,6 +1887,30 @@
               "text": "Make 3 concept images for SHOT 9 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow its RED DIMENSION rules exactly.\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-shot03-strike-sheet.jpg — SHOT 3 as it is now in the film: the bag from above as white contour rings on red, the orange soul striking it. MASTER for the line language (line weight, spacing, how the soul and the orange flash look) and for the bag's contour.\n2. projects/parables/references/images/pebbles-sheet-03-two-worlds-f.png — the red dimension next to the earthly world.\n3. projects/parables/references/images/pebbles-shot-08-a0-plate.png — SHOT 8, the shot just before this one: the plum bag at the right, held by the king's ringed hand; her hand reaches in from the lower left.\n\nThe shot: the red dimension, her thinking, the moment before the turn. Flat deep red #8a0c13 full-bleed, no floating frame, no black border. Everything in white #ffffff continuous contour lines, evenly spaced families, no fills; the two black pebbles solid as in the earthly world; the orange #ff6a00 soul the one glowing thing. Keep the bottom 22% and the right 12% strip free of the bag, the soul and the pebbles. No text.\n\nMake 3 separate images, vertical 9:16, 1080 x 1920, each a different visual idea:\n  A — THREE ROADS: from the bottom of the frame three roads drawn as bands of parallel white contour lines; the left one (refuse) ends in a closed contour like a cell, the right one (accuse him) ends in the same closed contour; the middle one leads into the bag's contour and out through its bottom onto a wide field of countless pebbles. The orange soul travels up the middle road, its lines flashing orange.\n  B — THE LINES OF ATTENTION: her hand as an outline of white contour lines entering the bag's contour from the lower left (as in reference 3); the soul at her fingertip; a stream of thin white lines slides from her fingers along an arc down to a field of countless small pebbles, every pebble a tiny closed contour except the two solid black pebbles inside the bag.\n  C — TWO PLACES IN THE BAG: the promised layout of the bag as two neighbouring circles (one holding a solid black pebble, one an empty white outline for the white pebble); the soul hovers over the empty outline, which glows faintly orange: the answer will come from the empty place.\n\nSave as projects/parables/references/images/pebbles-shot-09-a-three-roads.png, pebbles-shot-09-b-attention.png and pebbles-shot-09-c-two-places.png and tell me the full paths."
             }
           ]
+        },
+        {
+          "id": "f9b2",
+          "title": "Lines of attention, B: clean plate with a pinch",
+          "author": "codex",
+          "date": "2026-12-14",
+          "group": "Attention",
+          "parent": "f9b",
+          "status": "chosen",
+          "image": "media/parables/studies/f9b2.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-09-b0-attention-hand-variant.png",
+          "note": "Codex's clean plate of B (no soul, all lines white) after two takes on the oversized thumb: the hand redrawn as a light pinch above the bag's mouth, all fingers of one proportion."
+        },
+        {
+          "id": "q21",
+          "title": "Lines of attention — stills",
+          "author": "claude",
+          "date": "2026-12-14",
+          "parent": "f9b2",
+          "group": "Attention",
+          "status": "proposed",
+          "image": "media/parables/studies/q21.jpg",
+          "source": "projects/parables/references/images/pebbles-shot09-attention-sheet.jpg",
+          "note": "SHOT 9 from the clean plate: the soul sparks at her pinch, slides into the mouth, down past the pebbles and out along the stream to the field; the lines flash orange behind it. Three framings, cuts at 0.5 and 0.85 s; the field flares at the end."
         }
       ]
     },
