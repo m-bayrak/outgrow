@@ -2,7 +2,7 @@
 
 ## Now
 - Making the pebbles parable shot by shot, each in code from Codex plates. SHOT 1–3 are done at draft stage.
-- SHOT 4 (2.3–4.0 s, 1.7 s): coded stills `q11` (composition `RulesWink`, `src/pebbles/RulesWink.tsx`) wait for the owner's review.
+- SHOT 4 (2.3–4.0 s, 1.7 s): coded stills `q12` (composition `RulesWink`, `src/pebbles/RulesWink.tsx`) wait for the owner's review.
 
 ## Approved
 - Style F, elongated editorial (`s1f`); frame 0 = B, over her shoulder (`f1b1`).
@@ -29,11 +29,11 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- The owner reviews `q11`. Open question: the courtiers (frame 0's background has none; they would need a layer).
+- The owner reviews `q12`. Open question: the courtiers (frame 0's background has none; they would need a layer).
 - After approval: a half-size draft joined after `Shots23`.
 
 ## Traps
 - Ask Codex for margins: plates that touch the canvas edge get cut (SHOT 3's tassel).
-- Check hand anatomy, not only consistency (SHOT 2's hand).
+- Check hand anatomy, not only consistency (SHOT 2's hand). A palm-up right hand reaching across the body has its thumb on the near (lower) edge; Codex drew a left hand the first time. The ring is on the ring finger (BRIEF).
 - Keep the right 12% strip and the bottom 22% free of key elements.
 - Scrub `/Users/...` paths from saved prompts.

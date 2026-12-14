@@ -2,7 +2,7 @@
 date: 2026-12-14
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: ["q11"]
+used_for: ["q11","q12"]
 ---
 
 # Pebbles SHOT 4 — the king's open palm (one layer)

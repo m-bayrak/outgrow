@@ -484,10 +484,22 @@
       "date": "2026-12-14",
       "parent": "f4a1",
       "group": "Rules and wink",
-      "status": "proposed",
+      "status": "superseded",
       "image": "media/parables/studies/q11.jpg",
       "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet.jpg",
       "note": "SHOT 4 in code from frame 0's layers and a new open palm, staged after A1 and B. A, 0–0.8 s: the king opens his empty palm over the bag, then winks; the girl's gaze runs to the palm as a dotted line. B: a cut to the close-up, the frozen wink, a bead of sweat, and the bag sighs and droops. Bottom row: at phone-feed size. No courtiers yet: frame 0's background has none."
+    },
+    {
+      "id": "q12",
+      "title": "Rules and wink, the palm redrawn — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "q11",
+      "group": "Rules and wink",
+      "status": "proposed",
+      "image": "media/parables/studies/q12.jpg",
+      "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-b.jpg",
+      "note": "After the owner's review of q11: a new palm from Codex, a right hand turned palm up with the thumb along the near edge and the ring on the ring finger (the first palm was a left hand and looked twisted). The girl's gaze starts at her eye; in the close-up she is larger and cut at the chest by the king's shoulder, so she no longer looks armless."
     }
   ]
 }

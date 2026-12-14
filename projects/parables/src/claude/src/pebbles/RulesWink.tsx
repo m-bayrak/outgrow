@@ -10,9 +10,8 @@ import { AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig } fr
 import { C, Caption } from "./draw";
 import { ABOVE, COLLAR_FRONT, FRAME, HEAD, L, type Layer, Put, clip, outer } from "./Frame0Layers";
 
-// Codex drew the palm with the thumb on the far side, which is a left hand on his right arm;
-// flipped top to bottom it is a right hand, thumb toward us, ring on the ring finger.
-const PALM: Layer = { file: "pebbles-f4-palm-flip", size: [1254, 1254], box: [51, 454, 1210, 883] };
+// The king's right hand, palm up: thumb on the near (lower) edge, ring on the ring finger.
+const PALM: Layer = { file: "pebbles-f4-palm-2", size: [2048, 2048], box: [95, 716, 1953, 1332] };
 const CUT = 0.8; // seconds: A → B
 const ease = Easing.inOut(Easing.cubic);
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -129,7 +128,7 @@ const ShotB: React.FC<{ t: number }> = ({ t }) => {
       {king}
       <Put kind="png" dir="f4" l={PALM} x={-60} y={1060} w={760} origin={[0, 0.45]} />
       <Put kind="png" l={L.bag} x={620} y={1230} w={340} origin={[0.5, 1]} style={bagStyle} />
-      <Gaze from={[326, 872]} to={[340, 1170]} p={1} w={5} />
+      <Gaze from={[326, 872]} to={[320, 1175]} p={1} w={5} />
     </div>
   );
   // the crown breaks out over the top edge of the frame
