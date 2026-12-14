@@ -3,7 +3,7 @@
 ## Now
 - The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5 and 7 are approved; `Shots23457` (SHOT 2 → 7, 4.6 s) is the latest draft, approved.
 - Timeline: SHOT 3 now lasts 0.8 s, so everything after it is 0.3 s later than in BRIEF (SHOT 4 = 2.6–4.3 s).
-- Inserts: only SHOT 5 (X-ray, 0.8 s, 4.3–5.1 s) plus ONE point-of-view insert (SHOT 6 or 7, 0.5 s, not chosen yet) before SHOT 8 at 5.6 s (BRIEF decision).
+- Inserts: only SHOT 5 (X-ray, 0.8 s, 4.3–5.1 s) plus SHOT 7 B (her view, 0.5 s, 5.1–5.6 s); SHOT 6 dropped; SHOT 8 at 5.6 s (BRIEF decisions).
 - Not pushed; nothing is on `main` yet. Keep working on this branch.
 
 ## Approved
