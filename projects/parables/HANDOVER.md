@@ -35,7 +35,7 @@
 
 ## Next
 - SHOT 7 is done (draft approved).
-- Then SHOT 8, "Refuse: Dad's jailed." (5.6 s; spec in `prompts/2026-12-11-pebbles-concept-frames.md`): Codex message (attach frame 0's layers as masters; name the king's plum bag) → studies → stills → draft after `Shots23457`.
+- SHOT 8, "Refuse: Dad's jailed." (5.6–6.3 s): Codex message sent (`prompts/2026-12-14-pebbles-shot08-refuse-codex.md`); next studies → stills → draft after `Shots23457`.
 
 ## Traps
 - Codex swaps props: in SHOT 4's concepts the plum bag became the father's sand purse. Name the king's plum bag and attach frame 0.
