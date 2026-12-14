@@ -33,7 +33,7 @@
 
 ## Next
 - SHOT 5 is done (draft approved).
-- Then ask which POV insert stays (SHOT 6, the king's fisheye view of her; or SHOT 7, her atlas view of him), 0.5 s, and make it the same way: Codex message → studies → stills → draft. Then SHOT 8, "Refuse: Dad's jailed."
+- SHOT 7 B (her view of his hands and the bag, 0.5 s; SHOT 6 dropped): the Codex message is `prompts/2026-12-14-pebbles-shot07-her-view-codex.md`; wait for B1 (annotated) and B0 (clean plate), then studies → stills (annotations drawn in code over B0) → draft after `Shots2345`. Then SHOT 8, "Refuse: Dad's jailed."
 
 ## Traps
 - Codex swaps props: in SHOT 4's concepts the plum bag became the father's sand purse. Name the king's plum bag and attach frame 0.
