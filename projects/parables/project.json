@@ -320,6 +320,42 @@
       "image": "media/parables/studies/q3.jpg",
       "source": "projects/parables/references/images/pebbles-shot02-burst-coded-sheet.jpg",
       "note": "SHOT 2 built in code from the owner's twelve generated layers (EraBurst): each era a floating-frame card landing on the last, 0.2 s each, the pebbles falling across the cuts into the evidence bag. Top: nine frames over 0.8 s. Bottom, at phone-feed size: the coded eras (left) against concept A2 (right)."
+    },
+    {
+      "id": "f3a",
+      "title": "Red dimension — A, cut on the pebbles",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q3",
+      "group": "Red dimension",
+      "status": "proposed",
+      "image": "media/parables/studies/f3a.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-03-a-pebbles-cut.png",
+      "note": "The whole velvet bag as one family of white contour lines, its neck, drawstring and tassels; the two black pebbles at about 60% of the height; the soul strikes the mouth from a white trail at the upper right. Reads as the palace bag at phone-feed size; the ripple stays in the neck."
+    },
+    {
+      "id": "f3b",
+      "title": "Red dimension — B, from above",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q3",
+      "group": "Red dimension",
+      "status": "proposed",
+      "image": "media/parables/studies/f3b.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-03-b-from-above.png",
+      "note": "The open bag seen from above as a topographic island of rings around the pebbles, the drawstring knotted at the right; the soul presses on the left ring and the orange runs furthest inward. As a thumbnail it reads as a blob, not a bag."
+    },
+    {
+      "id": "f3c",
+      "title": "Red dimension — C, close",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q3",
+      "group": "Red dimension",
+      "status": "proposed",
+      "image": "media/parables/studies/f3c.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-03-c-close.png",
+      "note": "So close that the bag's lines run off both sides; the pebbles are very large at about 60–70% of the height; the soul hits the mouth at the top and the orange ripple bends the lines down toward the pebbles. The strongest strike."
     }
   ]
 }
