@@ -1,0 +1,29 @@
+---
+date: 2026-12-14
+author: claude
+tool: Codex image generation (built-in image_gen)
+used_for: []
+---
+
+# Pebbles SHOT 4 — the king's open palm (one layer)
+
+SHOT 4 (2.3–4.0 s, the rules and the wink) is built from frame 0's layers (`src/claude/public/f0/png`: bg, king-body, king-head, king-head-wink, bag, girl), staged after Codex's concepts A1 (`pebbles-shot-04-a1-medium.png`, study `f4a1`) and B (`pebbles-shot-04-b-close.png`, study `f4b`). The bag stays on the palace table as in frame 0. The king opens his empty right palm over it, showing the courtiers a "fair game". The girl's gaze falls on that palm. The one missing piece is this palm. The COMMON block is the one from `2026-12-11-pebbles-frame0-layers-codex.md`.
+
+How to run it:
+
+1. Attach, in this order:
+   - B1: `references/images/pebbles-shot-01-b1-over-shoulder.png`;
+   - the direction F sheet: `references/images/pebbles-sheet-01b-f-editorial.png`;
+   - frame 0's hand layer: `src/claude/public/f0/png/hand.png`, the master for the sleeve, the ring and the scale;
+   - A1: `references/images/pebbles-shot-04-a1-medium.png`, for the gesture.
+2. Paste the COMMON block and the LAYER line. One image.
+3. Save it as `pebbles-f4-palm.png` and send the path. If the hand has a wrong number of fingers or no thumb, ask for a fix in one line instead of starting again.
+
+## Prompt
+
+```text
+Recreate ONE element as a SEPARATE LAYER for animation. Input image1 B1 is authoritative for the character design and colours; image2 direction F is authoritative for complete design and hidden construction; image3 (hand.png) is the MASTER for the sleeve, the cuff, the skin colour, the ring and the scale; image4 (A1) shows the gesture. Same direction F elongated editorial drawing, flat colour slightly off-register, thin dark accent lines. Do not copy any text or floating frame. Draw the element COMPLETE AND UNCROPPED with a comfortable 10-12% clear margin around every outer edge. No scene/composite; SINGLE ISOLATED ELEMENT ONLY.
+Background must be PERFECTLY FLAT PURE CHROMA GREEN #00ff00 filling every pixel outside the element, no gradient, vignette, texture, floor or cast shadow. NO green anywhere INSIDE the element, no green spill, no other objects, no text, no frame, no watermark. Do not use transparency: solid green PNG. Crisp clean edges, flat nonphotoreal illustration, no 3D or photoreal finish, no paper texture, no heavy cartoon outlines. Keep palette: crimson #c8102e, ring flat lemon yellow #f2c230 (not metallic gold), darkest ink #1a1020. All characters clearly adult.
+
+LAYER palm. SQUARE 1:1, 2048 x 2048. ONLY the king's RIGHT FOREARM in the SAME crimson sleeve as image3 (same sleeve width, same plain cuff edge, same colour), plus his RIGHT HAND OPEN AND PALM UP, EMPTY, in a showman's presenting gesture, as in image4 A1: "look, nothing in my hand, a fair game". The sleeve enters from the LEFT edge area (draw it complete, its open end cut straight, inside the margin); the forearm runs to the right and slightly down; the hand is level, palm facing UP and a little toward the viewer, so the whole inside of the palm is visible. ANATOMY, exactly: one THUMB and FOUR fingers, five digits in total. The thumb sticks out from the base of the palm on the FAR side (the top edge of the hand in this view), clearly separate, pointing up and to the right. The four fingers are long, slim, straight and slightly spread, pointing to the RIGHT, their tips curling up very slightly; index finger nearest the thumb, little finger at the near (bottom) edge. The heavy broad flat lemon #f2c230 ring with two small white bars, the SAME ring as image3, sits on the RING FINGER (the one next to the little finger), just above its base. A few thin dark accent lines for the palm creases and finger joints, as in image3. The hand is at the same scale as image3's hand. NO pebble, NO bag, NO other hand, no torso, no head, no motion lines. Pure #00ff00 background with margin.
+```
