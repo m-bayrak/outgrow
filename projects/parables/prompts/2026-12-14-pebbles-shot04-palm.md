@@ -43,3 +43,21 @@ Owner on take 2 (study `q12`): nobody turns a hand that far; the palm lies flat 
 ```text
 LAYER palm (take 3). SQUARE 1:1, 2048 x 2048. ONLY the king's RIGHT FOREARM in the SAME crimson sleeve as image3, plus his RIGHT HAND, OPEN AND EMPTY, in a relaxed, natural showman's gesture toward the courtiers on the right: "see, nothing in my hand". The sleeve enters from the LEFT, the forearm runs to the right and a little toward the viewer. The hand is turned only PARTLY over, about HALFWAY between palm-down and palm-up (40-60 degrees), the way a real wrist turns without effort: we see the inside of the palm at a slant, foreshortened, together with part of the side of the hand; it is NOT flat and NOT turned fully face up. Image5 is turned TOO FAR, strained and flat: do not copy that. The fingers are relaxed and slightly fanned, gently curved, each a little more curled than the one before toward the little finger, as in an easy, elegant open-hand gesture; the thumb is relaxed, slightly apart from the hand, its tip pointing forward and to the right. It must read clearly as a RIGHT hand: correct anatomy, one thumb and four fingers, no twisted wrist. The heavy broad flat lemon #f2c230 ring with two small white bars, the SAME ring as image3, sits on the RING FINGER (next to the little finger), just above its base, and stays visible. A few thin dark accent lines for creases and joints, as in image3. NO pebble, NO bag, NO other hand, no torso, no head, no motion lines. Pure #00ff00 background with a 10-12% margin.
 ```
+
+## Take 4
+
+Owner on `q13`: mirrored in code, take 3 became a right hand on the king's LEFT side (the sleeve came out to the right of his head), and it did not look like frame 0's hand at all. Take 4 is an edit of frame 0's hand layer itself, so the arm, sleeve, scale and attachment stay those of frame 0 and only the wrist turns. Sent to Codex as one message:
+
+```text
+Edit one image layer for the Parables project in the repo /Users/owner/code/outgrow/.claude/worktrees/parables-concept-frames-3ca41e.
+
+Base image to EDIT (not to redraw from scratch): projects/parables/src/claude/public/f0/raw/hand.png if it exists, otherwise projects/parables/src/claude/public/f0/png/hand.png. It is the king's RIGHT forearm and hand from frame 0: crimson sleeve entering from the upper left, back of the hand up, fingers hanging down after dropping a pebble, the lemon ring with two white bars.
+
+Change ONLY the wrist and hand pose. Keep everything else as close as possible to the base: the same sleeve, cuff, forearm, its angle and position in the image, the same skin colour, drawing style, line weight, finger shape and proportions, the same ring, the same image size and the flat #00ff00 background.
+
+New pose: the king turns his hand to show it is EMPTY, a relaxed "see, nothing in my hand" gesture. The wrist rotates only about HALFWAY toward palm-up (40-60 degrees), the way a real wrist turns without effort: we now see the inside of the palm at a slant, foreshortened, plus part of the thumb side. Fingers relaxed and slightly fanned, gently curved, pointing down and to the right as in the base. It is still his RIGHT hand on the same arm: as the palm turns toward us, the THUMB comes round on the side nearest the viewer (the lower edge of the hand), relaxed, not hanging like a hook and not sticking up. One thumb, four fingers. The ring stays on the RING FINGER (the finger next to the little finger), just above its base, and stays visible. No pebble, no bag, no other objects, no text.
+
+Reference only (do not copy their hands): projects/parables/references/images/pebbles-shot-01-b1-over-shoulder.png for the scene, projects/parables/references/images/pebbles-sheet-01b-f-editorial.png for the style.
+
+Before saving, check against the base image: same arm and sleeve in the same place; it reads as a RIGHT hand; the palm is half turned, not flat; ring on the ring finger. Save as pebbles-f4-palm-4.png and tell me the full path.
+```
