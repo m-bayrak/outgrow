@@ -55,3 +55,20 @@ Change ONLY the THUMB. The thumb is the long hooked loop on the left of the hand
 
 No text. Save as projects/parables/references/images/pebbles-shot-09-b0-attention-clean-2.png and tell me the full path.
 ```
+
+## The bag alone, for the vector SHOT 9
+
+SHOT 9 is now drawn in vector (`scripts/prep-vector9.py`): her hand carries the soul in and the field's pebbles pour out of the bag. The plate's stream is drawn as part of the bag's folds, so it cannot be removed from the trace. The owner asked Codex for the bag alone. Sent to Codex as one message:
+
+```text
+Make 1 image for SHOT 9 of the Parables project in the repo <repo>.
+
+Reference: projects/parables/references/images/pebbles-shot-09-b0-attention-hand-variant.png — the red dimension: a velvet bag drawn only with families of thin, continuous, parallel white contour lines on flat red, its cord and two tassels.
+
+Draw ONLY that same bag, in the same style, the same size and the same place on the canvas (the mouth at about 27% of the height, the bag's widest point at about 45%, its bottom at about 60%, centred a little right of the middle), with its gathered mouth, its cord and both tassels.
+- The bag is CLOSED at the bottom: its folds turn back into its own rounded outline. NO stream, NO lines running out of it, NO field of pebbles below it.
+- NO hand, NO pebbles inside, NO orange, NO glow, NO text, NO floating frame.
+- Flat solid red #8a0c13 over the whole 1080 x 1920 canvas, white #ffffff lines only, crisp and evenly thin, with clear red gaps between neighbouring lines (they will be traced into vector).
+
+Save as projects/parables/references/images/pebbles-shot-09-bag-alone.png and tell me the full path.
+```
