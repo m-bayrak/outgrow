@@ -1,9 +1,9 @@
-# Handover · parables · 2026-12-14 · claude · claude/parables-concept-frames-3ca41e
+# Handover · parables · 2026-12-14 · claude · claude/parables-concept-frames-3ca41e (after SHOT 5)
 
 ## Now
-- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; `Shots234` (SHOT 2 → 4, 3.3 s) is the latest.
+- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5 stills are approved and `Shots2345` (SHOT 2 → 5, 4.1 s) is the latest draft, waiting for the owner's review.
 - Timeline: SHOT 3 now lasts 0.8 s, so everything after it is 0.3 s later than in BRIEF (SHOT 4 = 2.6–4.3 s).
-- Next is SHOT 5, the X-ray insert of the bag (spec: `prompts/2026-12-11-pebbles-concept-frames.md`, "SHOT 5"). It starts at ~4.3 s. No concepts exist for it yet.
+- Inserts: only SHOT 5 (X-ray, 0.8 s, 4.3–5.1 s) plus ONE point-of-view insert (SHOT 6 or 7, 0.5 s, not chosen yet) before SHOT 8 at 5.6 s (BRIEF decision).
 - Not pushed; nothing is on `main` yet. Keep working on this branch.
 
 ## Approved
@@ -11,6 +11,7 @@
 - SHOT 2, the era burst: side view with the fixed hand (`f2a2`), a card stack, one continuous pebble fall (`q3`).
 - SHOT 3, red dimension: the bag from above drawn in code (`q9`), the strike (`q10`), held 0.8 s.
 - SHOT 4: built from frame 0's layers (`q16`). Medium shot A: the king presents the bag and winks; close-up B: he freezes, a sweat bead appears, the bag droops. Text on black above the frame.
+- SHOT 5, X-ray: concept A (`f5a`) used as the picture itself, split into layers; stills `q17`.
 - Figurative characters come from generated images, never hand-coded SVG. The ring is on the ring finger (BRIEF).
 
 ## Files
@@ -21,6 +22,7 @@
 - `src/claude/src/pebbles/Frame0Layers.tsx`: frame 0's layers, plus the exports `Put`, `L`, `FRAME`, `ABOVE`, `HEAD` that later shots reuse.
 - `src/claude/src/pebbles/RulesWink.tsx`: SHOT 4, the pattern for a shot built from existing layers (floating frame, caption, camera).
 - `src/claude/src/pebbles/RedBag.tsx`, `bagOutline.ts`: SHOT 3, the red-dimension line drawing.
+- `src/claude/src/pebbles/XRay.tsx`, `scripts/prep-xray.py`: SHOT 5 and the script that splits concept A into `public/f5` (git-ignored; rerun it after a fresh checkout).
 - `src/claude/scripts/prep-layers.py`: keys the #00ff00 plates. Run it with `uv run -q --with pillow --with numpy python scripts/prep-layers.py public/<dir>`. The keyed plates sit in `public/f0`–`f4`, which is git-ignored.
 
 ## How
@@ -30,8 +32,8 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- Ask the owner first: do the inserts SHOT 5–7 (X-ray, king's view, her view) stay, and how long is each? SHOT 8, "Refuse: Dad's jailed.", follows them.
-- Then, for SHOT 5: write one ready-to-paste message for Codex (concepts A and B from the spec), save the prompt, and turn the images into studies. Then coded stills (6–9 frames on a contact sheet). After approval, a half-size draft joined after `Shots234`.
+- The owner's review of the `Shots2345` draft.
+- Then ask which POV insert stays (SHOT 6, the king's fisheye view of her; or SHOT 7, her atlas view of him), 0.5 s, and make it the same way: Codex message → studies → stills → draft. Then SHOT 8, "Refuse: Dad's jailed."
 
 ## Traps
 - Codex swaps props: in SHOT 4's concepts the plum bag became the father's sand purse. Name the king's plum bag and attach frame 0.

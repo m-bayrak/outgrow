@@ -30,6 +30,18 @@ const Shots234: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → SHOT 5 (3.3 s + 0.8 s): the draft for timing the X-ray insert after the close-up.
+const Shots2345: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={198}>
+      <Shots234 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={48}>
+      <XRay />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -44,6 +56,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="RedBagStill" component={RedBag} defaultProps={{ still: true }} {...{ ...still, durationInFrames: 1 }} />
     <Composition id="RedBag" component={RedBag} {...{ ...still, durationInFrames: 48 }} />
     <Composition id="Shots234" component={Shots234} {...{ ...still, durationInFrames: 198 }} />
+    <Composition id="Shots2345" component={Shots2345} {...{ ...still, durationInFrames: 246 }} />
     <Composition id="XRay" component={XRay} {...{ ...still, durationInFrames: 48 }} />
     <Composition id="RulesWink" component={RulesWink} {...{ ...still, durationInFrames: 102 }} />
   </>

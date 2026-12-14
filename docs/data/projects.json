@@ -1693,7 +1693,7 @@
           "date": "2026-12-14",
           "parent": "f5a",
           "group": "X-ray",
-          "status": "proposed",
+          "status": "chosen",
           "image": "media/parables/studies/q17.jpg",
           "source": "projects/parables/references/images/pebbles-shot05-xray-sheet.jpg",
           "note": "SHOT 5 built from concept A itself, split into layers (plate, hand, pebbles, dimension line). A scan line reveals the X-ray in 0.22 s, the pebbles blink as it passes, the dimension line draws down, the hand keeps lifting, the camera pushes in."
