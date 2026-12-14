@@ -1,7 +1,7 @@
 # Handover · parables · 2026-12-14 · claude · claude/parables-concept-frames-3ca41e (after SHOT 5)
 
 ## Now
-- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5, 7–11 stills are approved; `Shots2to11` (SHOT 2 → 11, 8.4 s) is the latest draft, waiting for the owner's review. SHOT 12 (top-down plan insert) is next.
+- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5, 7–11 stills are approved; `Shots2to11` (SHOT 2 → 11, 8.4 s) is the latest draft, approved. SHOT 12 (top-down plan insert) is next.
 - Timeline: SHOT 3 now lasts 0.8 s, so everything after it is 0.3 s later than in BRIEF (SHOT 4 = 2.6–4.3 s).
 - Inserts: only SHOT 5 (X-ray, 0.8 s, 4.3–5.1 s) plus SHOT 7 B (her view, 0.5 s, 5.1–5.6 s); SHOT 6 dropped; SHOT 8 at 5.6 s (BRIEF decisions).
 - Not pushed; nothing is on `main` yet. Keep working on this branch.
@@ -41,7 +41,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- The owner's review of the `Shots2to11` draft.
+- SHOT 10–11 are done (draft approved).
 - Then SHOT 12 (top-down plan with the fall path, insert): start from `f11c` (`pebbles-shot-11-c-top-down.png`); spec in `prompts/2026-12-11-pebbles-concept-frames.md`.
 
 ## Traps
