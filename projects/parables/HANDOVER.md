@@ -1,7 +1,7 @@
 # Handover · parables · 2026-12-14 · claude · claude/parables-concept-frames-3ca41e (after SHOT 5)
 
 ## Now
-- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5, 7 and 8 stills are approved; `Shots234578` (SHOT 2 → 8, 5.3 s) is the latest draft, waiting for the owner's review. SHOT 9 (red dimension) starts at 6.3 s.
+- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5, 7 and 8 stills are approved; `Shots234578` (SHOT 2 → 8, 5.3 s) is the latest draft, approved. SHOT 9 (red dimension) starts at 6.3 s.
 - Timeline: SHOT 3 now lasts 0.8 s, so everything after it is 0.3 s later than in BRIEF (SHOT 4 = 2.6–4.3 s).
 - Inserts: only SHOT 5 (X-ray, 0.8 s, 4.3–5.1 s) plus SHOT 7 B (her view, 0.5 s, 5.1–5.6 s); SHOT 6 dropped; SHOT 8 at 5.6 s (BRIEF decisions).
 - Not pushed; nothing is on `main` yet. Keep working on this branch.
@@ -36,7 +36,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- The owner's review of the `Shots234578` draft.
+- SHOT 8 is done (draft approved).
 - Then SHOT 9, red dimension: the lines of attention slide from her fingers to the bag, led by the soul; cuts speed up 6.2 → 6.8 → 7.2 s (spec "SHOT 9" in `prompts/2026-12-11-pebbles-concept-frames.md`; BRIEF times +0.3 s). Drawn in code like SHOT 3 (`RedBag.tsx`).
 
 ## Traps
