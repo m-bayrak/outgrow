@@ -728,6 +728,66 @@
       "image": "media/parables/studies/q21.jpg",
       "source": "projects/parables/references/images/pebbles-shot09-attention-sheet.jpg",
       "note": "SHOT 9 from the clean plate: the soul sparks at her pinch, slides into the mouth, down past the pebbles and out along the stream to the field; the lines flash orange behind it. Three framings, cuts at 0.5 and 0.85 s; the field flares at the end."
+    },
+    {
+      "id": "f10a",
+      "title": "Pebble macro, A: side view",
+      "group": "Pebble macro",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q21",
+      "status": "proposed",
+      "image": "media/parables/studies/f10a.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-10-a-macro-side.png",
+      "note": "Concept for SHOT 10: the black pebble between her thumb and finger filling the frame, a thin line of light at the fingertips, the palace soft behind. Reads at once."
+    },
+    {
+      "id": "f10b",
+      "title": "Pebble macro, B: from below",
+      "group": "Pebble macro",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q21",
+      "status": "proposed",
+      "image": "media/parables/studies/f10b.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-10-b-macro-below.png",
+      "note": "Concept for SHOT 10 from below: the pebble against the teal ceiling, her face under it looking up at the pebble rather than at the king; busier than A."
+    },
+    {
+      "id": "f11a",
+      "title": "The turn, A: ground level",
+      "group": "The turn",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q21",
+      "status": "proposed",
+      "image": "media/parables/studies/f11a.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-11-a-ground.png",
+      "note": "Concept for SHOT 11: the camera on the path, the black pebble large over a comic impact burst, mixed pebbles jumping; the girl tall at the left with her open hand above, calm; the king and the guards behind. Reads at thumbnail size."
+    },
+    {
+      "id": "f11b",
+      "title": "The turn, B: one motion",
+      "group": "The turn",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q21",
+      "status": "proposed",
+      "image": "media/parables/studies/f11b.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-11-b-one-motion.png",
+      "note": "Concept for SHOT 11 as one motion trail from the bag to the impact, the king wide-eyed. The path's pebbles are mostly black, which breaks the story, and the flying bag confuses who holds it."
+    },
+    {
+      "id": "f11c",
+      "title": "The turn, C: from above",
+      "group": "The turn",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q21",
+      "status": "proposed",
+      "image": "media/parables/studies/f11c.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-11-c-top-down.png",
+      "note": "Concept for SHOT 11 from a high angle: shockwave rings in a path of mixed pebbles, the black one at the centre, the girl at the top. Close to SHOT 12, the top-down plan insert."
     }
   ]
 }
