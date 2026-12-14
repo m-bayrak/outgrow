@@ -106,3 +106,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner approved the `Shots2345789` draft (SHOT 2 → 9, 6.5 s). SHOT 9 is done; next are SHOT 10 and 11.
 - SHOT 10 (macro) and SHOT 11 (the turn) concept message for Codex, 5 images: `prompts/2026-12-14-pebbles-shot10-11-turn-codex.md`. Note: SHOT 11 C (top-down impact) overlaps SHOT 12 (top-down plan insert). Open: the owner runs it.
 - SHOT 10–11 concepts from the owner (Codex): `references/images/pebbles-shot-10-{a,b}-*.png`, `pebbles-shot-11-{a,b,c}-*.png`; studies `f10a`, `f10b` (group "Pebble macro"), `f11a`–`f11c` (group "The turn"), parent `q21`. 10A and 11A read best; 11B's path is black; 11C fits SHOT 12. Open: the owner's choice.
+- Owner chose 10A and 11A (`f10a`, `f11a` chosen; `f11c` kept for SHOT 12). Clean-plate message for 11A (no falling pebble, no burst): `prompts/2026-12-14-pebbles-shot10-11-turn-codex.md`, section *Clean plate of 11A*.

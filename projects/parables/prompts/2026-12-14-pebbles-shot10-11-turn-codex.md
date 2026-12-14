@@ -34,3 +34,15 @@ SHOT 11 — THE TURN: one calm, deliberate move. The girl lets the black pebble 
 
 Save as projects/parables/references/images/pebbles-shot-10-a-macro-side.png, pebbles-shot-10-b-macro-below.png, pebbles-shot-11-a-ground.png, pebbles-shot-11-b-one-motion.png and pebbles-shot-11-c-top-down.png and tell me the full paths.
 ```
+
+## Clean plate of 11A
+
+Owner chose 10A and 11A. The fall and the impact of 11A are animated in code (frame 0's pebble falls, a shockwave, the neighbours jump), so Codex makes a clean plate of 11A. Sent to Codex as one message:
+
+```text
+Edit projects/parables/references/images/pebbles-shot-11-a-ground.png in the repo <repo>. Keep the composition, the girl, her open hand, the king, the guards, the palace, the floating frame and the path EXACTLY as they are, 1080 x 1920, no text.
+
+Remove ONLY the moment of impact: the big falling black pebble, its motion marks above it, the starburst / burst of dust, the dark glow around it and the pebbles flying in the air. Fill that area as the plain, calm path of countless mixed pebbles (grey-brown, cream and dark, as on the rest of the path) running into the distance, with the palace and the king's crimson robe behind, as they would be if nothing had fallen yet. No black pebble that stands out anywhere.
+
+Save as projects/parables/references/images/pebbles-shot-11-a0-ground-clean.png and tell me the full path.
+```
