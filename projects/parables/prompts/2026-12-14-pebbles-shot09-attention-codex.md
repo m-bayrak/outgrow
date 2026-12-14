@@ -28,3 +28,18 @@ Make 3 separate images, vertical 9:16, 1080 x 1920, each a different visual idea
 
 Save as projects/parables/references/images/pebbles-shot-09-a-three-roads.png, pebbles-shot-09-b-attention.png and pebbles-shot-09-c-two-places.png and tell me the full paths.
 ```
+
+## Clean plate of B
+
+Owner on `f9b`: B is right; one finger of the hand is too big and unlike the others in shape. SHOT 9 is built from B itself, with the soul, the orange flash and the cuts done in code, so Codex makes a clean plate: the hand fixed, no soul, no orange. Sent to Codex as one message:
+
+```text
+Edit projects/parables/references/images/pebbles-shot-09-b-attention.png in the repo <repo>. Keep the composition, the bag, the two black pebbles, the stream of lines and the pebble field exactly as they are, same size 1080 x 1920, same flat red #8a0c13.
+
+Three changes only:
+1. THE HAND: redraw it as one consistent, elegant hand in the same contour-line manner and the same place and pose (entering from the upper left, the index fingertip touching the bag's mouth). All fingers drawn with the same family of lines and the same proportions; the thumb no larger than the index finger; no finger bigger or shaped differently from the rest. Five digits, all clearly part of one hand.
+2. REMOVE the orange soul, its halo and its sparks completely.
+3. ALL lines white #ffffff: the lines that are orange now (from the fingertip down through the bag) become white like the rest, continuous and unbroken.
+
+No text. Save as projects/parables/references/images/pebbles-shot-09-b0-attention-clean.png and tell me the full path.
+```
