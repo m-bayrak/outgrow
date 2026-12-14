@@ -10,9 +10,17 @@ import { AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig } fr
 import { C, Caption } from "./draw";
 import { ABOVE, COLLAR_FRONT, FRAME, HEAD, L, type Layer, Put, clip, outer } from "./Frame0Layers";
 
-// The king's right hand, half turned, reaching out to his right (screen left), toward the girl.
-// Codex drew it pointing right, which made it a left hand; mirrored left to right it is his right hand.
-const PALM: Layer = { file: "pebbles-f4-palm-3-mirror", size: [2048, 2048], box: [119, 588, 1950, 1342] };
+// The king's right hand from frame 0, its wrist turned halfway to show the empty palm (Codex's edit
+// of frame 0's hand layer: same arm, sleeve and image frame, so it swaps in place of frame 0's hand).
+const PALM: Layer = { file: "pebbles-f4-palm-4", size: [2048, 2048], box: [54, 584, 1914, 1487] };
+// Frame 0's hand placement (x 300, y 770, w 640 for its box), 120 px lower, as the image frame
+// shared by both hand layers: image left, top and scale.
+const HAND_A = { left: 282.2, top: 693.4, s: 0.3367 };
+const at = (l: Layer, f: { left: number; top: number; s: number }) => ({
+  x: f.left + l.box[0] * f.s,
+  y: f.top + l.box[1] * f.s,
+  w: (l.box[2] - l.box[0]) * f.s,
+});
 const CUT = 0.8; // seconds: A → B
 const ease = Easing.inOut(Easing.cubic);
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -67,7 +75,9 @@ const Floating: React.FC<{ t: number; scene: React.ReactNode; over?: React.React
 const ShotA: React.FC<{ t: number }> = ({ t }) => {
   // the palm swings open over the bag
   const open = interpolate(t, [0, 0.3], [0, 1], { ...cl, easing: Easing.out(Easing.back(1.6)) });
-  const palmStyle: React.CSSProperties = { transform: `translate(${40 * (1 - open)}px, ${30 * (1 - open)}px) rotate(${-14 * (1 - open)}deg)` };
+  const palmStyle: React.CSSProperties = { transform: `translate(0px, ${-14 * (1 - open)}px) rotate(${6 * (1 - open)}deg)` };
+  // at first the hand is still as it was after the drop (frame 0's layer), then it turns over
+  const turned = t >= 0.1;
   // the head looks at the bag, then turns to us and winks
   const wink = t >= 0.42;
   const turn = wink ? -3 * Math.exp(-(t - 0.42) * 12) : Math.sin(t * 3) * 0.8;
@@ -87,9 +97,13 @@ const ShotA: React.FC<{ t: number }> = ({ t }) => {
       <Put kind="png" l={L.bg} x={-140} y={-250} w={1360} />
       <King wink={wink} headTurn={turn} sweat={0} sweatY={0} />
       <Put kind="png" l={L.bag} x={410} y={1230} w={440} origin={[0.5, 1]} />
-      <Put kind="png" dir="f4" l={PALM} x={450} y={1040} w={480} origin={[1, 0.55]} style={palmStyle} />
+      {turned ? (
+        <Put kind="png" dir="f4" l={PALM} {...at(PALM, HAND_A)} origin={[0.05, 0.3]} style={palmStyle} />
+      ) : (
+        <Put kind="png" l={L.hand} {...at(L.hand, HAND_A)} origin={[0.05, 0.3]} />
+      )}
       <Put kind="png" l={L.girl} x={-30} y={720} w={480} origin={[0.5, 0.9]} />
-      <Gaze from={[418, 1004]} to={[680, 1130]} p={gaze} />
+      <Gaze from={[418, 1004]} to={[630, 1030]} p={gaze} />
     </div>
   );
   const over = (
@@ -127,9 +141,9 @@ const ShotB: React.FC<{ t: number }> = ({ t }) => {
       <Put kind="png" l={L.bg} x={-560} y={-760} w={2200} />
       <Put kind="png" l={L.girl} x={40} y={692} w={300} />
       {king}
-      <Put kind="png" dir="f4" l={PALM} x={120} y={1040} w={760} origin={[1, 0.55]} />
-      <Put kind="png" l={L.bag} x={300} y={1320} w={340} origin={[0.5, 1]} style={bagStyle} />
-      <Gaze from={[326, 872]} to={[500, 1190]} p={1} w={5} />
+      <Put kind="png" dir="f4" l={PALM} {...at(PALM, { left: -105, top: 680, s: 0.5 })} />
+      <Put kind="png" l={L.bag} x={480} y={1330} w={340} origin={[0.5, 1]} style={bagStyle} />
+      <Gaze from={[326, 872]} to={[420, 1180]} p={1} w={5} />
     </div>
   );
   // the crown breaks out over the top edge of the frame

@@ -508,10 +508,22 @@
       "date": "2026-12-14",
       "parent": "q12",
       "group": "Rules and wink",
-      "status": "proposed",
+      "status": "superseded",
       "image": "media/parables/studies/q13.jpg",
       "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-c.jpg",
       "note": "After the owner's review of q12 (the hand turned too far): palm take 3, half turned and cupped, mirrored in code so it is his right hand reaching out to his right, toward the girl, over the bag. Her gaze runs from her eye to the palm."
+    },
+    {
+      "id": "q14",
+      "title": "Rules and wink, frame 0's hand turned over — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "q13",
+      "group": "Rules and wink",
+      "status": "proposed",
+      "image": "media/parables/studies/q14.jpg",
+      "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-d.jpg",
+      "note": "After the owner's review of q13 (the mirrored hand was his other arm): palm take 4, Codex's edit of frame 0's hand layer with only the wrist turned halfway. It comes from behind the girl's head as in frame 0, starts as frame 0's hand and turns over to show the empty palm. Known flaw: the ring sits on the index finger."
     }
   ]
 }
