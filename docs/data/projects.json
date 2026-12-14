@@ -2164,10 +2164,21 @@
           "author": "claude",
           "date": "2026-12-14",
           "parent": "q21",
-          "status": "proposed",
+          "status": "superseded",
           "image": "media/parables/studies/q26.jpg",
           "source": "projects/parables/references/images/pebbles-shot09-attention-vector-sheet.jpg",
           "note": "SHOT 9 redrawn in vector: the plate's white lines traced (sharp at the 2x close-up), our red #8a0c13 as in SHOT 3, frame 0's pebbles; the lines themselves turn orange behind the soul, with a soft glow and a fading trail."
+        },
+        {
+          "id": "q27",
+          "title": "Lines of attention — the hand carries the soul",
+          "author": "claude",
+          "date": "2026-12-14",
+          "parent": "q26",
+          "status": "proposed",
+          "image": "media/parables/studies/q27.jpg",
+          "source": "projects/parables/references/images/pebbles-shot09-attention-pour-sheet.jpg",
+          "note": "SHOT 9 in vector, the owner's direction: her hand carries the soul to the mouth and lets it go; it runs down through the bag (the lines turn orange behind it); the field's pebbles pour out along the stream, half transparent, the soul riding one onto the path. One continuous camera move."
         }
       ]
     },
