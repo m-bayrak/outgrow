@@ -592,7 +592,7 @@
       "date": "2026-12-14",
       "parent": "q17",
       "group": "Her view",
-      "status": "proposed",
+      "status": "chosen",
       "image": "media/parables/studies/f7b1.jpg",
       "source": "projects/parables/references/images/pebbles-shot-07-b1-her-view.png",
       "note": "Concept for SHOT 7: frame 0's plum bag held at the king's belly, his ringed right hand in its mouth, his left hand a closed fist, her orange sleeve and braid at the lower left; four cream annotation lines. The two bulges at the bag's bottom read as a bottom, not as pebbles."
@@ -604,10 +604,22 @@
       "date": "2026-12-14",
       "parent": "q17",
       "group": "Her view",
-      "status": "proposed",
+      "status": "chosen",
       "image": "media/parables/studies/f7b0.jpg",
       "source": "projects/parables/references/images/pebbles-shot-07-b0-her-view-clean.png",
       "note": "B1 without the annotation lines, nearly pixel for pixel the same, so the lines can be drawn and animated in code."
+    },
+    {
+      "id": "q18",
+      "title": "Her view of him — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "f7b0",
+      "group": "Her view",
+      "status": "proposed",
+      "image": "media/parables/studies/q18.jpg",
+      "source": "projects/parables/references/images/pebbles-shot07-her-view-sheet.jpg",
+      "note": "SHOT 7 from the clean plate B0, lowered into our frame; B1's four annotation lines drawn in code one after another (ring, bag's mouth, bulges, fist) with an ink edge so they read over the skin. A small jolt lands the cut; the camera creeps in 4 %."
     }
   ]
 }
