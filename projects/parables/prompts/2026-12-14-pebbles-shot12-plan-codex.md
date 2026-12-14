@@ -27,3 +27,15 @@ SHOT 12 — a top-down plan of the palace yard, like a map, flat and graphic. Th
 
 Save as projects/parables/references/images/pebbles-shot-12-a-plan.png and pebbles-shot-12-b-zoom.png and tell me the full paths.
 ```
+
+## Clean plate of B
+
+The owner chose B, then asked that her hand search the pebbles instead of a reticle. The hand and the sleeve are cut out of B by colour as a layer; Codex makes the path without them. Sent to Codex as one message:
+
+```text
+Edit projects/parables/references/images/pebbles-shot-12-b-zoom.png in the repo <repo>. Keep the floating frame, the camera, the pebble sizes, colours and style EXACTLY as they are, 1080 x 1920, no text.
+
+Remove ONLY her orange sleeve and her open hand. Fill the whole area they covered with the same path of countless mixed pebbles (grey-brown, cream, dark), continuing the pebbles around it, so the whole frame is pebbles from edge to edge. Keep every black pebble that is visible now where it is, and add two or three more black pebbles, alike, in the area that was under the hand. No hand, no fingers, no shadow of a hand.
+
+Save as projects/parables/references/images/pebbles-shot-12-b0-zoom-clean.png and tell me the full path.
+```
