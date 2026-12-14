@@ -32,3 +32,17 @@ Make 2 separate images, one per alternative, vertical 9:16, 1080 x 1920:
 
 Before saving, check: the father holds the SAND purse, the girl reaches for the PLUM bag; the king's ring on the ring finger; no text anywhere; the frame's top edge at about 20% of the height. Save as projects/parables/references/images/pebbles-shot-08-a-father-centre.png and pebbles-shot-08-b-hand-foreground.png and tell me the full paths.
 ```
+
+## Her hand as a layer
+
+Owner on `q19`: her hand should visibly reach, so it is split from the picture. Codex makes two images from concept A: the plate without her hand and sleeve, and the hand with the sleeve alone on green, both in A's exact canvas position so they line up. Sent to Codex as one message:
+
+```text
+Two edits of projects/parables/references/images/pebbles-shot-08-a-father-centre.png in the repo <repo>, for animation. Both stay 1080 x 1920 and keep A's exact framing, so they line up with A pixel for pixel.
+
+1. CLEAN PLATE: the same image with the girl's orange sleeve and her reaching hand (the lower-left foreground) REMOVED. Fill what was behind them as it would be: the sand floor, the father's legs and feet, the lower-left corner of the floating frame with its black ground and thin white edge. Change NOTHING else: the father, the guards, the spears, both bags, the king's hand and ring, the palace, the frame, all exactly as in A. Save as projects/parables/references/images/pebbles-shot-08-a0-plate.png.
+
+2. HAND LAYER: ONLY the girl's orange sleeve and her reaching hand, exactly as drawn in A (same shape, pose, colours, size and position on the canvas), COMPLETE: draw the parts of the sleeve that A's frame edge and canvas edge cut off, continuing about 250 px further down and to the left so it can slide in from outside. Everything else flat pure #00ff00 (no shadow, no floor, no frame, no other objects). Save as projects/parables/src/claude/public/f8/raw/pebbles-f8-hand.png (create the folder).
+
+Before saving, check: in 1 nothing but the hand and sleeve has changed; in 2 the hand sits exactly where it is in A. Tell me the full paths.
+```
