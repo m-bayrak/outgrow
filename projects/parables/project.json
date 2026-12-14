@@ -520,10 +520,22 @@
       "date": "2026-12-14",
       "parent": "q13",
       "group": "Rules and wink",
-      "status": "proposed",
+      "status": "superseded",
       "image": "media/parables/studies/q14.jpg",
       "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-d.jpg",
       "note": "After the owner's review of q13 (the mirrored hand was his other arm): palm take 4, Codex's edit of frame 0's hand layer with only the wrist turned halfway. It comes from behind the girl's head as in frame 0, starts as frame 0's hand and turns over to show the empty palm. Known flaw: the ring sits on the index finger."
+    },
+    {
+      "id": "q15",
+      "title": "Rules and wink, frame 0's hand — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "q14",
+      "group": "Rules and wink",
+      "status": "proposed",
+      "image": "media/parables/studies/q15.jpg",
+      "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-e.jpg",
+      "note": "After six Codex takes of a turned-over palm (none both natural and anatomically clean), SHOT 4 keeps frame 0's own hand, the one that just dropped the pebble: it lifts from the bag with a casual twist of the wrist while the king winks, and the girl's gaze runs to it. No new layers."
     }
   ]
 }

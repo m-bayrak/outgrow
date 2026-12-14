@@ -1603,7 +1603,7 @@
           "date": "2026-12-14",
           "parent": "q13",
           "group": "Rules and wink",
-          "status": "proposed",
+          "status": "superseded",
           "image": "media/parables/studies/q14.jpg",
           "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-d.jpg",
           "note": "After the owner's review of q13 (the mirrored hand was his other arm): palm take 4, Codex's edit of frame 0's hand layer with only the wrist turned halfway. It comes from behind the girl's head as in frame 0, starts as frame 0's hand and turns over to show the empty palm. Known flaw: the ring sits on the index finger.",
@@ -1617,6 +1617,18 @@
               "text": "Recreate ONE element as a SEPARATE LAYER for animation. Input image1 B1 is authoritative for the character design and colours; image2 direction F is authoritative for complete design and hidden construction; image3 (hand.png) is the MASTER for the sleeve, the cuff, the skin colour, the ring and the scale; image4 (A1) shows the gesture. Same direction F elongated editorial drawing, flat colour slightly off-register, thin dark accent lines. Do not copy any text or floating frame. Draw the element COMPLETE AND UNCROPPED with a comfortable 10-12% clear margin around every outer edge. No scene/composite; SINGLE ISOLATED ELEMENT ONLY.\nBackground must be PERFECTLY FLAT PURE CHROMA GREEN #00ff00 filling every pixel outside the element, no gradient, vignette, texture, floor or cast shadow. NO green anywhere INSIDE the element, no green spill, no other objects, no text, no frame, no watermark. Do not use transparency: solid green PNG. Crisp clean edges, flat nonphotoreal illustration, no 3D or photoreal finish, no paper texture, no heavy cartoon outlines. Keep palette: crimson #c8102e, ring flat lemon yellow #f2c230 (not metallic gold), darkest ink #1a1020. All characters clearly adult.\n\nLAYER palm. SQUARE 1:1, 2048 x 2048. ONLY the king's RIGHT FOREARM in the SAME crimson sleeve as image3 (same sleeve width, same plain cuff edge, same colour), plus his RIGHT HAND OPEN AND PALM UP, EMPTY, in a showman's presenting gesture, as in image4 A1: \"look, nothing in my hand, a fair game\". The sleeve enters from the LEFT edge area (draw it complete, its open end cut straight, inside the margin); the forearm runs to the right and slightly down; the hand is level, palm facing UP and a little toward the viewer, so the whole inside of the palm is visible. ANATOMY, exactly: one THUMB and FOUR fingers, five digits in total. The thumb sticks out from the base of the palm on the FAR side (the top edge of the hand in this view), clearly separate, pointing up and to the right. The four fingers are long, slim, straight and slightly spread, pointing to the RIGHT, their tips curling up very slightly; index finger nearest the thumb, little finger at the near (bottom) edge. The heavy broad flat lemon #f2c230 ring with two small white bars, the SAME ring as image3, sits on the RING FINGER (the one next to the little finger), just above its base. A few thin dark accent lines for the palm creases and finger joints, as in image3. The hand is at the same scale as image3's hand. NO pebble, NO bag, NO other hand, no torso, no head, no motion lines. Pure #00ff00 background with margin."
             }
           ]
+        },
+        {
+          "id": "q15",
+          "title": "Rules and wink, frame 0's hand — stills",
+          "author": "claude",
+          "date": "2026-12-14",
+          "parent": "q14",
+          "group": "Rules and wink",
+          "status": "proposed",
+          "image": "media/parables/studies/q15.jpg",
+          "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-e.jpg",
+          "note": "After six Codex takes of a turned-over palm (none both natural and anatomically clean), SHOT 4 keeps frame 0's own hand, the one that just dropped the pebble: it lifts from the bag with a casual twist of the wrist while the king winks, and the girl's gaze runs to it. No new layers."
         }
       ]
     },

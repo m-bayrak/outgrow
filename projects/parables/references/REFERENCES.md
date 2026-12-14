@@ -33,6 +33,7 @@
 | `pebbles-shot04-rules-wink-sheet-b.jpg` (Claude, 2026-12-14) | SHOT 4 stills after review (study `q12`): the palm take 2 (`pebbles-f4-palm-2.png`, Codex, in `src/claude/public/f4/`, git-ignored), the gaze from the eye, the girl in the close-up cut at the chest; then the frames at phone-feed size. |
 | `pebbles-shot04-rules-wink-sheet-c.jpg` (Claude, 2026-12-14) | SHOT 4 stills with palm take 3 (study `q13`; `pebbles-f4-palm-3.png`, Codex, in `src/claude/public/f4/`, git-ignored, mirrored in code), then the frames at phone-feed size. |
 | `pebbles-shot04-rules-wink-sheet-d.jpg` (Claude, 2026-12-14) | SHOT 4 stills with palm take 4 (study `q14`; `pebbles-f4-palm-4.png`, Codex's edit of frame 0's hand, in `src/claude/public/f4/`, git-ignored), then the frames at phone-feed size. |
+| `pebbles-shot04-rules-wink-sheet-e.jpg` (Claude, 2026-12-14) | SHOT 4 stills with frame 0's hand only (study `q15`), then the frames at phone-feed size. |
 
 ## External references (not stored)
 

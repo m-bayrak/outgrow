@@ -2,7 +2,7 @@
 
 ## Now
 - Making the pebbles parable shot by shot, each in code from Codex plates. SHOT 1–3 are done at draft stage.
-- SHOT 4 (2.3–4.0 s, 1.7 s): coded stills `q14` (composition `RulesWink`, `src/pebbles/RulesWink.tsx`) wait for the owner's review.
+- SHOT 4 (2.3–4.0 s, 1.7 s): coded stills `q15` (composition `RulesWink`, `src/pebbles/RulesWink.tsx`) wait for the owner's review.
 
 ## Approved
 - Style F, elongated editorial (`s1f`); frame 0 = B, over her shoulder (`f1b1`).
@@ -11,7 +11,7 @@
 - SHOT 4: A → B. Medium shot A (~0.8 s): the king presents the bag and winks. Then a push or cut to close-up B: he notices the girl's gaze, freezes mid-wink, a sweat bead appears, the bag droops. Text on black above the frame, left, white: "WHITE: DEBT FORGIVEN." / "BLACK: MARRY THE KING."
 - Figurative characters come from generated images, never hand-coded SVG.
 
-- SHOT 4 is built from frame 0's layers plus one new layer, the open palm (`public/f4`); Codex concepts `f4a1`, `f4b` give the staging. In the concepts the bag is the father's sand purse by mistake; the king's bag is plum.
+- SHOT 4 is built from frame 0's layers only (the palm layers in `public/f4` were tried and dropped); Codex concepts `f4a1`, `f4b` give the staging. In the concepts the bag is the father's sand purse by mistake; the king's bag is plum.
 
 ## Files
 - `prompts/2026-12-11-pebbles-concept-frames.md`: the SHARED STYLE block and every shot spec (SHOT 4 section).
@@ -29,7 +29,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- The owner reviews `q14`; the ring on palm take 4 sits on the index finger (fix requested from Codex as take 5). Open question: the courtiers (frame 0's background has none; they would need a layer).
+- The owner reviews `q15`.
 - After approval: a half-size draft joined after `Shots23`.
 
 ## Traps
