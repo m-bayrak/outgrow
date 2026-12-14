@@ -556,7 +556,7 @@
       "date": "2026-12-14",
       "parent": "q16",
       "group": "X-ray",
-      "status": "proposed",
+      "status": "chosen",
       "image": "media/parables/studies/f5a.jpg",
       "source": "projects/parables/references/images/pebbles-shot-05-a-front-xray.png",
       "note": "Concept for SHOT 5: frame 0's plum bag as cream lines on a plum diagnostic ground, the two black pebbles stacked inside with a dimension line and a blank tag, the ringed hand above. Reads at once, even as a thumbnail."
@@ -568,10 +568,22 @@
       "date": "2026-12-14",
       "parent": "q16",
       "group": "X-ray",
-      "status": "proposed",
+      "status": "explored",
       "image": "media/parables/studies/f5b.jpg",
       "source": "projects/parables/references/images/pebbles-shot-05-b-top-xray.png",
       "note": "Concept for SHOT 5 from above: the pebbles side by side in a reticle, the folds as fine radiating lines. The pebbles, dimension line and tag read as a face, and the view repeats SHOT 3's top-down bag."
+    },
+    {
+      "id": "q17",
+      "title": "X-ray of the bag — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "f5a",
+      "group": "X-ray",
+      "status": "proposed",
+      "image": "media/parables/studies/q17.jpg",
+      "source": "projects/parables/references/images/pebbles-shot05-xray-sheet.jpg",
+      "note": "SHOT 5 built from concept A itself, split into layers (plate, hand, pebbles, dimension line). A scan line reveals the X-ray in 0.22 s, the pebbles blink as it passes, the dimension line draws down, the hand keeps lifting, the camera pushes in."
     }
   ]
 }

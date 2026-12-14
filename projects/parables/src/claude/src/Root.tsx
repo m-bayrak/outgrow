@@ -4,6 +4,7 @@ import { Frame0Layers } from "./pebbles/Frame0Layers";
 import { EraBurst } from "./pebbles/EraBurst";
 import { RedBag } from "./pebbles/RedBag";
 import { RulesWink } from "./pebbles/RulesWink";
+import { XRay } from "./pebbles/XRay";
 
 // SHOT 2 (0.8 s) cut into SHOT 3 (0.5 s): the draft for timing the cut.
 const Shots23: React.FC = () => (
@@ -43,6 +44,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="RedBagStill" component={RedBag} defaultProps={{ still: true }} {...{ ...still, durationInFrames: 1 }} />
     <Composition id="RedBag" component={RedBag} {...{ ...still, durationInFrames: 48 }} />
     <Composition id="Shots234" component={Shots234} {...{ ...still, durationInFrames: 198 }} />
+    <Composition id="XRay" component={XRay} {...{ ...still, durationInFrames: 48 }} />
     <Composition id="RulesWink" component={RulesWink} {...{ ...still, durationInFrames: 102 }} />
   </>
 );
