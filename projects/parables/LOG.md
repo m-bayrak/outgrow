@@ -81,3 +81,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-14 · claude · claude/parables-concept-frames-3ca41e
 - Owner: of the inserts SHOT 5–7 only the X-ray (SHOT 5) stays, 0.8 s at 4.3–5.1 s, plus 0.5 s for one POV insert (SHOT 6 or 7, not chosen yet) before SHOT 8 at 5.6 s (BRIEF decision).
 - SHOT 5 concept message for Codex (A front cutaway, B top-down with reticle; frame 0's `bag.png` and `hand.png` as masters): `prompts/2026-12-14-pebbles-shot05-xray-codex.md`. Open: the owner runs it and sends the two PNG paths.
+- SHOT 5 concepts from the owner (Codex): `references/images/pebbles-shot-05-{a-front-xray,b-top-xray}.png`; studies `f5a`, `f5b` (group "X-ray", parent `q16`); prompt `used_for`; REFERENCES row. A reads at once; B's pebbles, dimension line and tag read as a face and repeat SHOT 3's top-down view. Open: the owner's choice and the build approach.

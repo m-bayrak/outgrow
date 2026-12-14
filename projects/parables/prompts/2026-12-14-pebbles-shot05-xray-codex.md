@@ -2,7 +2,7 @@
 date: 2026-12-14
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: []
+used_for: ["f5a","f5b"]
 ---
 
 # Pebbles SHOT 5 — X-ray of the bag, concepts A and B

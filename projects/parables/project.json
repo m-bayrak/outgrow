@@ -548,6 +548,30 @@
       "image": "media/parables/studies/q16.jpg",
       "source": "projects/parables/references/images/pebbles-shot04-rules-wink-sheet-f.jpg",
       "note": "Owner on q15: in the close-up the bag sat on top of the hand. Now the hand is drawn over the bag, its fingers in the mouth, and the bag is scaled to the hand as in the medium shot."
+    },
+    {
+      "id": "f5a",
+      "title": "X-ray of the bag, A: front cutaway",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q16",
+      "group": "X-ray",
+      "status": "proposed",
+      "image": "media/parables/studies/f5a.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-05-a-front-xray.png",
+      "note": "Concept for SHOT 5: frame 0's plum bag as cream lines on a plum diagnostic ground, the two black pebbles stacked inside with a dimension line and a blank tag, the ringed hand above. Reads at once, even as a thumbnail."
+    },
+    {
+      "id": "f5b",
+      "title": "X-ray of the bag, B: top-down cutaway",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q16",
+      "group": "X-ray",
+      "status": "proposed",
+      "image": "media/parables/studies/f5b.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-05-b-top-xray.png",
+      "note": "Concept for SHOT 5 from above: the pebbles side by side in a reticle, the folds as fine radiating lines. The pebbles, dimension line and tag read as a face, and the view repeats SHOT 3's top-down bag."
     }
   ]
 }
