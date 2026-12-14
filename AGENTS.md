@@ -9,7 +9,7 @@ This repository is a motion-graphics studio. Several AI agents (Codex, Claude, C
 
 1. This file.
 2. [`STYLE.md`](./STYLE.md) — the visual and motion language. Mandatory for new pieces. For making a piece, also read [`skills/outgrow-style/SKILL.md`](./skills/outgrow-style/SKILL.md): the working process, tuned code recipes and known traps.
-3. The project you are touching: `projects/<project>/BRIEF.md`, then `projects/<project>/LOG.md` (the latest entries tell you what the other agents just did and what is next).
+3. The project you are touching: `projects/<project>/HANDOVER.md` first, if it exists (the current state in one page), then `projects/<project>/BRIEF.md`, then only the **latest** entry of `projects/<project>/LOG.md`. Read older log entries, other prompts or code only when the task needs them; the handover names the files that matter.
 
 ## Repository map
 
@@ -27,6 +27,7 @@ projects/<project>/
   project.json          manifest: title, statement, every published version
   BRIEF.md              concept, rules, decisions log
   LOG.md                append-only work log shared by all agents
+  HANDOVER.md           the current state in one page, rewritten at each hand-over
   ideas/                one Markdown file per idea
   prompts/              the exact prompts and requests behind each version and study
   references/           images/, videos/, REFERENCES.md
@@ -99,6 +100,17 @@ Studies are the stills between versions. They hang on the same lineage tree as s
   - What is open / suggested next
   ```
   Never rewrite earlier entries.
+- **Hand over compactly.** Starting a session costs a lot of context, so do not open a new one for every small step: keep one session for a stage or several shots, and hand over when the session grows large, the task changes, or the owner asks. Before handing over, rewrite `projects/<p>/HANDOVER.md` (replace it, do not append; at most about 40 lines):
+  ```
+  # Handover · <project> · YYYY-MM-DD · <agent> · <branch>
+  ## Now        what is being made, which stage, what waits for the owner
+  ## Approved   decisions and studies already approved (ids), one line each
+  ## Files      only the paths the next agent needs, one line each with why
+  ## How        the commands to build, render stills and drafts
+  ## Next       the next step, and anything the owner must send first
+  ## Traps      what went wrong before and must not repeat
+  ```
+  Facts, paths and ids only: no history (that is in `LOG.md`) and no copied prompts or code. The next agent reads this instead of the whole log.
 
 ## How a piece is made
 

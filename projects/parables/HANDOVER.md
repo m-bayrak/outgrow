@@ -1,0 +1,37 @@
+# Handover · parables · 2026-12-14 · claude · claude/parables-concept-frames-3ca41e
+
+## Now
+- Making the pebbles parable shot by shot, each in code from Codex plates. SHOT 1–3 are done at draft stage.
+- SHOT 4 (2.3–4.0 s, 1.7 s): waiting for the owner to run the SHOT 4 prompt in Codex (images A and B, with margins) and send the PNG paths.
+
+## Approved
+- Style F, elongated editorial (`s1f`); frame 0 = B, over her shoulder (`f1b1`).
+- SHOT 2 era burst: side view with the fixed hand (`f2a2`), card stack, one continuous pebble fall (`q3`).
+- SHOT 3 red dimension: the bag from above drawn in code (`q9`), the strike (`q10`); the `Shots23` draft approved.
+- SHOT 4: A → B. Medium shot A (~0.8 s): the king presents the bag and winks. Then a push or cut to close-up B: he notices the girl's gaze, freezes mid-wink, a sweat bead appears, the bag droops. Text on black above the frame, left, white: "WHITE: DEBT FORGIVEN." / "BLACK: MARRY THE KING."
+- Figurative characters come from generated images, never hand-coded SVG.
+
+## Files
+- `prompts/2026-12-11-pebbles-concept-frames.md`: the SHARED STYLE block and every shot spec (SHOT 4 section).
+- `references/images/pebbles-sheet-02-four-eras-f.png`, `pebbles-shot-01-b1-over-shoulder.png`: references for Codex.
+- `src/claude/src/Root.tsx`: compositions; `Shots23` = EraBurst + RedBag.
+- `src/claude/src/pebbles/EraBurst.tsx`: how Codex plates, the floating frame and the pebbles are staged.
+- `src/claude/src/pebbles/RedBag.tsx`, `bagOutline.ts`: SHOT 3.
+- `src/claude/scripts/prep-layers.py`: keys the plates; `public/f0`, `f2`, `f3` hold them (git-ignored).
+
+## How
+- In `src/claude/`: `npx remotion bundle src/index.ts --out-dir=build`.
+- Stills: `npx remotion still build <Comp> out/x.png --frame=N`, or `scripts/stills.sh [seconds …]` → `out/sheet.png`.
+- Draft: `npx remotion render build <Comp> out/x.mp4 --scale=0.5 --codec=h264 --crf=20` (local, not committed).
+- Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
+
+## Next
+- File A and B as studies with Codex's prompt.
+- Build 6–9 coded stills as a contact sheet and check them at ~110 px.
+- After approval: a half-size draft joined after `Shots23`.
+
+## Traps
+- Ask Codex for margins: plates that touch the canvas edge get cut (SHOT 3's tassel).
+- Check hand anatomy, not only consistency (SHOT 2's hand).
+- Keep the right 12% strip and the bottom 22% free of key elements.
+- Scrub `/Users/...` paths from saved prompts.
