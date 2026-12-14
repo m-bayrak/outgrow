@@ -61,3 +61,17 @@ Reference only (do not copy their hands): projects/parables/references/images/pe
 
 Before saving, check against the base image: same arm and sleeve in the same place; it reads as a RIGHT hand; the palm is half turned, not flat; ring on the ring finger. Save as pebbles-f4-palm-4.png and tell me the full path.
 ```
+
+## Take 5
+
+Owner on `q14`: the hand is still turned too far open; the ring sits on the index finger. Sent to Codex as one message:
+
+```text
+Edit projects/parables/src/claude/public/f4/raw/pebbles-f4-palm-4.png in the repo /Users/owner/code/outgrow/.claude/worktrees/parables-concept-frames-3ca41e. Use projects/parables/src/claude/public/f0/png/hand.png (frame 0, back of the hand up) as the other end of the movement.
+
+Two changes only:
+1. Turn the hand LESS: the wrist rotates only about a third of the way from frame 0's pose toward palm-up (about 25-35 degrees), halfway between hand.png and pebbles-f4-palm-4.png. We see mostly the thumb side and the edge of the hand, with just a slanted glimpse into the palm; the palm is NOT spread open toward us. Fingers relaxed, gently curved, pointing down and to the right as in both images. It stays his RIGHT hand on the same arm, thumb on the side nearest the viewer, relaxed.
+2. The ring sits on the RING FINGER: the second finger counting from the little finger (the third finger away from the thumb), just above its base; the same lemon ring with two white bars, visible.
+
+Keep everything else as in pebbles-f4-palm-4.png: the same sleeve, cuff, forearm, angle and position in the image, skin colour, drawing style and line weight, size 2048 x 2048, flat #00ff00 background. One thumb, four fingers. Save as pebbles-f4-palm-5.png and tell me the full path.
+```
