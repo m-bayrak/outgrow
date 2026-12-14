@@ -43,3 +43,15 @@ Three changes only:
 
 No text. Save as projects/parables/references/images/pebbles-shot-09-b0-attention-clean.png and tell me the full path.
 ```
+
+## Clean plate of B, take 2: the thumb
+
+Owner on the clean plate: the finger is still wrong; the orange did not need to go, but a white plate is fine if the animation needs it (it does: the soul and its flash are animated in code). The wrong finger is the thumb: a long hooked loop on the left, drawn apart from the hand. Take 2 edits the clean plate and names it. Sent to Codex as one message:
+
+```text
+Edit projects/parables/references/images/pebbles-shot-09-b0-attention-clean.png in the repo <repo>. Keep EVERYTHING else exactly as it is: the arm, the index and the other fingers, the bag, the two pebbles, the stream, the pebble field, all lines white, flat red #8a0c13, 1080 x 1920, no orange, no soul.
+
+Change ONLY the THUMB. The thumb is the long hooked loop on the left of the hand (it leaves the wrist below the other fingers, swings down and ends in a pointed hook, far longer and wider than any finger). Redraw it as a SHORT, natural thumb, as in a pinch: it starts at the base of the palm under the index finger, bends gently toward the index fingertip and ends above the bag's mouth, near but not touching the index tip. Its length is no more than the middle part of the index finger; its width the same as the other fingers; drawn with the same family of thin parallel lines as the rest of the hand, joined smoothly to the palm and to the lower edge of the wrist, with no loose or broken line ends. One hand, five digits, all of the same proportions.
+
+No text. Save as projects/parables/references/images/pebbles-shot-09-b0-attention-clean-2.png and tell me the full path.
+```
