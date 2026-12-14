@@ -39,7 +39,7 @@
 
 ## Next
 - SHOT 9 is done (draft approved).
-- Then SHOT 10 (pebble macro, insert) and SHOT 11 (the turn, "SHE DROPPED HERS.", DROPPED in orange): specs in `prompts/2026-12-11-pebbles-concept-frames.md`; same loop (Codex message → studies → stills → draft).
+- SHOT 10–11 concept message sent (`prompts/2026-12-14-pebbles-shot10-11-turn-codex.md`). SHOT 10 (pebble macro, insert) and SHOT 11 (the turn, "SHE DROPPED HERS.", DROPPED in orange): specs in `prompts/2026-12-11-pebbles-concept-frames.md`; same loop (Codex message → studies → stills → draft).
 
 ## Traps
 - Codex cannot keep an edit pixel-aligned with its source: when a layer is split off, take the edited plate as the new base rather than A.
