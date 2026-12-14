@@ -1805,10 +1805,22 @@
           "date": "2026-12-14",
           "parent": "f8a",
           "group": "Refuse",
-          "status": "proposed",
+          "status": "superseded",
           "image": "media/parables/studies/q19.jpg",
           "source": "projects/parables/references/images/pebbles-shot08-refuse-sheet.jpg",
           "note": "SHOT 8 from concept A itself, scaled 0.88 and lowered so the father's head clears our frame. A jolt on the cut, a 7 % push drifting from the father toward the bag, one more bead of sweat running off his face; caption in code. Her hand does not move: it is baked into the picture."
+        },
+        {
+          "id": "q20",
+          "title": "Refuse: Dad's jailed — stills, her hand reaching",
+          "author": "claude",
+          "date": "2026-12-14",
+          "parent": "q19",
+          "group": "Refuse",
+          "status": "proposed",
+          "image": "media/parables/studies/q20.jpg",
+          "source": "projects/parables/references/images/pebbles-shot08-refuse-sheet-b.jpg",
+          "note": "SHOT 8 rebuilt on Codex's plate A0 (concept A without her hand) with her hand and sleeve as a separate layer: it slides in from the lower left and stops just short of the plum bag at 0.42 s, then settles. Push, sweat bead and caption as in q19."
         }
       ]
     },
