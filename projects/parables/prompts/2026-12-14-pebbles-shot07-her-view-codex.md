@@ -2,7 +2,7 @@
 date: 2026-12-14
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: []
+used_for: ["f7b1","f7b0"]
 ---
 
 # Pebbles SHOT 7 — her view of him, concept B (hands and bag)

@@ -584,6 +584,30 @@
       "image": "media/parables/studies/q17.jpg",
       "source": "projects/parables/references/images/pebbles-shot05-xray-sheet.jpg",
       "note": "SHOT 5 built from concept A itself, split into layers (plate, hand, pebbles, dimension line). A scan line reveals the X-ray in 0.22 s, the pebbles blink as it passes, the dimension line draws down, the hand keeps lifting, the camera pushes in."
+    },
+    {
+      "id": "f7b1",
+      "title": "Her view of him, B1: hands and bag, annotated",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q17",
+      "group": "Her view",
+      "status": "proposed",
+      "image": "media/parables/studies/f7b1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-07-b1-her-view.png",
+      "note": "Concept for SHOT 7: frame 0's plum bag held at the king's belly, his ringed right hand in its mouth, his left hand a closed fist, her orange sleeve and braid at the lower left; four cream annotation lines. The two bulges at the bag's bottom read as a bottom, not as pebbles."
+    },
+    {
+      "id": "f7b0",
+      "title": "Her view of him, B0: clean plate",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q17",
+      "group": "Her view",
+      "status": "proposed",
+      "image": "media/parables/studies/f7b0.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-07-b0-her-view-clean.png",
+      "note": "B1 without the annotation lines, nearly pixel for pixel the same, so the lines can be drawn and animated in code."
     }
   ]
 }

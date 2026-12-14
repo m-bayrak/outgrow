@@ -1697,6 +1697,50 @@
           "image": "media/parables/studies/q17.jpg",
           "source": "projects/parables/references/images/pebbles-shot05-xray-sheet.jpg",
           "note": "SHOT 5 built from concept A itself, split into layers (plate, hand, pebbles, dimension line). A scan line reveals the X-ray in 0.22 s, the pebbles blink as it passes, the dimension line draws down, the hand keeps lifting, the camera pushes in."
+        },
+        {
+          "id": "f7b1",
+          "title": "Her view of him, B1: hands and bag, annotated",
+          "author": "codex",
+          "date": "2026-12-14",
+          "parent": "q17",
+          "group": "Her view",
+          "status": "proposed",
+          "image": "media/parables/studies/f7b1.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-07-b1-her-view.png",
+          "note": "Concept for SHOT 7: frame 0's plum bag held at the king's belly, his ringed right hand in its mouth, his left hand a closed fist, her orange sleeve and braid at the lower left; four cream annotation lines. The two bulges at the bag's bottom read as a bottom, not as pebbles.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot07-her-view-codex.md",
+              "title": "Pebbles SHOT 7 — her view of him, concept B (hands and bag)",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make concept images for SHOT 7 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it.\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-shot-01-b1-over-shoulder.png — frame 0: the scene, the style, the floating frame.\n2. projects/parables/references/images/pebbles-shot-05-a-front-xray.png — SHOT 5, the shot just before this one (the X-ray of the bag); SHOT 7 comes back to the earthly world.\n3. projects/parables/src/claude/public/f0/png/bag.png — MASTER for the bag: the KING'S PLUM VELVET DRAWSTRING BAG with the pink rim, the drawstring and two tassels. Not the father's sand purse, not any other bag.\n4. projects/parables/src/claude/public/f0/png/hand.png — MASTER for the king's RIGHT hand: crimson sleeve, the lemon ring with two white bars on the RING FINGER (the finger next to the little finger).\n5. projects/parables/references/images/pebbles-sheet-01b-f-editorial.png — the drawing manner (direction F).\n\nThe shot: the girl's point of view, sharp and level, like a plate in a scientific atlas. Earthly world, inside the floating frame (as in frame 0: black around it, the thin white contour line outside its edge). A close, perfectly centred, symmetrical view of the king's body from chest to waist: his huge crimson robe filling the frame behind, and in front of it, centred, the plum bag from reference 3 held at his belly. His RIGHT hand from reference 4 (ring on the ring finger) rests on top of the bag's mouth; his LEFT hand, below, is a tight closed fist, as if hiding something. On the bag's velvet, two small round pebble-shaped bulges side by side. No face, no head, no crown: cropped at the chest. Plain flat background, deep teal #0f5b5c, visible at the sides. Her own orange #ff6a00 sleeve and the end of her dark braid enter from the lower left edge, cropped, small; they are not the subject.\nAnnotations (concept only): 4 thin straight cream #f6ead2 lines with a small dot at the end on the detail and tiny unreadable tick marks at the outer end, pointing at: the closed fist, the ring, the bag's mouth, the two bulges. No letters or words anywhere.\n\nComposition: the bag and the hands big and central, about 30–72% of the image height; they must read on a phone thumbnail. Keep the bottom 22% and the right 12% strip free of the bag, the hands and the annotations. Keep a clear margin so the bag, the hands and the tassels never touch the canvas edge. No text, no caption.\n\nMake 2 separate images, vertical 9:16, 1080 x 1920, IDENTICAL except for the annotations:\n  B1 — with the 4 annotation lines.\n  B0 — the same picture with NO annotation lines (a clean plate; everything else pixel for pixel the same).\n\nBefore saving, check: the plum bag with the pink rim and two tassels from reference 3; the ring on the ring finger of his right hand; the left hand a closed fist; two bulges; no face, no text. Save as projects/parables/references/images/pebbles-shot-07-b1-her-view.png and pebbles-shot-07-b0-her-view-clean.png and tell me the full paths."
+            }
+          ]
+        },
+        {
+          "id": "f7b0",
+          "title": "Her view of him, B0: clean plate",
+          "author": "codex",
+          "date": "2026-12-14",
+          "parent": "q17",
+          "group": "Her view",
+          "status": "proposed",
+          "image": "media/parables/studies/f7b0.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-07-b0-her-view-clean.png",
+          "note": "B1 without the annotation lines, nearly pixel for pixel the same, so the lines can be drawn and animated in code.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot07-her-view-codex.md",
+              "title": "Pebbles SHOT 7 — her view of him, concept B (hands and bag)",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make concept images for SHOT 7 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it.\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-shot-01-b1-over-shoulder.png — frame 0: the scene, the style, the floating frame.\n2. projects/parables/references/images/pebbles-shot-05-a-front-xray.png — SHOT 5, the shot just before this one (the X-ray of the bag); SHOT 7 comes back to the earthly world.\n3. projects/parables/src/claude/public/f0/png/bag.png — MASTER for the bag: the KING'S PLUM VELVET DRAWSTRING BAG with the pink rim, the drawstring and two tassels. Not the father's sand purse, not any other bag.\n4. projects/parables/src/claude/public/f0/png/hand.png — MASTER for the king's RIGHT hand: crimson sleeve, the lemon ring with two white bars on the RING FINGER (the finger next to the little finger).\n5. projects/parables/references/images/pebbles-sheet-01b-f-editorial.png — the drawing manner (direction F).\n\nThe shot: the girl's point of view, sharp and level, like a plate in a scientific atlas. Earthly world, inside the floating frame (as in frame 0: black around it, the thin white contour line outside its edge). A close, perfectly centred, symmetrical view of the king's body from chest to waist: his huge crimson robe filling the frame behind, and in front of it, centred, the plum bag from reference 3 held at his belly. His RIGHT hand from reference 4 (ring on the ring finger) rests on top of the bag's mouth; his LEFT hand, below, is a tight closed fist, as if hiding something. On the bag's velvet, two small round pebble-shaped bulges side by side. No face, no head, no crown: cropped at the chest. Plain flat background, deep teal #0f5b5c, visible at the sides. Her own orange #ff6a00 sleeve and the end of her dark braid enter from the lower left edge, cropped, small; they are not the subject.\nAnnotations (concept only): 4 thin straight cream #f6ead2 lines with a small dot at the end on the detail and tiny unreadable tick marks at the outer end, pointing at: the closed fist, the ring, the bag's mouth, the two bulges. No letters or words anywhere.\n\nComposition: the bag and the hands big and central, about 30–72% of the image height; they must read on a phone thumbnail. Keep the bottom 22% and the right 12% strip free of the bag, the hands and the annotations. Keep a clear margin so the bag, the hands and the tassels never touch the canvas edge. No text, no caption.\n\nMake 2 separate images, vertical 9:16, 1080 x 1920, IDENTICAL except for the annotations:\n  B1 — with the 4 annotation lines.\n  B0 — the same picture with NO annotation lines (a clean plate; everything else pixel for pixel the same).\n\nBefore saving, check: the plum bag with the pink rim and two tassels from reference 3; the ring on the ring finger of his right hand; the left hand a closed fist; two bulges; no face, no text. Save as projects/parables/references/images/pebbles-shot-07-b1-her-view.png and pebbles-shot-07-b0-her-view-clean.png and tell me the full paths."
+            }
+          ]
         }
       ]
     },
