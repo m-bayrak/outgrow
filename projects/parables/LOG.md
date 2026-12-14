@@ -58,3 +58,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner approved the bag (`q9` chosen; `q7`, `q8` superseded; BRIEF decision). Next: the 0.5 s strike on this bag as a stills sheet, then the draft.
 - Strike stills on the approved bag: sheet `references/images/pebbles-shot03-strike-sheet.jpg`, study `q10`. Fixed blocky orange halos: the blur filter now covers the whole frame (userSpaceOnUse) instead of each short run's box. Next: the owner's review, then the half-size draft.
 - Half-size draft of SHOT 2 → SHOT 3 on the approved bag (`src/claude/out/shots23-draft-q10.mp4`, local, not committed). Waiting for the owner's review.
+- Owner approved the SHOT 2 → SHOT 3 draft (`q10` motion). SHOT 3 is done at draft stage; next is the next shot or the full-size render of the joined shots, as the owner decides.
