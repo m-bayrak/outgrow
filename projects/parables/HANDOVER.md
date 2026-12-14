@@ -1,38 +1,41 @@
 # Handover · parables · 2026-12-14 · claude · claude/parables-concept-frames-3ca41e
 
 ## Now
-- Making the pebbles parable shot by shot, each in code from Codex plates. SHOT 1–3 are done at draft stage.
-- SHOT 4 (2.6–4.3 s, 1.7 s; SHOT 3 now 0.8 s): stills `q16` and the half-size draft `Shots234` (= `Shots23` + `RulesWink`, 3.3 s, local `src/claude/out/shots234-draft.mp4`) approved. SHOT 4 is done.
+- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; `Shots234` (SHOT 2 → 4, 3.3 s) is the latest.
+- Timeline: SHOT 3 now lasts 0.8 s, so everything after it is 0.3 s later than in BRIEF (SHOT 4 = 2.6–4.3 s).
+- Next is SHOT 5, the X-ray insert of the bag (spec: `prompts/2026-12-11-pebbles-concept-frames.md`, "SHOT 5"). It starts at ~4.3 s. No concepts exist for it yet.
+- Not pushed; nothing is on `main` yet. Keep working on this branch.
 
 ## Approved
 - Style F, elongated editorial (`s1f`); frame 0 = B, over her shoulder (`f1b1`).
-- SHOT 2 era burst: side view with the fixed hand (`f2a2`), card stack, one continuous pebble fall (`q3`).
-- SHOT 3 red dimension: the bag from above drawn in code (`q9`), the strike (`q10`); the `Shots23` draft approved.
-- SHOT 4: A → B. Medium shot A (~0.8 s): the king presents the bag and winks. Then a push or cut to close-up B: he notices the girl's gaze, freezes mid-wink, a sweat bead appears, the bag droops. Text on black above the frame, left, white: "WHITE: DEBT FORGIVEN." / "BLACK: MARRY THE KING."
-- Figurative characters come from generated images, never hand-coded SVG.
-
-- SHOT 4 is built from frame 0's layers only (the palm layers in `public/f4` were tried and dropped); Codex concepts `f4a1`, `f4b` give the staging. In the concepts the bag is the father's sand purse by mistake; the king's bag is plum.
+- SHOT 2, the era burst: side view with the fixed hand (`f2a2`), a card stack, one continuous pebble fall (`q3`).
+- SHOT 3, red dimension: the bag from above drawn in code (`q9`), the strike (`q10`), held 0.8 s.
+- SHOT 4: built from frame 0's layers (`q16`). Medium shot A: the king presents the bag and winks; close-up B: he freezes, a sweat bead appears, the bag droops. Text on black above the frame.
+- Figurative characters come from generated images, never hand-coded SVG. The ring is on the ring finger (BRIEF).
 
 ## Files
-- `prompts/2026-12-11-pebbles-concept-frames.md`: the SHARED STYLE block and every shot spec (SHOT 4 section).
-- `references/images/pebbles-sheet-02-four-eras-f.png`, `pebbles-shot-01-b1-over-shoulder.png`: references for Codex.
-- `src/claude/src/Root.tsx`: compositions; `Shots23` = EraBurst + RedBag (48 + 48 frames); `Shots234` adds RulesWink.
-- `src/claude/src/pebbles/EraBurst.tsx`: how Codex plates, the floating frame and the pebbles are staged.
-- `src/claude/src/pebbles/RedBag.tsx`, `bagOutline.ts`: SHOT 3.
-- `src/claude/scripts/prep-layers.py`: keys the plates (`uv run --with pillow --with numpy python scripts/prep-layers.py public/f4`); `public/f0`, `f2`, `f3`, `f4` hold them (git-ignored).
-- `src/claude/src/pebbles/RulesWink.tsx`: SHOT 4; reuses `Put`, `L`, `FRAME`, `HEAD` exported from `Frame0Layers.tsx`.
+- `BRIEF.md`: the beats table and the Decisions table.
+- `prompts/2026-12-11-pebbles-concept-frames.md`: the SHARED STYLE block and every shot spec (SHOT 5–8 next).
+- `references/images/pebbles-sheet-02-four-eras-f.png`, `pebbles-shot-01-b1-over-shoulder.png`: the style references to attach for Codex.
+- `src/claude/src/Root.tsx`: compositions. `Shots23` = EraBurst + RedBag (48 + 48 frames); `Shots234` adds RulesWink (102 frames).
+- `src/claude/src/pebbles/Frame0Layers.tsx`: frame 0's layers, plus the exports `Put`, `L`, `FRAME`, `ABOVE`, `HEAD` that later shots reuse.
+- `src/claude/src/pebbles/RulesWink.tsx`: SHOT 4, the pattern for a shot built from existing layers (floating frame, caption, camera).
+- `src/claude/src/pebbles/RedBag.tsx`, `bagOutline.ts`: SHOT 3, the red-dimension line drawing.
+- `src/claude/scripts/prep-layers.py`: keys the #00ff00 plates. Run it with `uv run -q --with pillow --with numpy python scripts/prep-layers.py public/<dir>`. The keyed plates sit in `public/f0`–`f4`, which is git-ignored.
 
 ## How
-- In `src/claude/`: `npx remotion bundle src/index.ts --out-dir=build`.
-- Stills: `npx remotion still build <Comp> out/x.png --frame=N`, or `scripts/stills.sh [seconds …]` → `out/sheet.png`.
-- Draft: `npx remotion render build <Comp> out/x.mp4 --scale=0.5 --codec=h264 --crf=20` (local, not committed).
+- In `src/claude/`: `npx remotion bundle src/index.ts --out-dir=build`, then `pnpm lint`.
+- Stills: `npx remotion still build <Comp> out/x.png --frame=N`, or `scripts/stills.sh [seconds …]` → `out/sheet.png`. Check frames at ~110 px too.
+- Draft: `npx remotion render build <Comp> out/x.mp4 --scale=0.5 --codec=h264 --crf=20` (local, not committed). Check the cuts with an ffmpeg tile strip.
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- SHOT 5 (the brief's 5.3 s row, "Refuse: Dad's jailed.", now ~4.3 s on): Codex concepts first, then stills, then a draft joined after `Shots234`.
+- Ask the owner first: do the inserts SHOT 5–7 (X-ray, king's view, her view) stay, and how long is each? SHOT 8, "Refuse: Dad's jailed.", follows them.
+- Then, for SHOT 5: write one ready-to-paste message for Codex (concepts A and B from the spec), save the prompt, and turn the images into studies. Then coded stills (6–9 frames on a contact sheet). After approval, a half-size draft joined after `Shots234`.
 
 ## Traps
-- Ask Codex for margins: plates that touch the canvas edge get cut (SHOT 3's tassel).
-- Check hand anatomy, not only consistency (SHOT 2's hand). A palm-up right hand reaching across the body has its thumb on the near (lower) edge; Codex drew a left hand twice: check handedness (palm toward us, fingers pointing right, thumb up = LEFT hand); a mirror in code fixes it, but the gesture's direction flips too. Hands turn only partly (owner). Best route for a new hand pose: ask Codex to EDIT an existing hand layer (same arm and image frame), then swap it in place; mirroring moves the arm to the other shoulder. The ring is on the ring finger (BRIEF).
-- Keep the right 12% strip and the bottom 22% free of key elements.
-- Scrub `/Users/...` paths from saved prompts.
+- Codex swaps props: in SHOT 4's concepts the plum bag became the father's sand purse. Name the king's plum bag and attach frame 0.
+- Hands: palm toward the viewer, fingers pointing right, thumb up = a LEFT hand. Mirroring changes the hand and moves the arm to the other shoulder. Hands turn only partly (owner). For a new pose, ask Codex to EDIT the existing hand layer.
+- Ask Codex for margins: plates that touch the canvas edge get cut. Keep the right 12% strip and the bottom 22% free of key elements.
+- A still hold reads as dead; keep a slow push-in or something breathing.
+- Give the owner feedback in text first, before acting on a critique. Ask for images by PNG path. Scrub `/Users/...` paths from saved prompts (the SHOT 4 palm prompt still has some).
