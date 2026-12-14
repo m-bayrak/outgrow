@@ -902,10 +902,32 @@
       "author": "claude",
       "date": "2026-12-14",
       "parent": "q26",
-      "status": "proposed",
+      "status": "superseded",
       "image": "media/parables/studies/q27.jpg",
       "source": "projects/parables/references/images/pebbles-shot09-attention-pour-sheet.jpg",
       "note": "SHOT 9 in vector, the owner's direction: her hand carries the soul to the mouth and lets it go; it runs down through the bag (the lines turn orange behind it); the field's pebbles pour out along the stream, half transparent, the soul riding one onto the path. One continuous camera move."
+    },
+    {
+      "id": "f9d",
+      "title": "The bag alone, vector (Codex)",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "f9b2",
+      "status": "chosen",
+      "image": "media/parables/studies/f9d.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-09-bag-alone-codex.png",
+      "note": "Codex's bag written as an SVG: 70 stroked white lines, open mouth, cord and tassels, closed at the bottom, no stream. Replaces the traced bag in SHOT 9."
+    },
+    {
+      "id": "q28",
+      "title": "Lines of attention — Codex's vector bag",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "f9d",
+      "status": "proposed",
+      "image": "media/parables/studies/q28.jpg",
+      "source": "projects/parables/references/images/pebbles-shot09-attention-codex-bag-sheet.jpg",
+      "note": "SHOT 9 with Codex's vector bag: no stream lines left in the bag; the pebbles pour from its lower left and the bag squeezes a little as it pours."
     }
   ]
 }

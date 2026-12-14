@@ -2,7 +2,7 @@
 date: 2026-12-14
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: ["f9a","f9b","f9c"]
+used_for: ["f9a","f9b","f9c","f9d"]
 ---
 
 # Pebbles SHOT 9 — red dimension: the lines of attention, concepts A–C

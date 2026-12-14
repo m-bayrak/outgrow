@@ -1,10 +1,11 @@
 // SHOT 9 (6.3–7.5 s, 1.2 s at 60 fps): red dimension, the lines of attention.
-// Drawn in vector after Codex's clean plate of concept B with the new pinch gesture
-// (references/images/pebbles-shot-09-b0-attention-hand-variant.png, study f9b): scripts/prep-vector9.py traces
-// its white lines into attentionLines.ts, split into her hand, the bag (with the stream) and the field's pebbles.
+// Drawn in vector. Her hand and the field's pebbles are traced from Codex's clean plate of concept B with the
+// pinch (references/images/pebbles-shot-09-b0-attention-hand-variant.png, study f9b) by scripts/prep-vector9.py
+// (attentionLines.ts); the bag is Codex's own vector bag, closed, without the plate's stream
+// (references/images/pebbles-shot-09-bag-alone-codex.svg → scripts/prep-bag9.py → bagLines.ts).
 // The ground is our red, the two black pebbles in the bag are frame 0's.
 // Her hand carries the soul to the bag's mouth and lets it go; the soul jumps in and runs down through the bag
-// (the lines turn orange behind it); then the field's pebbles pour out of the bag along the stream, half
+// (the lines turn orange behind it); then the field's pebbles pour out of the bag's lower left, half
 // transparent while they fly, and the soul rides one of them onto the path, where they flash. One continuous
 // camera move from her hand down to the whole field.
 
@@ -17,7 +18,8 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { BAG, FIELD, HAND } from "./attentionLines";
+import { FIELD, HAND } from "./attentionLines";
+import { BAG_SVG, BAG_W } from "./bagLines";
 
 const RED = "#8a0c13"; // the red dimension, as in SHOT 3
 const ORANGE = "#ff6a00";
@@ -32,11 +34,19 @@ const PEBBLES: [number, number, number][] = [
 const PEB = { w: 315, h: 228, x: 354, y: 399 }; // the pebble's box inside f0/png/pebble.png (1024 px)
 
 const PINCH: P = [440, 462]; // between her fingertips
-const MOUTH: P = [590, 530];
-const DOWN: P[] = [MOUTH, [602, 640], [585, 780], [555, 905], [548, 1040]]; // through the bag
-const SPOUT: P = [540, 1090];
-const FIELD_TOP = 1235; // where the plate's field began // where the stream leaves the bag
-const BEND: P = [400, 1215]; // the stream's bend, the control point of every flight
+const MOUTH: P = [595, 520];
+const DOWN: P[] = [
+  MOUTH,
+  [600, 640],
+  [585, 780],
+  [560, 905],
+  [520, 1060],
+  [450, 1180],
+]; // through the bag
+const SPOUT: P = [450, 1180]; // the pebbles leave the bag at its lower left
+const BEND: P = [330, 1290]; // the control point of every flight
+const BAG_K = 1080 / BAG_W; // Codex's bag is drawn on a 941 px wide canvas
+const BAG_BASE: P = [568, 1240]; // the bag's bottom: it squeezes from here as it pours
 
 const T_LET = 0.42; // her fingers let the soul go
 const T_IN = 0.58; // the soul is in the mouth
@@ -167,6 +177,9 @@ export const Attention: React.FC = () => {
   const camT = `translate(${540 - cx * s} ${960 - cy * s}) scale(${s})`;
 
   const hand = handAt(t);
+  const squeeze = Math.sin(
+    Math.PI * interpolate(t, [T_POUR[0] - 0.05, T_POUR[1] + 0.12], [0, 1], cl),
+  );
   const soul = soulAt(t);
   const born = interpolate(t, [0.02, 0.12], [0, 1], {
     ...cl,
@@ -221,31 +234,33 @@ export const Attention: React.FC = () => {
               ) : null,
             )}
           </mask>
-          {/* the plate's stream ran into its field; cut it where the field begins, the poured pebbles take over */}
-          <linearGradient id="fade-down" gradientUnits="userSpaceOnUse" x1={0} y1={FIELD_TOP - 130} x2={0} y2={FIELD_TOP + 10}>
-            <stop offset="0" stopColor="#fff" />
-            <stop offset="1" stopColor="#fff" stopOpacity={0} />
-          </linearGradient>
-          <mask id="above-field" maskUnits="userSpaceOnUse" x={-1500} y={-1500} width={4000} height={5000}>
-            <rect x={-1500} y={-1500} width={4000} height={5000} fill="url(#fade-down)" />
-          </mask>
           <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
             <feGaussianBlur stdDeviation={18} />
           </filter>
         </defs>
         <g transform={camT}>
-          {/* the bag and the stream, with the orange running through them behind the soul */}
-          <g mask="url(#above-field)">
-            <g transform="scale(0.3333333)">
-              <path d={BAG} fill="#fff" />
-            </g>
+          {/* the bag, with the orange running through its lines behind the soul; it squeezes as it pours */}
+          <g
+            transform={`translate(${BAG_BASE[0]} ${BAG_BASE[1]}) scale(${1 + squeeze * 0.03} ${1 - squeeze * 0.05}) translate(${-BAG_BASE[0]} ${-BAG_BASE[1]})`}
+          >
+            <g
+              transform={`scale(${BAG_K})`}
+              color="#fff"
+              dangerouslySetInnerHTML={{ __html: BAG_SVG }}
+            />
             <g mask="url(#trail)">
-              <g transform="scale(0.3333333)" filter="url(#glow)" opacity={0.8}>
-                <path d={BAG} fill={ORANGE} />
-              </g>
-              <g transform="scale(0.3333333)">
-                <path d={BAG} fill={ORANGE} />
-              </g>
+              <g
+                transform={`scale(${BAG_K})`}
+                color={ORANGE}
+                filter="url(#glow)"
+                opacity={0.8}
+                dangerouslySetInnerHTML={{ __html: BAG_SVG }}
+              />
+              <g
+                transform={`scale(${BAG_K})`}
+                color={ORANGE}
+                dangerouslySetInnerHTML={{ __html: BAG_SVG }}
+              />
             </g>
           </g>
           {PEBBLES.map(([x, y, w], i) => {

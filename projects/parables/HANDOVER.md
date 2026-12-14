@@ -15,7 +15,7 @@
 - SHOT 12, lost: a 0.5 s insert after the turn (9.4–9.9 s, BRIEF decision); clean plate of 12B (`f12b0`) and her hand cut out of 12B (`scripts/prep-hand12.py`): the hand searches, "?" pops; stills `q25`.
 - SHOT 10, macro: concept 10A as the plate (`f10a`), push-in; stills `q22`.
 - SHOT 11, the turn: Codex's clean plate of 11A (`f11a0`), fall and impact in code, caption SHE DROPPED HERS.; stills `q23`. 11C (`f11c`) is kept for SHOT 12.
-- SHOT 9, attention: vector lines traced from Codex's pinch plate (`f9b2`), her hand carries the soul in, the field's pebbles pour out of the bag, one continuous camera move; stills `q27`. Concept C (`f9c`, two places in the bag) is kept for the 12.4 s beat.
+- SHOT 9, attention: her hand and the field traced from Codex's pinch plate (`f9b2`), the bag is Codex's own SVG (`f9d`, `scripts/prep-bag9.py` → `bagLines.ts`), her hand carries the soul in, the field's pebbles pour out of the bag, one continuous camera move; stills `q28`. Concept C (`f9c`, two places in the bag) is kept for the 12.4 s beat.
 - SHOT 8, refuse: Codex's plate A0 (concept A `f8a` without her hand) plus her hand as a separate reaching layer; stills `q20`.
 - SHOT 7 B, her view: plate B0 (`f7b0`) with B1's notes drawn in code; stills `q18`. The bulges stay as Codex drew them (owner). SHOT 6 dropped.
 - Figurative characters come from generated images, never hand-coded SVG. The ring is on the ring finger (BRIEF).
