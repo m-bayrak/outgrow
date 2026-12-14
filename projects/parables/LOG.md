@@ -77,3 +77,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner approved the SHOT 4 stills (`q16` chosen). Composition `Shots234` (`Shots23` 78 frames + `RulesWink` 102 frames, 3.0 s) in `src/Root.tsx`; half-size draft `src/claude/out/shots234-draft.mp4` (local, not committed). Strip check: the cut from the red bag into the palace is clean; the fast push before the close-up reads; the close-up went still after ~0.4 s, so B now creeps in 5 % over its 0.9 s while the king stays frozen. Lint clean. Open: the owner's review of the draft; the courtiers.
 - Owner: show the red bag longer. SHOT 3 (`RedBag`) 30 → 48 frames (0.8 s); `Shots23` 96 frames, `Shots234` 198 frames (3.3 s); push-in over the whole 0.8 s, the soul pulses at the rim after the strike (`src/pebbles/RedBag.tsx`). Draft re-rendered (local). BRIEF decision added.
 - Owner approved the `Shots234` draft (SHOT 2 → 3 → 4, 3.3 s). SHOT 4 is done; next is SHOT 5.
+
+## 2026-12-14 · claude · claude/parables-concept-frames-3ca41e
+- Owner: of the inserts SHOT 5–7 only the X-ray (SHOT 5) stays, 0.8 s at 4.3–5.1 s, plus 0.5 s for one POV insert (SHOT 6 or 7, not chosen yet) before SHOT 8 at 5.6 s (BRIEF decision).
+- SHOT 5 concept message for Codex (A front cutaway, B top-down with reticle; frame 0's `bag.png` and `hand.png` as masters): `prompts/2026-12-14-pebbles-shot05-xray-codex.md`. Open: the owner runs it and sends the two PNG paths.
