@@ -75,3 +75,21 @@ Two changes only:
 
 Keep everything else as in pebbles-f4-palm-4.png: the same sleeve, cuff, forearm, angle and position in the image, skin colour, drawing style and line weight, size 2048 x 2048, flat #00ff00 background. One thumb, four fingers. Save as pebbles-f4-palm-5.png and tell me the full path.
 ```
+
+## Take 6
+
+Take 5 (`pebbles-f4-palm-5.png`, an edit of take 4) lost the index finger, left a ghost patch where it was, and turned barely less. Edits on edits pile up damage, so take 6 starts again from frame 0's clean hand, with one change only. Sent to Codex as one message:
+
+```text
+Edit one image layer in the repo /Users/owner/code/outgrow/.claude/worktrees/parables-concept-frames-3ca41e.
+
+Base image to EDIT: projects/parables/src/claude/public/f0/png/hand.png (frame 0's hand; transparent background, put the result on flat #00ff00). It is the king's RIGHT forearm and hand: crimson sleeve from the upper left, back of the hand up, fingers hanging down and to the right, the lemon ring with two white bars on the finger next to the little finger.
+
+ONE change only: the wrist turns a little toward palm-up, only about a QUARTER TO A THIRD of the way (20-30 degrees), as if he casually tilts his hand to show it is empty. We now see the back of the hand at an angle, the thumb side and the edge of the hand, with only a narrow slanted glimpse of the palm near the fingers. The palm is NOT open toward us. Fingers relaxed and gently curved, pointing down and to the right as in the base. The thumb, on the side nearest the viewer, becomes visible below the hand, relaxed.
+
+Keep everything else as in the base: the same sleeve, cuff, forearm, its angle and position in the image, skin colour, drawing style and line weight, the ring on the SAME finger as in the base (next to the little finger), size 2048 x 2048.
+
+For comparison only, NOT to edit: projects/parables/src/claude/public/f4/raw/pebbles-f4-palm-4.png is turned TOO FAR open; the new hand sits between the base and that image, much closer to the base.
+
+Before saving, check: one thumb and FOUR fingers, all complete; no ghost shapes, smears or extra patches; it is the same arm and sleeve in the same place as the base; the ring is on the finger next to the little finger. Save as pebbles-f4-palm-6.png and tell me the full path.
+```
