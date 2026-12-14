@@ -10,7 +10,9 @@ import { AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig } fr
 import { C, Caption } from "./draw";
 import { ABOVE, COLLAR_FRONT, FRAME, HEAD, L, type Layer, Put, clip, outer } from "./Frame0Layers";
 
-const PALM: Layer = { file: "pebbles-f4-palm", size: [1254, 1254], box: [51, 371, 1210, 800] };
+// Codex drew the palm with the thumb on the far side, which is a left hand on his right arm;
+// flipped top to bottom it is a right hand, thumb toward us, ring on the ring finger.
+const PALM: Layer = { file: "pebbles-f4-palm-flip", size: [1254, 1254], box: [51, 454, 1210, 883] };
 const CUT = 0.8; // seconds: A → B
 const ease = Easing.inOut(Easing.cubic);
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -87,7 +89,7 @@ const ShotA: React.FC<{ t: number }> = ({ t }) => {
       <Put kind="png" l={L.bag} x={410} y={1150} w={440} origin={[0.5, 1]} />
       <Put kind="png" dir="f4" l={PALM} x={360} y={930} w={560} origin={[0, 0.45]} style={palmStyle} />
       <Put kind="png" l={L.girl} x={-30} y={720} w={480} origin={[0.5, 0.9]} />
-      <Gaze from={[352, 950]} to={[690, 1040]} p={gaze} />
+      <Gaze from={[418, 1004]} to={[650, 1015]} p={gaze} />
     </div>
   );
   const over = (
@@ -123,11 +125,11 @@ const ShotB: React.FC<{ t: number }> = ({ t }) => {
   const scene = (
     <div style={cam}>
       <Put kind="png" l={L.bg} x={-560} y={-760} w={2200} />
-      <Put kind="png" l={L.girl} x={70} y={600} w={230} />
+      <Put kind="png" l={L.girl} x={40} y={692} w={300} />
       {king}
       <Put kind="png" dir="f4" l={PALM} x={-60} y={1060} w={760} origin={[0, 0.45]} />
       <Put kind="png" l={L.bag} x={620} y={1230} w={340} origin={[0.5, 1]} style={bagStyle} />
-      <Gaze from={[232, 820]} to={[430, 1160]} p={1} w={5} />
+      <Gaze from={[326, 872]} to={[340, 1170]} p={1} w={5} />
     </div>
   );
   // the crown breaks out over the top edge of the frame
