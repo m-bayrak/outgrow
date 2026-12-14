@@ -60,34 +60,33 @@ const RINGS = 15;
 const SIDE = 6;
 /** Radius of mouth ring i (0 = around the pebbles, RINGS − 1 = the rim); gaps narrow outward as in B. */
 const ringR = (i: number, theta: number) => lerp(radius(INNER, theta), rimR(theta), Math.pow(i / (RINGS - 1), 0.85));
-/** A smooth, low-harmonic copy of an outline: the bag's side has no gathers. */
-const lowpass = (arr: number[], harmonics: number) => {
-  const n = arr.length;
-  const out = new Array<number>(n).fill(0);
-  for (let h = 0; h <= harmonics; h++) {
-    let a = 0;
-    let b = 0;
-    for (let i = 0; i < n; i++) {
-      a += (arr[i] * Math.cos((TAU * h * i) / n) * 2) / n;
-      b += (arr[i] * Math.sin((TAU * h * i) / n) * 2) / n;
-    }
-    if (h === 0) a /= 2;
-    for (let i = 0; i < n; i++) out[i] += a * Math.cos((TAU * h * i) / n) + b * Math.sin((TAU * h * i) / n);
-  }
-  return out;
-};
-const OUTER_SMOOTH = lowpass(OUTER, 3);
-const BELLY_SAG = 40;
 /**
- * Radius of side line j (1 … SIDE): the bag's round belly seen below the mouth.
- * Smooth arcs, not copies of the gathered rim; they crowd toward the bottom edge,
- * where the surface turns away, and run up under the rim at both ends.
+ * The bag's bottom: a rounded cup below the mouth, narrower than it (about 70 %
+ * of its width), so the gathered mouth overhangs it at both sides. Its lines are
+ * nested superellipses, smooth (no gathers), crowding toward the bottom edge
+ * where the surface turns away; drawn under the mouth, they show only below it.
  */
+const BELLY_C = { x: 705, y: 1400 };
+const BELLY_POWER = 2.4;
+const belly = (j: number) => {
+  const f = 1 - Math.pow(1 - j / SIDE, 1.7);
+  return { rx: lerp(405, 470, f), ry: lerp(430, 640, f) };
+};
+/** Radius from CENTRE, along θ, to belly line j (bisection: the cup is star-shaped about CENTRE). */
 const sideR = (j: number, theta: number) => {
-  const w = clamp(sideWeight(theta) * 3);
-  const top = lerp(rimR(theta), radius(OUTER_SMOOTH, theta) - SIDE_DEPTH * sideWeight(theta), w);
-  const bottom = lerp(radius(OUTER, theta), radius(OUTER_SMOOTH, theta) + BELLY_SAG * sideWeight(theta), w);
-  return lerp(top, bottom, 1 - Math.pow(1 - j / SIDE, 1.7));
+  const { rx, ry } = belly(j);
+  const c = Math.cos(theta);
+  const s = Math.sin(theta);
+  const inside = (r: number) =>
+    Math.pow(Math.abs((CENTRE.x + r * c - BELLY_C.x) / rx), BELLY_POWER) + Math.pow(Math.abs((CENTRE.y + r * s - BELLY_C.y) / ry), BELLY_POWER) <= 1;
+  let lo = 0;
+  let hi = 1200;
+  for (let k = 0; k < 22; k++) {
+    const mid = (lo + hi) / 2;
+    if (inside(mid)) lo = mid;
+    else hi = mid;
+  }
+  return lo;
 };
 const polar = (r: number, theta: number) => toScreen(CENTRE.x + r * Math.cos(theta), CENTRE.y + r * Math.sin(theta));
 
