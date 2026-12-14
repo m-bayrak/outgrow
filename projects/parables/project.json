@@ -620,6 +620,30 @@
       "image": "media/parables/studies/q18.jpg",
       "source": "projects/parables/references/images/pebbles-shot07-her-view-sheet.jpg",
       "note": "SHOT 7 from the clean plate B0, lowered into our frame; B1's four annotation lines drawn in code one after another (ring, bag's mouth, bulges, fist) with an ink edge so they read over the skin. A small jolt lands the cut; the camera creeps in 4 %."
+    },
+    {
+      "id": "f8a",
+      "title": "Refuse: Dad's jailed, A: the father in the centre",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q18",
+      "group": "Refuse",
+      "status": "proposed",
+      "image": "media/parables/studies/f8a.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-08-a-father-centre.png",
+      "note": "Concept for SHOT 8: two guards cross their spears over the sweating father with his empty sand purse; the king's ringed hand holds the plum bag at the right, her hand reaches in from the lower left. Reads at thumbnail size; the frame sits higher than ours."
+    },
+    {
+      "id": "f8b",
+      "title": "Refuse: Dad's jailed, B: her hand and the bag in the foreground",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q18",
+      "group": "Refuse",
+      "status": "proposed",
+      "image": "media/parables/studies/f8b.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-08-b-hand-foreground.png",
+      "note": "Concept for SHOT 8 with her hand and the plum bag large in front and the father and guards small behind. Her move is strong, but the father and the spear X are too small to read on a phone."
     }
   ]
 }

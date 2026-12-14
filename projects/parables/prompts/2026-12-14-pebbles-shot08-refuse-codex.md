@@ -2,7 +2,7 @@
 date: 2026-12-14
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: []
+used_for: ["f8a","f8b"]
 ---
 
 # Pebbles SHOT 8 — "Refuse: Dad's jailed.", concepts A and B
