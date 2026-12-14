@@ -99,6 +99,18 @@ const Shots2to11: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → SHOT 12 (8.4 s + 0.5 s): the draft for timing the plan from above after the turn.
+const Shots2to12: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={504}>
+      <Shots2to11 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={30}>
+      <Lost />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -118,6 +130,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots234578" component={Shots234578} {...{ ...still, durationInFrames: 318 }} />
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
+    <Composition id="Shots2to12" component={Shots2to12} {...{ ...still, durationInFrames: 534 }} />
     <Composition id="Lost" component={Lost} {...{ ...still, durationInFrames: 30 }} />
     <Composition id="Turn" component={Turn} {...{ ...still, durationInFrames: 96 }} />
     <Composition id="Macro" component={Macro} {...{ ...still, durationInFrames: 18 }} />
