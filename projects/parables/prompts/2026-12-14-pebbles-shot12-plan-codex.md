@@ -2,7 +2,7 @@
 date: 2026-12-14
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: ["f12a","f12b"]
+used_for: ["f12a","f12b","f12b0"]
 ---
 
 # Pebbles SHOT 12 — the plan from above, concepts

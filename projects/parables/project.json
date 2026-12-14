@@ -856,10 +856,34 @@
       "date": "2026-12-14",
       "parent": "f12b",
       "group": "Plan from above",
-      "status": "chosen",
+      "status": "superseded",
       "image": "media/parables/studies/q24.jpg",
       "source": "projects/parables/references/images/pebbles-shot12-lost-sheet.jpg",
       "note": "SHOT 12 from concept 12B itself, 0.5 s: a white reticle hops over four black pebbles, finds nothing, widens over the patch and fades as a \"?\" pops."
+    },
+    {
+      "id": "f12b0",
+      "title": "Plan from above, B: clean plate",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "f12b",
+      "group": "Plan from above",
+      "status": "chosen",
+      "image": "media/parables/studies/f12b0.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-12-b0-zoom-clean.png",
+      "note": "Codex's clean plate of 12B: the path without her hand and sleeve, more black pebbles where the hand was; the hand is cut out of 12B as a layer."
+    },
+    {
+      "id": "q25",
+      "title": "Plan from above — stills, her hand searches",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "f12b0",
+      "group": "Plan from above",
+      "status": "proposed",
+      "image": "media/parables/studies/q25.jpg",
+      "source": "projects/parables/references/images/pebbles-shot12-lost-sheet-b.jpg",
+      "note": "SHOT 12 with her hand instead of the reticle: it hovers over three black pebbles in turn, cannot tell which one is hers, pulls back; a \"?\" pops."
     }
   ]
 }

@@ -12,7 +12,7 @@
 - SHOT 3, red dimension: the bag from above drawn in code (`q9`), the strike (`q10`), held 0.8 s.
 - SHOT 4: built from frame 0's layers (`q16`). Medium shot A: the king presents the bag and winks; close-up B: he freezes, a sweat bead appears, the bag droops. Text on black above the frame.
 - SHOT 5, X-ray: concept A (`f5a`) used as the picture itself, split into layers; stills `q17`.
-- SHOT 12, lost: a 0.5 s insert after the turn (9.4–9.9 s, BRIEF decision); concept 12B as the plate (`f12b`), reticle and "?" in code; stills `q24`.
+- SHOT 12, lost: a 0.5 s insert after the turn (9.4–9.9 s, BRIEF decision); clean plate of 12B (`f12b0`) and her hand cut out of 12B (`scripts/prep-hand12.py`): the hand searches, "?" pops; stills `q25`.
 - SHOT 10, macro: concept 10A as the plate (`f10a`), push-in; stills `q22`.
 - SHOT 11, the turn: Codex's clean plate of 11A (`f11a0`), fall and impact in code, caption SHE DROPPED HERS.; stills `q23`. 11C (`f11c`) is kept for SHOT 12.
 - SHOT 9, attention: Codex's clean plate with a pinch (`f9b2`), soul and orange trail in code; stills `q21`. Concept C (`f9c`, two places in the bag) is kept for the 12.4 s beat.

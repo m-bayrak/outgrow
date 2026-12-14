@@ -2119,10 +2119,44 @@
           "date": "2026-12-14",
           "parent": "f12b",
           "group": "Plan from above",
-          "status": "chosen",
+          "status": "superseded",
           "image": "media/parables/studies/q24.jpg",
           "source": "projects/parables/references/images/pebbles-shot12-lost-sheet.jpg",
           "note": "SHOT 12 from concept 12B itself, 0.5 s: a white reticle hops over four black pebbles, finds nothing, widens over the patch and fades as a \"?\" pops."
+        },
+        {
+          "id": "f12b0",
+          "title": "Plan from above, B: clean plate",
+          "author": "codex",
+          "date": "2026-12-14",
+          "parent": "f12b",
+          "group": "Plan from above",
+          "status": "chosen",
+          "image": "media/parables/studies/f12b0.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-12-b0-zoom-clean.png",
+          "note": "Codex's clean plate of 12B: the path without her hand and sleeve, more black pebbles where the hand was; the hand is cut out of 12B as a layer.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot12-plan-codex.md",
+              "title": "Pebbles SHOT 12 — the plan from above, concepts",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make 2 concept images for SHOT 12 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it (earthly world).\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-shot-11-a0-ground-clean.png — SHOT 11, just before: the girl in orange, the king in crimson with a gold crown, the two guards, the palace, the path of countless mixed pebbles (grey-brown, cream and dark).\n2. projects/parables/references/images/pebbles-shot-11-c-top-down.png — the same path seen from above: its pebble texture and colours.\n3. projects/parables/src/claude/public/f0/png/pebble.png — the black pebble: matte #111111 flattened oval, one small white highlight.\n\nEvery image: vertical 9:16, 1080 x 1920, inside the floating frame (black around it, the thin white contour line), the frame's TOP EDGE at about 19–22% of the height (about 370–420 px), its bottom at about 95%; the black area above the frame EMPTY. NO TEXT anywhere. NO dotted lines, NO reticle, NO arrows, NO question marks: these are added in code. Keep clear margins: no key element touches the canvas edge.\n\nSHOT 12 — a top-down plan of the palace yard, like a map, flat and graphic. The girl (orange, her dark braid visible) and the king (crimson, gold crown) seen from directly above as simple shapes, the two guards at the side. Between them the wide path of countless pebbles as a textured band, many of them dark: the black pebble she dropped is somewhere among them and impossible to tell apart.\n  A — square-on map, clean: the girl at the upper left with one hand stretched over the path, the king at the right, the path running diagonally across the middle; a calm area of the path at about 55% of the height, centre, where the pebble landed (no marker).\n  B — the landing place zoomed in: the path fills the whole frame, dozens of mixed pebbles, several of them black and alike, the edge of her orange sleeve and her open hand at the top edge.\n\nSave as projects/parables/references/images/pebbles-shot-12-a-plan.png and pebbles-shot-12-b-zoom.png and tell me the full paths."
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "title": "Plan from above — stills, her hand searches",
+          "author": "claude",
+          "date": "2026-12-14",
+          "parent": "f12b0",
+          "group": "Plan from above",
+          "status": "proposed",
+          "image": "media/parables/studies/q25.jpg",
+          "source": "projects/parables/references/images/pebbles-shot12-lost-sheet-b.jpg",
+          "note": "SHOT 12 with her hand instead of the reticle: it hovers over three black pebbles in turn, cannot tell which one is hers, pulls back; a \"?\" pops."
         }
       ]
     },
