@@ -832,7 +832,7 @@
       "date": "2026-12-14",
       "parent": "f11a0",
       "group": "Plan from above",
-      "status": "proposed",
+      "status": "explored",
       "image": "media/parables/studies/f12a.jpg",
       "source": "projects/parables/references/images/pebbles-shot-12-a-plan.png",
       "note": "Concept for SHOT 12: the yard from above, the girl at the upper left reaching over a path of countless pebbles, the king in crimson at the right, the guards at the left. A slight tilt; the path fills most of the scene. Room at the centre for the dotted path and the reticle in code."
@@ -844,10 +844,22 @@
       "date": "2026-12-14",
       "parent": "f11a0",
       "group": "Plan from above",
-      "status": "proposed",
+      "status": "chosen",
       "image": "media/parables/studies/f12b.jpg",
       "source": "projects/parables/references/images/pebbles-shot-12-b-zoom.png",
       "note": "Concept for SHOT 12 close up: her open hand over the path, several black pebbles alike among the mixed ones; no way to tell which is hers."
+    },
+    {
+      "id": "q24",
+      "title": "Plan from above — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "f12b",
+      "group": "Plan from above",
+      "status": "proposed",
+      "image": "media/parables/studies/q24.jpg",
+      "source": "projects/parables/references/images/pebbles-shot12-lost-sheet.jpg",
+      "note": "SHOT 12 from concept 12B itself, 0.5 s: a white reticle hops over four black pebbles, finds nothing, widens over the patch and fades as a \"?\" pops."
     }
   ]
 }

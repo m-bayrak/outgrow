@@ -113,3 +113,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner approved the `Shots2to11` draft (SHOT 2 → 11, 8.4 s). SHOT 10 and 11 are done; next is SHOT 12.
 - SHOT 12: owner chose a 0.5 s insert after the turn (9.4–9.9 s, office moves to 9.9 s; BRIEF decision) and new concepts. Codex message for 2 images: `prompts/2026-12-14-pebbles-shot12-plan-codex.md`. Open: the owner runs it.
 - SHOT 12 concepts from the owner (Codex): `references/images/pebbles-shot-12-{a-plan,b-zoom}.png`, studies `f12a`, `f12b` (group "Plan from above"). Open: the owner's choice.
+- Owner chose 12B (`f12b` chosen, `f12a` explored). `public/f12/plate.png` (prep-plate, git-ignored); composition `Lost` (30 frames, `src/pebbles/Lost.tsx`): the reticle hops over four black pebbles (0.07 s each), widens and fades, "?" pops; jolt, push 1 → 1.06. Sheet `references/images/pebbles-shot12-lost-sheet.jpg`, study `q24`. Lint clean. Open: the owner's review.
