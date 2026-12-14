@@ -1,7 +1,7 @@
 # Handover · parables · 2026-12-14 · claude · claude/parables-concept-frames-3ca41e (after SHOT 5)
 
 ## Now
-- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5 and 7 are approved; `Shots23457` (SHOT 2 → 7, 4.6 s) is the latest draft, approved.
+- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5, 7 and 8 stills are approved; `Shots234578` (SHOT 2 → 8, 5.3 s) is the latest draft, waiting for the owner's review. SHOT 9 (red dimension) starts at 6.3 s.
 - Timeline: SHOT 3 now lasts 0.8 s, so everything after it is 0.3 s later than in BRIEF (SHOT 4 = 2.6–4.3 s).
 - Inserts: only SHOT 5 (X-ray, 0.8 s, 4.3–5.1 s) plus SHOT 7 B (her view, 0.5 s, 5.1–5.6 s); SHOT 6 dropped; SHOT 8 at 5.6 s (BRIEF decisions).
 - Not pushed; nothing is on `main` yet. Keep working on this branch.
@@ -12,6 +12,7 @@
 - SHOT 3, red dimension: the bag from above drawn in code (`q9`), the strike (`q10`), held 0.8 s.
 - SHOT 4: built from frame 0's layers (`q16`). Medium shot A: the king presents the bag and winks; close-up B: he freezes, a sweat bead appears, the bag droops. Text on black above the frame.
 - SHOT 5, X-ray: concept A (`f5a`) used as the picture itself, split into layers; stills `q17`.
+- SHOT 8, refuse: Codex's plate A0 (concept A `f8a` without her hand) plus her hand as a separate reaching layer; stills `q20`.
 - SHOT 7 B, her view: plate B0 (`f7b0`) with B1's notes drawn in code; stills `q18`. The bulges stay as Codex drew them (owner). SHOT 6 dropped.
 - Figurative characters come from generated images, never hand-coded SVG. The ring is on the ring finger (BRIEF).
 
@@ -25,6 +26,7 @@
 - `src/claude/src/pebbles/RedBag.tsx`, `bagOutline.ts`: SHOT 3, the red-dimension line drawing.
 - `src/claude/src/pebbles/XRay.tsx`, `scripts/prep-xray.py`: SHOT 5 and the script that splits concept A into `public/f5` (git-ignored; rerun it after a fresh checkout).
 - `src/claude/src/pebbles/HerView.tsx`, `scripts/prep-plate.py`: SHOT 7 and the script that extends a concept past its own frame (`public/f7`, git-ignored; rerun after a fresh checkout).
+- `src/claude/src/pebbles/Refuse.tsx`: SHOT 8; `public/f8` (git-ignored) = `plate0.png` from `prep-plate.py` on `references/images/pebbles-shot-08-a0-plate.png` + the hand from `prep-layers.py public/f8`.
 - `src/claude/scripts/prep-layers.py`: keys the #00ff00 plates. Run it with `uv run -q --with pillow --with numpy python scripts/prep-layers.py public/<dir>`. The keyed plates sit in `public/f0`–`f4`, which is git-ignored.
 
 ## How
@@ -34,10 +36,11 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- SHOT 7 is done (draft approved).
-- SHOT 8, "Refuse: Dad's jailed." (5.6–6.3 s): Codex message sent (`prompts/2026-12-14-pebbles-shot08-refuse-codex.md`); next studies → stills → draft after `Shots23457`.
+- The owner's review of the `Shots234578` draft.
+- Then SHOT 9, red dimension: the lines of attention slide from her fingers to the bag, led by the soul; cuts speed up 6.2 → 6.8 → 7.2 s (spec "SHOT 9" in `prompts/2026-12-11-pebbles-concept-frames.md`; BRIEF times +0.3 s). Drawn in code like SHOT 3 (`RedBag.tsx`).
 
 ## Traps
+- Codex cannot keep an edit pixel-aligned with its source: when a layer is split off, take the edited plate as the new base rather than A.
 - Codex swaps props: in SHOT 4's concepts the plum bag became the father's sand purse. Name the king's plum bag and attach frame 0.
 - Hands: palm toward the viewer, fingers pointing right, thumb up = a LEFT hand. Mirroring changes the hand and moves the arm to the other shoulder. Hands turn only partly (owner). For a new pose, ask Codex to EDIT the existing hand layer.
 - Ask Codex for margins: plates that touch the canvas edge get cut. Keep the right 12% strip and the bottom 22% free of key elements.

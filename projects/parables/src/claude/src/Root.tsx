@@ -56,6 +56,18 @@ const Shots23457: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → SHOT 8 (4.6 s + 0.7 s): the draft for timing "Refuse: Dad's jailed." after her view.
+const Shots234578: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={276}>
+      <Shots23457 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={42}>
+      <Refuse />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -72,6 +84,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots234" component={Shots234} {...{ ...still, durationInFrames: 198 }} />
     <Composition id="Shots2345" component={Shots2345} {...{ ...still, durationInFrames: 246 }} />
     <Composition id="Shots23457" component={Shots23457} {...{ ...still, durationInFrames: 276 }} />
+    <Composition id="Shots234578" component={Shots234578} {...{ ...still, durationInFrames: 318 }} />
     <Composition id="Refuse" component={Refuse} {...{ ...still, durationInFrames: 42 }} />
     <Composition id="HerView" component={HerView} {...{ ...still, durationInFrames: 30 }} />
     <Composition id="XRay" component={XRay} {...{ ...still, durationInFrames: 48 }} />
