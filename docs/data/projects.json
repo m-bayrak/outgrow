@@ -1821,6 +1821,72 @@
           "image": "media/parables/studies/q20.jpg",
           "source": "projects/parables/references/images/pebbles-shot08-refuse-sheet-b.jpg",
           "note": "SHOT 8 rebuilt on Codex's plate A0 (concept A without her hand) with her hand and sleeve as a separate layer: it slides in from the lower left and stops just short of the plum bag at 0.42 s, then settles. Push, sweat bead and caption as in q19."
+        },
+        {
+          "id": "f9a",
+          "title": "Lines of attention, A: three roads",
+          "author": "codex",
+          "date": "2026-12-14",
+          "parent": "q20",
+          "group": "Attention",
+          "status": "proposed",
+          "image": "media/parables/studies/f9a.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-09-a-three-roads.png",
+          "note": "Concept for SHOT 9: three bands of lines from the bottom, the side ones ending in closed islands, the middle one led by the soul into the bag and out to a field of pebbles. The side ends do not read as cells and the field sits above the bag; too much to read in a second.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot09-attention-codex.md",
+              "title": "Pebbles SHOT 9 — red dimension: the lines of attention, concepts A–C",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make 3 concept images for SHOT 9 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow its RED DIMENSION rules exactly.\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-shot03-strike-sheet.jpg — SHOT 3 as it is now in the film: the bag from above as white contour rings on red, the orange soul striking it. MASTER for the line language (line weight, spacing, how the soul and the orange flash look) and for the bag's contour.\n2. projects/parables/references/images/pebbles-sheet-03-two-worlds-f.png — the red dimension next to the earthly world.\n3. projects/parables/references/images/pebbles-shot-08-a0-plate.png — SHOT 8, the shot just before this one: the plum bag at the right, held by the king's ringed hand; her hand reaches in from the lower left.\n\nThe shot: the red dimension, her thinking, the moment before the turn. Flat deep red #8a0c13 full-bleed, no floating frame, no black border. Everything in white #ffffff continuous contour lines, evenly spaced families, no fills; the two black pebbles solid as in the earthly world; the orange #ff6a00 soul the one glowing thing. Keep the bottom 22% and the right 12% strip free of the bag, the soul and the pebbles. No text.\n\nMake 3 separate images, vertical 9:16, 1080 x 1920, each a different visual idea:\n  A — THREE ROADS: from the bottom of the frame three roads drawn as bands of parallel white contour lines; the left one (refuse) ends in a closed contour like a cell, the right one (accuse him) ends in the same closed contour; the middle one leads into the bag's contour and out through its bottom onto a wide field of countless pebbles. The orange soul travels up the middle road, its lines flashing orange.\n  B — THE LINES OF ATTENTION: her hand as an outline of white contour lines entering the bag's contour from the lower left (as in reference 3); the soul at her fingertip; a stream of thin white lines slides from her fingers along an arc down to a field of countless small pebbles, every pebble a tiny closed contour except the two solid black pebbles inside the bag.\n  C — TWO PLACES IN THE BAG: the promised layout of the bag as two neighbouring circles (one holding a solid black pebble, one an empty white outline for the white pebble); the soul hovers over the empty outline, which glows faintly orange: the answer will come from the empty place.\n\nSave as projects/parables/references/images/pebbles-shot-09-a-three-roads.png, pebbles-shot-09-b-attention.png and pebbles-shot-09-c-two-places.png and tell me the full paths."
+            }
+          ]
+        },
+        {
+          "id": "f9b",
+          "title": "Lines of attention, B: from her fingers to the path",
+          "author": "codex",
+          "date": "2026-12-14",
+          "parent": "q20",
+          "group": "Attention",
+          "status": "proposed",
+          "image": "media/parables/studies/f9b.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-09-b-attention.png",
+          "note": "Concept for SHOT 9: her hand as contour lines, the soul at her fingertip entering the bag's mouth; the lines run through the bag past the two black pebbles and out in a stream to a field of countless pebbles. Sets up the drop. The hand comes from the upper left, not the lower left as in SHOT 8.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot09-attention-codex.md",
+              "title": "Pebbles SHOT 9 — red dimension: the lines of attention, concepts A–C",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make 3 concept images for SHOT 9 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow its RED DIMENSION rules exactly.\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-shot03-strike-sheet.jpg — SHOT 3 as it is now in the film: the bag from above as white contour rings on red, the orange soul striking it. MASTER for the line language (line weight, spacing, how the soul and the orange flash look) and for the bag's contour.\n2. projects/parables/references/images/pebbles-sheet-03-two-worlds-f.png — the red dimension next to the earthly world.\n3. projects/parables/references/images/pebbles-shot-08-a0-plate.png — SHOT 8, the shot just before this one: the plum bag at the right, held by the king's ringed hand; her hand reaches in from the lower left.\n\nThe shot: the red dimension, her thinking, the moment before the turn. Flat deep red #8a0c13 full-bleed, no floating frame, no black border. Everything in white #ffffff continuous contour lines, evenly spaced families, no fills; the two black pebbles solid as in the earthly world; the orange #ff6a00 soul the one glowing thing. Keep the bottom 22% and the right 12% strip free of the bag, the soul and the pebbles. No text.\n\nMake 3 separate images, vertical 9:16, 1080 x 1920, each a different visual idea:\n  A — THREE ROADS: from the bottom of the frame three roads drawn as bands of parallel white contour lines; the left one (refuse) ends in a closed contour like a cell, the right one (accuse him) ends in the same closed contour; the middle one leads into the bag's contour and out through its bottom onto a wide field of countless pebbles. The orange soul travels up the middle road, its lines flashing orange.\n  B — THE LINES OF ATTENTION: her hand as an outline of white contour lines entering the bag's contour from the lower left (as in reference 3); the soul at her fingertip; a stream of thin white lines slides from her fingers along an arc down to a field of countless small pebbles, every pebble a tiny closed contour except the two solid black pebbles inside the bag.\n  C — TWO PLACES IN THE BAG: the promised layout of the bag as two neighbouring circles (one holding a solid black pebble, one an empty white outline for the white pebble); the soul hovers over the empty outline, which glows faintly orange: the answer will come from the empty place.\n\nSave as projects/parables/references/images/pebbles-shot-09-a-three-roads.png, pebbles-shot-09-b-attention.png and pebbles-shot-09-c-two-places.png and tell me the full paths."
+            }
+          ]
+        },
+        {
+          "id": "f9c",
+          "title": "Lines of attention, C: two places in the bag",
+          "author": "codex",
+          "date": "2026-12-14",
+          "parent": "q20",
+          "group": "Attention",
+          "status": "proposed",
+          "image": "media/parables/studies/f9c.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-09-c-two-places.png",
+          "note": "Concept for SHOT 9: the bag's lines part around two places, one with a black pebble, one empty and glowing orange under the soul at her fingertip. The clearest image of the answer, which is the beat at 12.4 s (the promised pair, the empty place).",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot09-attention-codex.md",
+              "title": "Pebbles SHOT 9 — red dimension: the lines of attention, concepts A–C",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make 3 concept images for SHOT 9 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow its RED DIMENSION rules exactly.\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-shot03-strike-sheet.jpg — SHOT 3 as it is now in the film: the bag from above as white contour rings on red, the orange soul striking it. MASTER for the line language (line weight, spacing, how the soul and the orange flash look) and for the bag's contour.\n2. projects/parables/references/images/pebbles-sheet-03-two-worlds-f.png — the red dimension next to the earthly world.\n3. projects/parables/references/images/pebbles-shot-08-a0-plate.png — SHOT 8, the shot just before this one: the plum bag at the right, held by the king's ringed hand; her hand reaches in from the lower left.\n\nThe shot: the red dimension, her thinking, the moment before the turn. Flat deep red #8a0c13 full-bleed, no floating frame, no black border. Everything in white #ffffff continuous contour lines, evenly spaced families, no fills; the two black pebbles solid as in the earthly world; the orange #ff6a00 soul the one glowing thing. Keep the bottom 22% and the right 12% strip free of the bag, the soul and the pebbles. No text.\n\nMake 3 separate images, vertical 9:16, 1080 x 1920, each a different visual idea:\n  A — THREE ROADS: from the bottom of the frame three roads drawn as bands of parallel white contour lines; the left one (refuse) ends in a closed contour like a cell, the right one (accuse him) ends in the same closed contour; the middle one leads into the bag's contour and out through its bottom onto a wide field of countless pebbles. The orange soul travels up the middle road, its lines flashing orange.\n  B — THE LINES OF ATTENTION: her hand as an outline of white contour lines entering the bag's contour from the lower left (as in reference 3); the soul at her fingertip; a stream of thin white lines slides from her fingers along an arc down to a field of countless small pebbles, every pebble a tiny closed contour except the two solid black pebbles inside the bag.\n  C — TWO PLACES IN THE BAG: the promised layout of the bag as two neighbouring circles (one holding a solid black pebble, one an empty white outline for the white pebble); the soul hovers over the empty outline, which glows faintly orange: the answer will come from the empty place.\n\nSave as projects/parables/references/images/pebbles-shot-09-a-three-roads.png, pebbles-shot-09-b-attention.png and pebbles-shot-09-c-two-places.png and tell me the full paths."
+            }
+          ]
         }
       ]
     },

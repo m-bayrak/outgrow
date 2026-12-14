@@ -668,6 +668,42 @@
       "image": "media/parables/studies/q20.jpg",
       "source": "projects/parables/references/images/pebbles-shot08-refuse-sheet-b.jpg",
       "note": "SHOT 8 rebuilt on Codex's plate A0 (concept A without her hand) with her hand and sleeve as a separate layer: it slides in from the lower left and stops just short of the plum bag at 0.42 s, then settles. Push, sweat bead and caption as in q19."
+    },
+    {
+      "id": "f9a",
+      "title": "Lines of attention, A: three roads",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q20",
+      "group": "Attention",
+      "status": "proposed",
+      "image": "media/parables/studies/f9a.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-09-a-three-roads.png",
+      "note": "Concept for SHOT 9: three bands of lines from the bottom, the side ones ending in closed islands, the middle one led by the soul into the bag and out to a field of pebbles. The side ends do not read as cells and the field sits above the bag; too much to read in a second."
+    },
+    {
+      "id": "f9b",
+      "title": "Lines of attention, B: from her fingers to the path",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q20",
+      "group": "Attention",
+      "status": "proposed",
+      "image": "media/parables/studies/f9b.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-09-b-attention.png",
+      "note": "Concept for SHOT 9: her hand as contour lines, the soul at her fingertip entering the bag's mouth; the lines run through the bag past the two black pebbles and out in a stream to a field of countless pebbles. Sets up the drop. The hand comes from the upper left, not the lower left as in SHOT 8."
+    },
+    {
+      "id": "f9c",
+      "title": "Lines of attention, C: two places in the bag",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q20",
+      "group": "Attention",
+      "status": "proposed",
+      "image": "media/parables/studies/f9c.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-09-c-two-places.png",
+      "note": "Concept for SHOT 9: the bag's lines part around two places, one with a black pebble, one empty and glowing orange under the soul at her fingertip. The clearest image of the answer, which is the beat at 12.4 s (the promised pair, the empty place)."
     }
   ]
 }
