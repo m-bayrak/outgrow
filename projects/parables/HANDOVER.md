@@ -1,7 +1,7 @@
 # Handover · parables · 2026-12-14 · claude · claude/parables-concept-frames-3ca41e (after SHOT 5)
 
 ## Now
-- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5, 7, 8 and 9 stills are approved; `Shots2345789` (SHOT 2 → 9, 6.5 s) is the latest draft, approved. SHOT 10 (pebble macro) starts at ~7.5 s, the turn (SHOT 11) at ~7.8 s.
+- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5, 7–11 stills are approved; `Shots2to11` (SHOT 2 → 11, 8.4 s) is the latest draft, waiting for the owner's review. SHOT 12 (top-down plan insert) is next.
 - Timeline: SHOT 3 now lasts 0.8 s, so everything after it is 0.3 s later than in BRIEF (SHOT 4 = 2.6–4.3 s).
 - Inserts: only SHOT 5 (X-ray, 0.8 s, 4.3–5.1 s) plus SHOT 7 B (her view, 0.5 s, 5.1–5.6 s); SHOT 6 dropped; SHOT 8 at 5.6 s (BRIEF decisions).
 - Not pushed; nothing is on `main` yet. Keep working on this branch.
@@ -12,6 +12,8 @@
 - SHOT 3, red dimension: the bag from above drawn in code (`q9`), the strike (`q10`), held 0.8 s.
 - SHOT 4: built from frame 0's layers (`q16`). Medium shot A: the king presents the bag and winks; close-up B: he freezes, a sweat bead appears, the bag droops. Text on black above the frame.
 - SHOT 5, X-ray: concept A (`f5a`) used as the picture itself, split into layers; stills `q17`.
+- SHOT 10, macro: concept 10A as the plate (`f10a`), push-in; stills `q22`.
+- SHOT 11, the turn: Codex's clean plate of 11A (`f11a0`), fall and impact in code, caption SHE DROPPED HERS.; stills `q23`. 11C (`f11c`) is kept for SHOT 12.
 - SHOT 9, attention: Codex's clean plate with a pinch (`f9b2`), soul and orange trail in code; stills `q21`. Concept C (`f9c`, two places in the bag) is kept for the 12.4 s beat.
 - SHOT 8, refuse: Codex's plate A0 (concept A `f8a` without her hand) plus her hand as a separate reaching layer; stills `q20`.
 - SHOT 7 B, her view: plate B0 (`f7b0`) with B1's notes drawn in code; stills `q18`. The bulges stay as Codex drew them (owner). SHOT 6 dropped.
@@ -27,6 +29,7 @@
 - `src/claude/src/pebbles/RedBag.tsx`, `bagOutline.ts`: SHOT 3, the red-dimension line drawing.
 - `src/claude/src/pebbles/XRay.tsx`, `scripts/prep-xray.py`: SHOT 5 and the script that splits concept A into `public/f5` (git-ignored; rerun it after a fresh checkout).
 - `src/claude/src/pebbles/HerView.tsx`, `scripts/prep-plate.py`: SHOT 7 and the script that extends a concept past its own frame (`public/f7`, git-ignored; rerun after a fresh checkout).
+- `src/claude/src/pebbles/Macro.tsx`, `Turn.tsx`: SHOT 10 and 11 (`public/f10`, `public/f11`, git-ignored, made with `scripts/prep-plate.py` from `pebbles-shot-10-a-macro-side.png` and `pebbles-shot-11-a0-ground-clean.png`).
 - `src/claude/src/pebbles/Attention.tsx`, `scripts/prep-glow.py`: SHOT 9 (`public/f9`, git-ignored, from `references/images/pebbles-shot-09-b0-attention-hand-variant.png`).
 - `src/claude/src/pebbles/Refuse.tsx`: SHOT 8; `public/f8` (git-ignored) = `plate0.png` from `prep-plate.py` on `references/images/pebbles-shot-08-a0-plate.png` + the hand from `prep-layers.py public/f8`.
 - `src/claude/scripts/prep-layers.py`: keys the #00ff00 plates. Run it with `uv run -q --with pillow --with numpy python scripts/prep-layers.py public/<dir>`. The keyed plates sit in `public/f0`–`f4`, which is git-ignored.
@@ -38,8 +41,8 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- SHOT 9 is done (draft approved).
-- SHOT 10–11 concept message sent (`prompts/2026-12-14-pebbles-shot10-11-turn-codex.md`). SHOT 10 (pebble macro, insert) and SHOT 11 (the turn, "SHE DROPPED HERS.", DROPPED in orange): specs in `prompts/2026-12-11-pebbles-concept-frames.md`; same loop (Codex message → studies → stills → draft).
+- The owner's review of the `Shots2to11` draft.
+- Then SHOT 12 (top-down plan with the fall path, insert): start from `f11c` (`pebbles-shot-11-c-top-down.png`); spec in `prompts/2026-12-11-pebbles-concept-frames.md`.
 
 ## Traps
 - Codex cannot keep an edit pixel-aligned with its source: when a layer is split off, take the edited plate as the new base rather than A.

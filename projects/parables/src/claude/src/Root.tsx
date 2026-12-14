@@ -83,6 +83,21 @@ const Shots2345789: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → SHOT 11 (6.5 s + 0.3 s + 1.6 s): the draft for timing the macro and the turn.
+const Shots2to11: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={390}>
+      <Shots2345789 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={18}>
+      <Macro />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={96}>
+      <Turn />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -101,6 +116,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots23457" component={Shots23457} {...{ ...still, durationInFrames: 276 }} />
     <Composition id="Shots234578" component={Shots234578} {...{ ...still, durationInFrames: 318 }} />
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
+    <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
     <Composition id="Turn" component={Turn} {...{ ...still, durationInFrames: 96 }} />
     <Composition id="Macro" component={Macro} {...{ ...still, durationInFrames: 18 }} />
     <Composition id="Attention" component={Attention} {...{ ...still, durationInFrames: 72 }} />
