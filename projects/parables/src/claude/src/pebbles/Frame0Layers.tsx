@@ -7,10 +7,10 @@ import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { C, Caption, type Poly } from "./draw";
 
-type Box = [number, number, number, number]; // x0, y0, x1, y1 of the visible pixels in the source image
-type Layer = { file: string; size: [number, number]; box: Box };
+export type Box = [number, number, number, number]; // x0, y0, x1, y1 of the visible pixels in the source image
+export type Layer = { file: string; size: [number, number]; box: Box };
 
-const L: Record<string, Layer> = {
+export const L: Record<string, Layer> = {
   bg: { file: "bg", size: [2160, 3840], box: [0, 0, 2160, 3840] },
   body: { file: "king-body", size: [1152, 2048], box: [62, 367, 1091, 1879] },
   head: { file: "king-head", size: [2048, 2048], box: [419, 67, 1859, 1976] },
@@ -22,22 +22,23 @@ const L: Record<string, Layer> = {
 };
 
 /** Draw a layer so that its visible box lands at (x, y) with width w. */
-const Put: React.FC<{
+export const Put: React.FC<{
   kind: string;
+  dir?: string; // folder under public/, frame 0's layers by default
   l: Layer;
   x: number;
   y: number;
   w: number;
   style?: React.CSSProperties;
   origin?: [number, number]; // transform origin in 0…1 of the visible box
-}> = ({ kind, l, x, y, w, style, origin = [0.5, 0.5] }) => {
+}> = ({ kind, dir = "f0", l, x, y, w, style, origin = [0.5, 0.5] }) => {
   const [x0, y0, x1, y1] = l.box;
   const s = w / (x1 - x0);
   const ox = (x0 + (x1 - x0) * origin[0]) * s;
   const oy = (y0 + (y1 - y0) * origin[1]) * s;
   return (
     <Img
-      src={staticFile(`f0/${kind}/${l.file}.${kind}`)}
+      src={staticFile(`${dir}/${kind}/${l.file}.${kind}`)}
       style={{
         position: "absolute",
         left: x - x0 * s,
@@ -51,7 +52,7 @@ const Put: React.FC<{
   );
 };
 
-const FRAME: Poly = [
+export const FRAME: Poly = [
   [40, 420],
   [1030, 360],
   [1052, 980],
@@ -59,7 +60,7 @@ const FRAME: Poly = [
   [70, 1830],
   [24, 1080],
 ];
-const ABOVE: Poly = [
+export const ABOVE: Poly = [
   [0, 0],
   [1080, 0],
   [1030, 360],
@@ -67,8 +68,8 @@ const ABOVE: Poly = [
 ];
 // The king's head: its neck centred in the dark collar of the body layer, the neck's
 // cut end below the collar's front edge (measured from the body layer, in canvas px).
-const HEAD = { x: 713, y: 333, w: 340 };
-const COLLAR_FRONT: Poly = [
+export const HEAD = { x: 713, y: 333, w: 340 };
+export const COLLAR_FRONT: Poly = [
   [0, 0],
   [1080, 0],
   [1080, 751],
@@ -82,8 +83,8 @@ const COLLAR_FRONT: Poly = [
   [0, 708],
 ];
 const pts = (p: Poly) => p.map((q) => q.join(",")).join(" ");
-const clip = (p: Poly) => `polygon(${p.map(([x, y]) => `${x}px ${y}px`).join(",")})`;
-const outer = (p: Poly, d: number) => {
+export const clip = (p: Poly) => `polygon(${p.map(([x, y]) => `${x}px ${y}px`).join(",")})`;
+export const outer = (p: Poly, d: number) => {
   const cx = p.reduce((a, q) => a + q[0], 0) / p.length;
   const cy = p.reduce((a, q) => a + q[1], 0) / p.length;
   return pts(p.map(([x, y]) => [x + ((x - cx) / Math.hypot(x - cx, y - cy)) * d, y + ((y - cy) / Math.hypot(x - cx, y - cy)) * d]));
