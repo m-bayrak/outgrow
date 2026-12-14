@@ -1,7 +1,7 @@
 # Handover · parables · 2026-12-14 · claude · claude/parables-concept-frames-3ca41e (after SHOT 5)
 
 ## Now
-- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5, 7–12 stills are approved; `Shots2to12` (SHOT 2 → 12, 8.9 s) is the latest draft, waiting for the owner's review. SHOT 13 (office, "Show us the one left.") starts at 9.9 s.
+- The pebbles parable is made shot by shot. Each shot is staged in code from Codex plates. SHOT 1–4 are approved as half-size drafts; SHOT 5, 7–12 stills are approved; `Shots2to12` (SHOT 2 → 12, 8.9 s) is the latest draft, approved. SHOT 13 (office, "Show us the one left.") starts at 9.9 s.
 - Timeline: SHOT 3 now lasts 0.8 s, so everything after it is 0.3 s later than in BRIEF (SHOT 4 = 2.6–4.3 s).
 - Inserts: only SHOT 5 (X-ray, 0.8 s, 4.3–5.1 s) plus SHOT 7 B (her view, 0.5 s, 5.1–5.6 s); SHOT 6 dropped; SHOT 8 at 5.6 s (BRIEF decisions).
 - Not pushed; nothing is on `main` yet. Keep working on this branch.
@@ -42,7 +42,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- The owner's review of the `Shots2to12` draft.
+- SHOT 12 is done (draft approved).
 - Then SHOT 13 (office, "SHOW US THE ONE LEFT.", 9.9 s): spec in `prompts/2026-12-11-pebbles-concept-frames.md`; its composition repeats across eras in SHOT 14, so fix it first.
 
 ## Traps
