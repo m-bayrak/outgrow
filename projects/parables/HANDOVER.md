@@ -51,4 +51,6 @@
 - Hands: palm toward the viewer, fingers pointing right, thumb up = a LEFT hand. Mirroring changes the hand and moves the arm to the other shoulder. Hands turn only partly (owner). For a new pose, ask Codex to EDIT the existing hand layer.
 - Ask Codex for margins: plates that touch the canvas edge get cut. Keep the right 12% strip and the bottom 22% free of key elements.
 - A still hold reads as dead; keep a slow push-in or something breathing.
+- Zooming a raster plate past ~1.3 looks soft and cropped (SHOT 9 at 2x). For red-dimension line art, go vector: trace with `prep-vector9.py` or ask Codex for an SVG of stroked lines (it wrote a clean one for the bag, `f9d`).
+- Codex in the cloud saves to its own sandbox (`/workspace/...`); ask it to push files to a `codex/...` branch of m-bayrak/outgrow, then take them by file (`git checkout origin/<branch> -- <paths>`).
 - Give the owner feedback in text first, before acting on a critique. Ask for images by PNG path. Scrub `/Users/...` paths from saved prompts (the SHOT 4 palm prompt still has some).
