@@ -628,7 +628,7 @@
       "date": "2026-12-14",
       "parent": "q18",
       "group": "Refuse",
-      "status": "proposed",
+      "status": "chosen",
       "image": "media/parables/studies/f8a.jpg",
       "source": "projects/parables/references/images/pebbles-shot-08-a-father-centre.png",
       "note": "Concept for SHOT 8: two guards cross their spears over the sweating father with his empty sand purse; the king's ringed hand holds the plum bag at the right, her hand reaches in from the lower left. Reads at thumbnail size; the frame sits higher than ours."
@@ -640,10 +640,22 @@
       "date": "2026-12-14",
       "parent": "q18",
       "group": "Refuse",
-      "status": "proposed",
+      "status": "explored",
       "image": "media/parables/studies/f8b.jpg",
       "source": "projects/parables/references/images/pebbles-shot-08-b-hand-foreground.png",
       "note": "Concept for SHOT 8 with her hand and the plum bag large in front and the father and guards small behind. Her move is strong, but the father and the spear X are too small to read on a phone."
+    },
+    {
+      "id": "q19",
+      "title": "Refuse: Dad's jailed — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "f8a",
+      "group": "Refuse",
+      "status": "proposed",
+      "image": "media/parables/studies/q19.jpg",
+      "source": "projects/parables/references/images/pebbles-shot08-refuse-sheet.jpg",
+      "note": "SHOT 8 from concept A itself, scaled 0.88 and lowered so the father's head clears our frame. A jolt on the cut, a 7 % push drifting from the father toward the bag, one more bead of sweat running off his face; caption in code. Her hand does not move: it is baked into the picture."
     }
   ]
 }

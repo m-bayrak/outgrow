@@ -1761,7 +1761,7 @@
           "date": "2026-12-14",
           "parent": "q18",
           "group": "Refuse",
-          "status": "proposed",
+          "status": "chosen",
           "image": "media/parables/studies/f8a.jpg",
           "source": "projects/parables/references/images/pebbles-shot-08-a-father-centre.png",
           "note": "Concept for SHOT 8: two guards cross their spears over the sweating father with his empty sand purse; the king's ringed hand holds the plum bag at the right, her hand reaches in from the lower left. Reads at thumbnail size; the frame sits higher than ours.",
@@ -1783,7 +1783,7 @@
           "date": "2026-12-14",
           "parent": "q18",
           "group": "Refuse",
-          "status": "proposed",
+          "status": "explored",
           "image": "media/parables/studies/f8b.jpg",
           "source": "projects/parables/references/images/pebbles-shot-08-b-hand-foreground.png",
           "note": "Concept for SHOT 8 with her hand and the plum bag large in front and the father and guards small behind. Her move is strong, but the father and the spear X are too small to read on a phone.",
@@ -1797,6 +1797,18 @@
               "text": "Make 2 concept images for SHOT 8 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it.\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-shot-01-b1-over-shoulder.png — frame 0: the palace (teal wall, cream arches), the style, the floating frame, the girl's orange clothes and braid.\n2. projects/parables/references/images/pebbles-shot-07-b0-her-view-clean.png — SHOT 7, the shot just before this one: the king's ringed hand on the plum bag, his fist, her orange sleeve at the lower left.\n3. projects/parables/src/claude/public/f0/png/bag.png — MASTER for the KING'S PLUM VELVET DRAWSTRING BAG (pink rim, drawstring, two tassels).\n4. projects/parables/references/images/pebbles-sheet-01b-f-editorial.png — the drawing manner (direction F) and the FATHER: very tall, thin, stooped, sand-coloured tunic, a huge EMPTY SAND-COLOURED PURSE. Two bags in this shot, never mixed up: the father holds HIS SAND PURSE, open and empty; the girl reaches for the KING'S PLUM BAG.\n\nThe shot, earthly world, the palace, inside the floating frame: two palace guards in plain crimson-and-cream uniforms (no faces in detail, simple, a little comic, not menacing) cross their long spears in an X in front of the tall thin father, who holds his huge empty sand purse open and sweats (drops as in the sheet's \"father sweating\"). In the foreground, close to the lens and enlarged by the wide-angle look, the girl's orange hand with her orange sleeve is ALREADY reaching for the king's plum bag (from reference 3), which hangs from the king's crimson sleeve and ringed hand entering from the right edge (lemon ring on the ring finger). She does not hesitate: fingers open, calm, sure.\n\nFloating frame: as in frame 0, black around it with the thin white contour line, its TOP EDGE at about 19–22% of the canvas height (about 370–420 px) and its bottom at about 95%; tilted 1–3 degrees. Leave the black area above the frame EMPTY: NO TEXT AT ALL anywhere (the caption is added later in code).\n\nComposition: the father's face and the spear X read on a phone thumbnail; the bag and her hand big. Keep the right 12% strip free of faces and the bag; her hand may enter through the lower-left corner. Keep a clear margin so no key element touches the canvas edge.\n\nMake 2 separate images, one per alternative, vertical 9:16, 1080 x 1920:\n  A — the father in the centre, the guards' spears forming an X over his chest; her hand enters from the lower left, reaching up toward the plum bag at the right.\n  B — her hand and the plum bag large in the foreground, sharp; the father and the guards small behind, flatter and paler (soft, as if out of focus), the spear X still readable.\n\nBefore saving, check: the father holds the SAND purse, the girl reaches for the PLUM bag; the king's ring on the ring finger; no text anywhere; the frame's top edge at about 20% of the height. Save as projects/parables/references/images/pebbles-shot-08-a-father-centre.png and pebbles-shot-08-b-hand-foreground.png and tell me the full paths."
             }
           ]
+        },
+        {
+          "id": "q19",
+          "title": "Refuse: Dad's jailed — stills",
+          "author": "claude",
+          "date": "2026-12-14",
+          "parent": "f8a",
+          "group": "Refuse",
+          "status": "proposed",
+          "image": "media/parables/studies/q19.jpg",
+          "source": "projects/parables/references/images/pebbles-shot08-refuse-sheet.jpg",
+          "note": "SHOT 8 from concept A itself, scaled 0.88 and lowered so the father's head clears our frame. A jolt on the cut, a 7 % push drifting from the father toward the bag, one more bead of sweat running off his face; caption in code. Her hand does not move: it is baked into the picture."
         }
       ]
     },
