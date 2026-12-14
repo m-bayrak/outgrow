@@ -43,6 +43,18 @@ const Shots2345: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → SHOT 7 (4.1 s + 0.5 s): the draft for timing her view after the X-ray (SHOT 6 is dropped).
+const Shots23457: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={246}>
+      <Shots2345 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={30}>
+      <HerView />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -58,6 +70,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="RedBag" component={RedBag} {...{ ...still, durationInFrames: 48 }} />
     <Composition id="Shots234" component={Shots234} {...{ ...still, durationInFrames: 198 }} />
     <Composition id="Shots2345" component={Shots2345} {...{ ...still, durationInFrames: 246 }} />
+    <Composition id="Shots23457" component={Shots23457} {...{ ...still, durationInFrames: 276 }} />
     <Composition id="HerView" component={HerView} {...{ ...still, durationInFrames: 30 }} />
     <Composition id="XRay" component={XRay} {...{ ...still, durationInFrames: 48 }} />
     <Composition id="RulesWink" component={RulesWink} {...{ ...still, durationInFrames: 102 }} />
