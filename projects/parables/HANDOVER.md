@@ -2,7 +2,7 @@
 
 ## Now
 - Making the pebbles parable shot by shot, each in code from Codex plates. SHOT 1–3 are done at draft stage.
-- SHOT 4 (2.6–4.3 s, 1.7 s; SHOT 3 now 0.8 s): stills `q16` approved; half-size draft `src/claude/out/shots234-draft.mp4` (composition `Shots234` = `Shots23` + `RulesWink`, local) waits for the owner's review.
+- SHOT 4 (2.6–4.3 s, 1.7 s; SHOT 3 now 0.8 s): stills `q16` and the half-size draft `Shots234` (= `Shots23` + `RulesWink`, 3.3 s, local `src/claude/out/shots234-draft.mp4`) approved. SHOT 4 is done.
 
 ## Approved
 - Style F, elongated editorial (`s1f`); frame 0 = B, over her shoulder (`f1b1`).
@@ -29,8 +29,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- The owner reviews the `Shots234` draft.
-- After approval: a half-size draft joined after `Shots23`.
+- SHOT 5 (the brief's 5.3 s row, "Refuse: Dad's jailed.", now ~4.3 s on): Codex concepts first, then stills, then a draft joined after `Shots234`.
 
 ## Traps
 - Ask Codex for margins: plates that touch the canvas edge get cut (SHOT 3's tassel).
