@@ -2,8 +2,9 @@
 // velvet bag seen from above (concept B, references/images/pebbles-shot-03-b-from-above.png)
 // as one family of closed white contour lines around the two black pebbles; the
 // soul strikes the outer ring from the left, the lines flash orange and a ripple
-// runs inward to the pebbles, which rattle. The pebbles start exactly where the
-// era burst (EraBurst) leaves them, so the cut lands on them.
+// runs inward to the pebbles, which rattle. Laid out as concept B: the island of
+// rings centred on the pebbles, the bag's side hanging below it, a big knot on the
+// rim. (A first take kept the pebbles where SHOT 2 leaves them; it read less clearly.)
 // Built from the outgrow-style reference recipes: contour field, push, wave, sparks.
 
 import React, { useMemo } from "react";
@@ -30,28 +31,28 @@ const WHITE = "#ffffff";
 const ORANGE = "#ff6a00";
 const LINE_W = 2.4;
 
-// Where SHOT 2 leaves the pebbles (screen pixels, centres) and their size there.
+// The pebbles side by side in the middle of the bag, as in concept B.
 const PEB: Vec[] = [
-  { x: 543, y: 1298 },
-  { x: 546, y: 1451 },
+  { x: 448, y: 1000 },
+  { x: 618, y: 1040 },
 ];
-const PEB_ROT = [-12, -8];
-const PEB_W = 126;
+const PEB_ROT = [-14, -9];
+const PEB_W = 165;
 const PEB_IMG = { file: "f0/png/pebble.png", size: [1024, 1024], box: [354, 399, 669, 627] } as const;
 
-// The contour field: inner rings hug the two pebbles; outer rings open upward,
-// so the island reads as the inside of a bag seen from above and a little in front.
+// The contour field: inner rings hug the two pebbles; the outer ones open a little
+// upward, so the island reads as the open mouth of a bag seen from above.
 const LINES = 20;
 const SAMPLES = 480;
-const PAIR: Vec = { x: 545, y: 1375 };
-const RIM_C: Vec = { x: 535, y: 1100 };
+const PAIR: Vec = { x: 533, y: 1022 };
+const RIM_C: Vec = { x: 515, y: 960 };
 const ringCentre = (u: number): Vec => ({ x: lerp(PAIR.x, RIM_C.x, Math.pow(u, 1.3)), y: lerp(PAIR.y, RIM_C.y, Math.pow(u, 1.3)) });
-const ringRx = (u: number) => lerp(108, 430, Math.pow(u, 0.92));
-const ringRy = (u: number) => lerp(178, 620, Math.pow(u, 0.92));
+const ringRx = (u: number) => lerp(178, 470, Math.pow(u, 0.95));
+const ringRy = (u: number) => lerp(98, 400, Math.pow(u, 0.95));
 /** Gathers at the rim: soft lobes grow toward the outside, a pinch toward the knot. */
-const KNOT_THETA = -0.95;
+const KNOT_THETA = 0.55;
 const gather = (u: number, theta: number) => {
-  const lobes = 0.05 * Math.pow(u, 2.2) * Math.sin(9 * theta + 0.6) + 0.025 * Math.pow(u, 1.6) * Math.sin(5 * theta - 1.1);
+  const lobes = 0.07 * Math.pow(u, 1.8) * Math.sin(6 * theta + 0.9) + 0.03 * Math.pow(u, 1.5) * Math.sin(3 * theta - 0.4);
   const pinch = -0.07 * Math.pow(u, 2) * Math.exp(-Math.pow(angDist(theta, KNOT_THETA) / 0.22, 2));
   return 1 + lobes + pinch;
 };
@@ -63,7 +64,7 @@ const basePoint = (u: number, theta: number): Vec => {
 
 // The strike: the soul hits the outer ring on the left, just above the middle.
 const STRIKE_T = -0.05; // a moment before the cut, so frame 0 is already action
-const HIT_THETA = Math.PI + 0.32;
+const HIT_THETA = Math.PI + 0.42;
 const HIT = basePoint(1, HIT_THETA);
 const HIT_DIR = { x: Math.cos(HIT_THETA), y: Math.sin(HIT_THETA) }; // outward from the bag
 const soulPos = (t: number): Vec => {
@@ -195,8 +196,28 @@ const cordLines = (soul: Vec, dt: number): string[] => {
   }
   return out;
 };
+/** The bag's side below the mouth: the rim's shape repeated lower and a little wider, hidden behind the mouth. */
+const BODY_LINES = 8;
+const bodyLines = (soul: Vec, dt: number): string[] => {
+  const out: string[] = [];
+  const c = ringCentre(1);
+  for (let k = 1; k <= BODY_LINES; k++) {
+    const pts: Vec[] = [];
+    for (let s = 0; s <= 240; s++) {
+      const theta = (s / 240) * TAU;
+      const p = basePoint(1, theta);
+      const d = Math.hypot(p.x - c.x, p.y - c.y) || 1;
+      const off = 32;
+      const q = { x: p.x + ((p.x - c.x) / d) * off, y: p.y + ((p.y - c.y) / d) * off };
+      const wide = 1 + 0.005 * k;
+      pts.push(press({ x: c.x + (q.x - c.x) * wide, y: q.y + 13 * k + 0.018 * k * Math.max(0, q.y - c.y) }, 0, soul, dt).p);
+    }
+    out.push(closedPath(pts));
+  }
+  return out;
+};
 const knotLoops = () =>
-  [0, 1, 2, 3].map((j) => ({ rx: 18 + 9 * j, ry: 13 + 7 * j, rot: -35 + 14 * j }));
+  [0, 1, 2, 3, 4].map((j) => ({ rx: 20 + 13 * j, ry: 15 + 10 * j, rot: -20 + 10 * j }));
 /** A hanging cord (three lines) ending in a tassel. */
 const tassel = (from: Vec, to: Vec, bend: number, sway: number) => {
   const mid = { x: (from.x + to.x) / 2 + bend, y: (from.y + to.y) / 2 };
@@ -207,17 +228,17 @@ const tassel = (from: Vec, to: Vec, bend: number, sway: number) => {
       const k = s / 30;
       const a = { x: lerp(from.x, mid.x, k), y: lerp(from.y, mid.y, k) };
       const b = { x: lerp(mid.x, to.x + sway, k), y: lerp(mid.y, to.y, k) };
-      pts.push({ x: lerp(a.x, b.x, k) + j * 6, y: lerp(a.y, b.y, k) });
+      pts.push({ x: lerp(a.x, b.x, k) + j * 8, y: lerp(a.y, b.y, k) });
     }
     cords.push(openPath(pts));
   }
   const end = { x: to.x + sway, y: to.y };
   const fringe: string[] = [];
   for (let j = 0; j < 7; j++) {
-    const fx = (j - 3) * 7;
-    fringe.push(openPath([{ x: end.x + fx * 0.45, y: end.y + 18 }, { x: end.x + fx * 1.25 + sway * 0.4, y: end.y + 92 }]));
+    const fx = (j - 3) * 10;
+    fringe.push(openPath([{ x: end.x + fx * 0.45, y: end.y + 18 }, { x: end.x + fx * 1.3 + sway * 0.4, y: end.y + 125 }]));
   }
-  const bind = [0, 1].map((j) => openPath([{ x: end.x - 13, y: end.y + 6 + j * 9 }, { x: end.x + 13, y: end.y + 6 + j * 9 }]));
+  const bind = [0, 1, 2].map((j) => openPath([{ x: end.x - 17, y: end.y + 4 + j * 9 }, { x: end.x + 17, y: end.y + 4 + j * 9 }]));
   return { cords, fringe, bind, end };
 };
 
@@ -239,9 +260,9 @@ const sparks = (t: number) => {
 
 // Camera: a small shake at the cut, then a push-in toward the pebbles.
 const camera = (t: number) => {
-  const zoom = 1 + 0.1 * outCubic(t / 0.5);
+  const zoom = 1 + 0.08 * outCubic(t / 0.5);
   const sh = 9 * Math.exp(-Math.max(0, t - STRIKE_T) / 0.05);
-  return { zoom, centre: { x: lerp(540, 545, outCubic(t / 0.5)), y: lerp(960, 1080, outCubic(t / 0.5)) }, shake: { x: sh * Math.sin(t * 190), y: sh * Math.cos(t * 150) } };
+  return { zoom, centre: { x: lerp(540, 530, outCubic(t / 0.5)), y: lerp(960, 1000, outCubic(t / 0.5)) }, shake: { x: sh * Math.sin(t * 190), y: sh * Math.cos(t * 150) } };
 };
 
 export const RedBag: React.FC = () => {
@@ -254,7 +275,7 @@ export const RedBag: React.FC = () => {
       const pts = buildLine(i, t);
       return { d: closedPath(pts), runs: orangeRuns(pts) };
     });
-    return { lines, cords: cordLines(soulPos(t), t - STRIKE_T) };
+    return { lines, cords: cordLines(soulPos(t), t - STRIKE_T), body: bodyLines(soulPos(t), t - STRIKE_T) };
   }, [t]);
 
   const cam = camera(t);
@@ -272,8 +293,8 @@ export const RedBag: React.FC = () => {
     return { x: ((p.x - HIT.x) / d) * 9 * s, y: ((p.y - HIT.y) / d) * 9 * s, r: 5 * s };
   });
   const sway = 6 * Math.sin(t * 9) * Math.exp(-t * 2);
-  const tl = tassel({ x: KNOT.x - 6, y: KNOT.y + 20 }, { x: KNOT.x + 40, y: KNOT.y + 250 }, 38, sway);
-  const tr = tassel({ x: KNOT.x + 10, y: KNOT.y + 18 }, { x: KNOT.x + 120, y: KNOT.y + 200 }, 30, sway * 1.3);
+  const tl = tassel({ x: KNOT.x - 10, y: KNOT.y + 30 }, { x: KNOT.x - 25, y: KNOT.y + 230 }, 30, sway);
+  const tr = tassel({ x: KNOT.x + 14, y: KNOT.y + 28 }, { x: KNOT.x + 50, y: KNOT.y + 190 }, 28, sway * 1.3);
 
   const [x0, y0, x1] = PEB_IMG.box;
   const ps = PEB_W / (x1 - x0);
@@ -292,6 +313,11 @@ export const RedBag: React.FC = () => {
         <g transform={camT}>
           <g>
             <g fill="none" strokeLinejoin="round" strokeLinecap="round" stroke={WHITE} strokeWidth={LINE_W}>
+              {scene.body.map((d, i) => (
+                <path key={`b${i}`} d={d} />
+              ))}
+              {/* the mouth hides the side behind it */}
+              <path d={scene.cords[2]} fill={RED} stroke="none" />
               {scene.lines.map((l, i) => (
                 <path key={i} d={l.d} />
               ))}
