@@ -2,7 +2,7 @@
 date: 2026-12-11
 author: claude
 tool: ChatGPT image generation
-used_for: ["s3"]
+used_for: ["s3","f4a1","f4a2","f4b"]
 ---
 
 # The pebbles parable — concept frame prompts

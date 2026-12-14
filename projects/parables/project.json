@@ -440,6 +440,42 @@
       "image": "media/parables/studies/q10.jpg",
       "source": "projects/parables/references/images/pebbles-shot03-strike-sheet.jpg",
       "note": "The 0.5 s cut on the approved bag: the last frame of SHOT 2, then eight frames. The soul strikes the rim at the upper left a moment before the cut, so frame 0 has sparks and a flash. The rings stack under the press and flash orange, the colour runs along them, a ripple reaches the pebbles at about 0.2 s and they rattle; a slight push-in. Bottom: at phone-feed size. The draft was approved by the owner."
+    },
+    {
+      "id": "f4a1",
+      "title": "Rules and wink — A1, medium shot",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q10",
+      "group": "Rules and wink",
+      "status": "proposed",
+      "image": "media/parables/studies/f4a1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-04-a1-medium.png",
+      "note": "The king in the middle, winking at us with a bead of sweat, his empty ringed palm held out; the girl at the left edge watches the palm along a dotted line; the courtiers behind. Reads well as a thumbnail, but the bag is sand-coloured instead of frame 0's plum bag with the pink rim."
+    },
+    {
+      "id": "f4a2",
+      "title": "Rules and wink — A2, medium shot with the pebbles",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q10",
+      "group": "Rules and wink",
+      "status": "explored",
+      "image": "media/parables/studies/f4a2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-04-a2-medium-pebbles.png",
+      "note": "The same staging with frame 0's plum bag, but two black pebbles and a white one lie on the open palm, which gives the trick away before SHOT 5, and the caption lost WHITE: and BLACK:."
+    },
+    {
+      "id": "f4b",
+      "title": "Rules and wink — B, close-up",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "q10",
+      "group": "Rules and wink",
+      "status": "proposed",
+      "image": "media/parables/studies/f4b.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-04-b-close.png",
+      "note": "The king's face fills the frame in the frozen wink with the sweat bead; his ringed hand holds the bag in the foreground; the girl stands small at the upper left. The bag is sand-coloured again, and she does not look at his hand."
     }
   ]
 }
