@@ -8,6 +8,7 @@ import { XRay } from "./pebbles/XRay";
 import { HerView } from "./pebbles/HerView";
 import { Refuse } from "./pebbles/Refuse";
 import { Attention } from "./pebbles/Attention";
+import { Macro } from "./pebbles/Macro";
 
 // SHOT 2 (0.8 s) cut into SHOT 3 (0.5 s): the draft for timing the cut.
 const Shots23: React.FC = () => (
@@ -99,6 +100,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots23457" component={Shots23457} {...{ ...still, durationInFrames: 276 }} />
     <Composition id="Shots234578" component={Shots234578} {...{ ...still, durationInFrames: 318 }} />
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
+    <Composition id="Macro" component={Macro} {...{ ...still, durationInFrames: 18 }} />
     <Composition id="Attention" component={Attention} {...{ ...still, durationInFrames: 72 }} />
     <Composition id="Refuse" component={Refuse} {...{ ...still, durationInFrames: 42 }} />
     <Composition id="HerView" component={HerView} {...{ ...still, durationInFrames: 30 }} />

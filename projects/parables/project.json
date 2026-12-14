@@ -788,6 +788,18 @@
       "image": "media/parables/studies/f11c.jpg",
       "source": "projects/parables/references/images/pebbles-shot-11-c-top-down.png",
       "note": "Concept for SHOT 11 from a high angle: shockwave rings in a path of mixed pebbles, the black one at the centre, the girl at the top. Close to SHOT 12, the top-down plan insert."
+    },
+    {
+      "id": "q22",
+      "title": "Pebble macro — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "f10a",
+      "group": "Pebble macro",
+      "status": "proposed",
+      "image": "media/parables/studies/q22.jpg",
+      "source": "projects/parables/references/images/pebbles-shot10-macro-sheet.jpg",
+      "note": "SHOT 10 from concept 10A itself: a jolt on the cut and a hard push into the pebble between her fingertips over 0.3 s."
     }
   ]
 }
