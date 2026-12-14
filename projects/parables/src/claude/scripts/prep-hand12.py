@@ -8,7 +8,7 @@ from scipy import ndimage as nd
 
 a = np.asarray(Image.open(sys.argv[1]).convert("RGB")).astype(int)
 d = lambda c: np.abs(a - c).sum(2)
-core = (d([253, 173, 116]) < 30) | (d([253, 96, 1]) < 40) | (d([100, 35, 10]) < 45)
+core = (d([253, 173, 116]) < 14) | (d([253, 96, 1]) < 40) | (d([100, 35, 10]) < 45)
 core[:, 840:] = False
 core[1200:] = False
 l, n = nd.label(core)
