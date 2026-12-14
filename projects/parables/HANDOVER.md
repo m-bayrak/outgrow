@@ -37,7 +37,7 @@
 
 ## Next
 - SHOT 8 is done (draft approved).
-- Then SHOT 9, red dimension: the lines of attention slide from her fingers to the bag, led by the soul; cuts speed up 6.2 → 6.8 → 7.2 s (spec "SHOT 9" in `prompts/2026-12-11-pebbles-concept-frames.md`; BRIEF times +0.3 s). Drawn in code like SHOT 3 (`RedBag.tsx`).
+- SHOT 9 concept message sent (`prompts/2026-12-14-pebbles-shot09-attention-codex.md`). SHOT 9, red dimension: the lines of attention slide from her fingers to the bag, led by the soul; cuts speed up 6.2 → 6.8 → 7.2 s (spec "SHOT 9" in `prompts/2026-12-11-pebbles-concept-frames.md`; BRIEF times +0.3 s). Drawn in code like SHOT 3 (`RedBag.tsx`).
 
 ## Traps
 - Codex cannot keep an edit pixel-aligned with its source: when a layer is split off, take the edited plate as the new base rather than A.
