@@ -357,7 +357,7 @@ export const RedBag: React.FC<{ still?: boolean }> = ({ still = false }) => {
     <AbsoluteFill style={{ backgroundColor: RED }}>
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute" }}>
         <defs>
-          <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+          <filter id="soft" filterUnits="userSpaceOnUse" x={-200} y={-200} width={1480} height={2320}>
             <feGaussianBlur stdDeviation="3" />
           </filter>
         </defs>
