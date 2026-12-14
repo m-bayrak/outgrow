@@ -724,7 +724,7 @@
       "date": "2026-12-14",
       "parent": "f9b2",
       "group": "Attention",
-      "status": "chosen",
+      "status": "superseded",
       "image": "media/parables/studies/q21.jpg",
       "source": "projects/parables/references/images/pebbles-shot09-attention-sheet.jpg",
       "note": "SHOT 9 from the clean plate: the soul sparks at her pinch, slides into the mouth, down past the pebbles and out along the stream to the field; the lines flash orange behind it. Three framings, cuts at 0.5 and 0.85 s; the field flares at the end."
@@ -884,6 +884,17 @@
       "image": "media/parables/studies/q25.jpg",
       "source": "projects/parables/references/images/pebbles-shot12-lost-sheet-b.jpg",
       "note": "SHOT 12 with her hand instead of the reticle: it hovers over three black pebbles in turn, cannot tell which one is hers, pulls back; a \"?\" pops."
+    },
+    {
+      "id": "q26",
+      "title": "Lines of attention — vector stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "q21",
+      "status": "proposed",
+      "image": "media/parables/studies/q26.jpg",
+      "source": "projects/parables/references/images/pebbles-shot09-attention-vector-sheet.jpg",
+      "note": "SHOT 9 redrawn in vector: the plate's white lines traced (sharp at the 2x close-up), our red #8a0c13 as in SHOT 3, frame 0's pebbles; the lines themselves turn orange behind the soul, with a soft glow and a fading trail."
     }
   ]
 }

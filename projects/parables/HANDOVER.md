@@ -15,7 +15,7 @@
 - SHOT 12, lost: a 0.5 s insert after the turn (9.4–9.9 s, BRIEF decision); clean plate of 12B (`f12b0`) and her hand cut out of 12B (`scripts/prep-hand12.py`): the hand searches, "?" pops; stills `q25`.
 - SHOT 10, macro: concept 10A as the plate (`f10a`), push-in; stills `q22`.
 - SHOT 11, the turn: Codex's clean plate of 11A (`f11a0`), fall and impact in code, caption SHE DROPPED HERS.; stills `q23`. 11C (`f11c`) is kept for SHOT 12.
-- SHOT 9, attention: Codex's clean plate with a pinch (`f9b2`), soul and orange trail in code; stills `q21`. Concept C (`f9c`, two places in the bag) is kept for the 12.4 s beat.
+- SHOT 9, attention: vector lines traced from Codex's pinch plate (`f9b2`), soul and orange lines in code; stills `q26`. Concept C (`f9c`, two places in the bag) is kept for the 12.4 s beat.
 - SHOT 8, refuse: Codex's plate A0 (concept A `f8a` without her hand) plus her hand as a separate reaching layer; stills `q20`.
 - SHOT 7 B, her view: plate B0 (`f7b0`) with B1's notes drawn in code; stills `q18`. The bulges stay as Codex drew them (owner). SHOT 6 dropped.
 - Figurative characters come from generated images, never hand-coded SVG. The ring is on the ring finger (BRIEF).
@@ -31,7 +31,7 @@
 - `src/claude/src/pebbles/XRay.tsx`, `scripts/prep-xray.py`: SHOT 5 and the script that splits concept A into `public/f5` (git-ignored; rerun it after a fresh checkout).
 - `src/claude/src/pebbles/HerView.tsx`, `scripts/prep-plate.py`: SHOT 7 and the script that extends a concept past its own frame (`public/f7`, git-ignored; rerun after a fresh checkout).
 - `src/claude/src/pebbles/Macro.tsx`, `Turn.tsx`, `Lost.tsx`: SHOT 10, 11 and 12 (`public/f10`, `public/f11`, `public/f12`, git-ignored, made with `scripts/prep-plate.py` from `pebbles-shot-10-a-macro-side.png`, `pebbles-shot-11-a0-ground-clean.png` and `pebbles-shot-12-b-zoom.png`).
-- `src/claude/src/pebbles/Attention.tsx`, `scripts/prep-glow.py`: SHOT 9 (`public/f9`, git-ignored, from `references/images/pebbles-shot-09-b0-attention-hand-variant.png`).
+- `src/claude/src/pebbles/Attention.tsx`, `attentionLines.ts`, `scripts/prep-vector9.py`: SHOT 9 (`public/f9`, git-ignored, from `references/images/pebbles-shot-09-b0-attention-hand-variant.png`).
 - `src/claude/src/pebbles/Refuse.tsx`: SHOT 8; `public/f8` (git-ignored) = `plate0.png` from `prep-plate.py` on `references/images/pebbles-shot-08-a0-plate.png` + the hand from `prep-layers.py public/f8`.
 - `src/claude/scripts/prep-layers.py`: keys the #00ff00 plates. Run it with `uv run -q --with pillow --with numpy python scripts/prep-layers.py public/<dir>`. The keyed plates sit in `public/f0`–`f4`, which is git-ignored.
 

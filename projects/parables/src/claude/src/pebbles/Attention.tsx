@@ -1,19 +1,28 @@
 // SHOT 9 (6.3–7.5 s, 1.2 s at 60 fps): red dimension, the lines of attention.
-// The picture is Codex's clean plate of concept B with the new pinch gesture
-// (references/images/pebbles-shot-09-b0-attention-hand-variant.png, study f9b); scripts/prep-glow.py
-// gives public/f9/plate.png and glow.png (its lines in orange). The soul is drawn here: it sparks
-// at her pinch, slides into the bag's mouth, down through the bag past the two black pebbles and
-// out along the stream onto the field of pebbles. Lines flash orange where it passes, a fading trail
-// behind it. Three framings with cuts that speed up (0.5 s, 0.35 s, 0.35 s): her hand at the mouth,
-// the bag, the whole path to the field.
+// Drawn in vector after Codex's clean plate of concept B with the new pinch gesture
+// (references/images/pebbles-shot-09-b0-attention-hand-variant.png, study f9b): scripts/prep-vector9.py traces
+// its white lines into attentionLines.ts, so they stay sharp at any zoom; the ground is our red, the two
+// pebbles in the bag are frame 0's. The soul sparks at her pinch, slides into the bag's mouth, down through
+// the bag past the two black pebbles and out along the stream onto the field of pebbles. The lines themselves
+// turn orange where it passes (an orange copy under a travelling mask), with a soft glow and a fading trail.
+// Three framings with cuts that speed up (0.5 s, 0.35 s, 0.35 s): her hand at the mouth, the bag, the whole
+// path to the field.
 
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { LINES } from "./attentionLines";
 
-const RED = "#910213"; // the plate's own ground
+const RED = "#8a0c13"; // the red dimension, as in SHOT 3
 const ORANGE = "#ff6a00";
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 type P = [number, number];
+// the two black pebbles in the bag (plate coordinates, width), drawn with frame 0's pebble
+const PEBBLES: [number, number, number][] = [
+  [480, 945, 138],
+  [614, 985, 142],
+];
+const PEB = { w: 315, h: 228, x: 354, y: 399 }; // the pebble's box inside f0/png/pebble.png (1024 px)
+const ALL = LINES.join("");
 
 // The soul's path in plate coordinates: the pinch, the mouth, down through the bag, the stream, the field.
 const PATH: P[] = [
@@ -68,42 +77,61 @@ export const Attention: React.FC = () => {
   const cut = CUTS.find((c) => t < c.to) ?? CUTS[2];
   const k = interpolate(t, [cut.from, cut.to], [0, 1], cl);
   const [s, cx, cy] = cut.cam[0].map((v, i) => v + (cut.cam[1][i] - v) * k);
-  const cam: React.CSSProperties = { position: "absolute", left: 0, top: 0, width: 1080, height: 1920, transformOrigin: "0 0", transform: `translate(${540 - cx * s}px, ${960 - cy * s}px) scale(${s})` };
+  const camT = `translate(${540 - cx * s} ${960 - cy * s}) scale(${s})`;
 
   const u = progress(t);
   const soul = along(u);
   const born = interpolate(t, [0.04, 0.14], [0, 1], { ...cl, easing: Easing.out(Easing.back(3)) });
-  // the orange flash: a bright spot at the soul and a fading trail behind it
+  // the orange flash: a travelling mask, bright at the soul with a fading trail behind it
   const N = 14;
   const trail = Array.from({ length: N }, (_, i) => {
     const [x, y] = along(u - i * 0.035);
-    const a = (1 - i / N) * born;
-    return `radial-gradient(circle at ${x}px ${y}px, rgba(0,0,0,${a}) 0px, rgba(0,0,0,${a}) ${80 - i * 3}px, transparent ${170 - i * 6}px)`;
+    return { x, y, r: 170 - i * 6, a: (1 - i / N) * born };
   });
   // when the soul reaches the field, the pebbles there flash
   const field = interpolate(t, [1.0, 1.2], [0, 1], { ...cl, easing: Easing.out(Easing.quad) });
-  if (field > 0) trail.push(`radial-gradient(circle at 160px 1420px, rgba(0,0,0,1) 0px, rgba(0,0,0,${field}) ${80 + 260 * field}px, transparent ${160 + 520 * field}px)`);
-  const mask = trail.join(", ");
 
   return (
     <AbsoluteFill style={{ backgroundColor: RED, overflow: "hidden" }}>
-      <div style={cam}>
-        <Img src={staticFile("f9/plate.png")} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920 }} />
-        <Img
-          src={staticFile("f9/glow.png")}
-          style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, WebkitMaskImage: mask, maskImage: mask }}
-        />
-        <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
-          <defs>
-            <radialGradient id="halo">
-              <stop offset="0" stopColor={ORANGE} stopOpacity={0.95} />
-              <stop offset="0.35" stopColor={ORANGE} stopOpacity={0.45} />
-              <stop offset="1" stopColor={ORANGE} stopOpacity={0} />
-            </radialGradient>
-          </defs>
+      <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+        <defs>
+          <radialGradient id="halo">
+            <stop offset="0" stopColor={ORANGE} stopOpacity={0.95} />
+            <stop offset="0.35" stopColor={ORANGE} stopOpacity={0.45} />
+            <stop offset="1" stopColor={ORANGE} stopOpacity={0} />
+          </radialGradient>
+          <radialGradient id="dot">
+            <stop offset="0" stopColor="#fff" />
+            <stop offset="0.45" stopColor="#fff" />
+            <stop offset="1" stopColor="#fff" stopOpacity={0} />
+          </radialGradient>
+          <mask id="trail" maskUnits="userSpaceOnUse" x={-200} y={-200} width={1480} height={2320}>
+            {trail.map((p, i) => (p.a > 0 ? <circle key={i} cx={p.x} cy={p.y} r={p.r} fill="url(#dot)" opacity={p.a} /> : null))}
+            {field > 0 && <circle cx={160} cy={1420} r={160 + 520 * field} fill="url(#dot)" opacity={Math.min(1, field * 1.4)} />}
+          </mask>
+          <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+            <feGaussianBlur stdDeviation={18} />
+          </filter>
+        </defs>
+        <g transform={camT}>
+          <g transform="scale(0.3333333)">
+            <path d={ALL} fill="#fff" />
+          </g>
+          <g mask="url(#trail)">
+            <g transform="scale(0.3333333)" filter="url(#glow)" opacity={0.8}>
+              <path d={ALL} fill={ORANGE} />
+            </g>
+            <g transform="scale(0.3333333)">
+              <path d={ALL} fill={ORANGE} />
+            </g>
+          </g>
+          {PEBBLES.map(([x, y, w], i) => {
+            const k = w / PEB.w;
+            return <image key={i} href={staticFile("f0/png/pebble.png")} x={x - (PEB.x + PEB.w / 2) * k} y={y - (PEB.y + PEB.h / 2) * k} width={1024 * k} height={1024 * k} />;
+          })}
           {born > 0 && <Soul at={soul} t={t} s={born / Math.sqrt(s)} />}
-        </svg>
-      </div>
+        </g>
+      </svg>
     </AbsoluteFill>
   );
 };
