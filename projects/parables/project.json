@@ -388,10 +388,22 @@
       "date": "2026-12-14",
       "parent": "f3b",
       "group": "Red dimension",
-      "status": "proposed",
+      "status": "superseded",
       "image": "media/parables/studies/q6.jpg",
       "source": "projects/parables/references/images/pebbles-shot03-red-bag-plate-sheet.jpg",
       "note": "SHOT 3 built from a clean plate of concept B made by Codex (no soul, orange or pebbles), scaled to 61.5% so the tassels stay clear of the phone's right-edge buttons. In code: the plate resampled per pixel so the soul dents the rim and a ripple bends the lines, the lines tinted orange where the strike and ripple pass, the soul, sparks and SHOT 2's pebbles on top. The plate's bag touches its left and right edges, so the outer rim and one tassel are cut straight."
+    },
+    {
+      "id": "q7",
+      "title": "Red dimension, the bag drawn in code from B's outline — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "q6",
+      "group": "Red dimension",
+      "status": "proposed",
+      "image": "media/parables/studies/q7.jpg",
+      "source": "projects/parables/references/images/pebbles-shot03-red-bag-traced-sheet.jpg",
+      "note": "The bag drawn in code again, but with concept B's shape: the empty centre and outer silhouette measured from Codex's clean plate (scripts/bag-outline.py), 19 evenly spaced unbroken rings between them, a bold rim, 5 lines of the bag's side below it, the knot and both tassels whole and inside the frame. The strike, travelling orange, ripple and rattling pebbles act on each line."
     }
   ]
 }
