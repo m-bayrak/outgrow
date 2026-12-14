@@ -1423,7 +1423,7 @@
           "date": "2026-12-14",
           "parent": "q6",
           "group": "Red dimension",
-          "status": "proposed",
+          "status": "superseded",
           "image": "media/parables/studies/q7.jpg",
           "source": "projects/parables/references/images/pebbles-shot03-red-bag-traced-sheet.jpg",
           "note": "The bag drawn in code again, but with concept B's shape: the empty centre and outer silhouette measured from Codex's clean plate (scripts/bag-outline.py), 19 evenly spaced unbroken rings between them, a bold rim, 5 lines of the bag's side below it, the knot and both tassels whole and inside the frame. The strike, travelling orange, ripple and rattling pebbles act on each line."
@@ -1435,7 +1435,7 @@
           "date": "2026-12-14",
           "parent": "q7",
           "group": "Red dimension",
-          "status": "proposed",
+          "status": "superseded",
           "image": "media/parables/studies/q8.jpg",
           "source": "projects/parables/references/images/pebbles-shot03-red-bag-approval.jpg",
           "note": "After the owner's review of q7: the knot is now rope (outlined tubes): two cords come out from under the rim, pass through three coils in a diagonal row and hang to tassels with bound heads and fanned fringe. The bag's side is its own family of smooth arcs on a round belly, crowding toward the bottom edge, not copies of the gathered rim. 15 rings, thicker lines. Left: the still; middle: concept B; right: the knot close; bottom: both at phone-feed size."
@@ -1447,10 +1447,10 @@
           "date": "2026-12-14",
           "parent": "q8",
           "group": "Red dimension",
-          "status": "proposed",
+          "status": "chosen",
           "image": "media/parables/studies/q9.jpg",
           "source": "projects/parables/references/images/pebbles-shot03-red-bag-approval-b.jpg",
-          "note": "After the owner's review of q8 (knot kept): the bag's bottom was almost as wide as the mouth, so it did not read as the bottom. It is now a rounded cup about 70 % of the mouth's width, drawn under the mouth and showing below it from about eight to four o'clock, its smooth lines crowding toward the bottom edge. Left: the still; right: concept B; bottom: both at phone-feed size."
+          "note": "After the owner's review of q8 (knot kept): the bag's bottom was almost as wide as the mouth, so it did not read as the bottom. It is now a rounded cup about 70 % of the mouth's width, drawn under the mouth and showing below it from about eight to four o'clock, its smooth lines crowding toward the bottom edge. Left: the still; right: concept B; bottom: both at phone-feed size. Approved by the owner."
         }
       ]
     },
