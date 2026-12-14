@@ -2033,6 +2033,40 @@
           "image": "media/parables/studies/q22.jpg",
           "source": "projects/parables/references/images/pebbles-shot10-macro-sheet.jpg",
           "note": "SHOT 10 from concept 10A itself: a jolt on the cut and a hard push into the pebble between her fingertips over 0.3 s."
+        },
+        {
+          "id": "f11a0",
+          "title": "The turn, A: clean plate",
+          "author": "codex",
+          "date": "2026-12-14",
+          "parent": "f11a",
+          "group": "The turn",
+          "status": "chosen",
+          "image": "media/parables/studies/f11a0.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-11-a0-ground-clean.png",
+          "note": "Codex's clean plate of 11A: the falling pebble and the burst removed, the path calm, so the fall and the impact are animated in code.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot10-11-turn-codex.md",
+              "title": "Pebbles SHOT 10 and 11 — the pebble macro and the turn, concepts",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make 5 concept images for SHOT 10 and SHOT 11 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it (earthly world).\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-shot-01-b1-over-shoulder.png — frame 0: the palace, the style, the floating frame, the girl.\n2. projects/parables/src/claude/public/f0/png/girl.png — MASTER for the girl: her face, long dark braid, orange clothes.\n3. projects/parables/src/claude/public/f0/png/pebble.png — MASTER for the black pebble: matte #111111 flattened oval, one small white highlight.\n4. projects/parables/references/images/pebbles-shot-08-a0-plate.png — SHOT 8: the palace floor, the guards, the father, the king's crimson sleeve and ringed hand, his PLUM bag (never the father's sand purse).\n5. projects/parables/references/images/pebbles-shot-09-b0-attention-hand-variant.png — SHOT 9, just before: her thinking ends on a field of countless pebbles; the palace path now must be that field in the earthly world.\n\nEvery image: vertical 9:16, 1080 x 1920, inside the floating frame (black around it, the thin white contour line), the frame's TOP EDGE at about 19–22% of the height (about 370–420 px), its bottom at about 95%; the black area above the frame EMPTY. NO TEXT anywhere (captions are added in code). Keep the right 12% strip free of faces and the key pebble. Keep clear margins: no key element touches the canvas edge.\n\nSHOT 10 — extreme macro: ONE black pebble (reference 3) held between the girl's closed fingertips, filling most of the frame; the warm orange of her sleeve glowing at the edge; the fingertips just starting to open.\n  10A — side view, the pebble at the centre, a thin crack of light between the opening fingers.\n  10B — from below, the pebble huge against a dark teal palace ceiling.\n\nSHOT 11 — THE TURN: one calm, deliberate move. The girl lets the black pebble fall onto a palace path covered with countless pebbles (mixed grey-brown, cream and dark), where it will be lost. She is calm, eyes on the king, not on the pebble. The tiny pebble lands with a meteor-sized, comic impact: a shockwave ring in the path, a little burst of dust, neighbouring pebbles jumping.\n  11A — GROUND LEVEL: the camera on the path, the falling pebble large and close above the impact, the girl tall behind it (reference 2), her open hand at the top.\n  11B — SIDE VIEW, ONE MOTION: a single sweeping motion trail from the plum bag (upper left) through her closed fingers to the impact point (lower right); the king at the right edge, eyes wide.\n  11C — TOP-DOWN: from directly above, the path of countless pebbles fills the frame, the impact shockwave rings at the centre, the girl's orange shoulder and hand at the top edge.\n\nSave as projects/parables/references/images/pebbles-shot-10-a-macro-side.png, pebbles-shot-10-b-macro-below.png, pebbles-shot-11-a-ground.png, pebbles-shot-11-b-one-motion.png and pebbles-shot-11-c-top-down.png and tell me the full paths."
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "title": "The turn — stills",
+          "author": "claude",
+          "date": "2026-12-14",
+          "parent": "f11a0",
+          "group": "The turn",
+          "status": "proposed",
+          "image": "media/parables/studies/q23.jpg",
+          "source": "projects/parables/references/images/pebbles-shot11-turn-sheet.jpg",
+          "note": "SHOT 11 on the clean plate: frame 0's pebble falls from under her open hand toward the camera and lands at 0.6 s with a starburst, a shockwave ring, dust and neighbours jumping; then it lies on the path. Caption SHE DROPPED HERS., DROPPED in orange."
         }
       ]
     },

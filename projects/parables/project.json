@@ -800,6 +800,30 @@
       "image": "media/parables/studies/q22.jpg",
       "source": "projects/parables/references/images/pebbles-shot10-macro-sheet.jpg",
       "note": "SHOT 10 from concept 10A itself: a jolt on the cut and a hard push into the pebble between her fingertips over 0.3 s."
+    },
+    {
+      "id": "f11a0",
+      "title": "The turn, A: clean plate",
+      "author": "codex",
+      "date": "2026-12-14",
+      "parent": "f11a",
+      "group": "The turn",
+      "status": "chosen",
+      "image": "media/parables/studies/f11a0.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-11-a0-ground-clean.png",
+      "note": "Codex's clean plate of 11A: the falling pebble and the burst removed, the path calm, so the fall and the impact are animated in code."
+    },
+    {
+      "id": "q23",
+      "title": "The turn — stills",
+      "author": "claude",
+      "date": "2026-12-14",
+      "parent": "f11a0",
+      "group": "The turn",
+      "status": "proposed",
+      "image": "media/parables/studies/q23.jpg",
+      "source": "projects/parables/references/images/pebbles-shot11-turn-sheet.jpg",
+      "note": "SHOT 11 on the clean plate: frame 0's pebble falls from under her open hand toward the camera and lands at 0.6 s with a starburst, a shockwave ring, dust and neighbours jumping; then it lies on the path. Caption SHE DROPPED HERS., DROPPED in orange."
     }
   ]
 }

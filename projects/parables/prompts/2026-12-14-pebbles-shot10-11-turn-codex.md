@@ -2,7 +2,7 @@
 date: 2026-12-14
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: ["f10a","f10b","f11a","f11b","f11c"]
+used_for: ["f10a","f10b","f11a","f11b","f11c","f11a0"]
 ---
 
 # Pebbles SHOT 10 and 11 — the pebble macro and the turn, concepts
