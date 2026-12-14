@@ -69,6 +69,18 @@ const Shots234578: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → SHOT 9 (5.3 s + 1.2 s): the draft for timing the lines of attention after "Refuse".
+const Shots2345789: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={318}>
+      <Shots234578 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={72}>
+      <Attention />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -86,6 +98,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2345" component={Shots2345} {...{ ...still, durationInFrames: 246 }} />
     <Composition id="Shots23457" component={Shots23457} {...{ ...still, durationInFrames: 276 }} />
     <Composition id="Shots234578" component={Shots234578} {...{ ...still, durationInFrames: 318 }} />
+    <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Attention" component={Attention} {...{ ...still, durationInFrames: 72 }} />
     <Composition id="Refuse" component={Refuse} {...{ ...still, durationInFrames: 42 }} />
     <Composition id="HerView" component={HerView} {...{ ...still, durationInFrames: 30 }} />
