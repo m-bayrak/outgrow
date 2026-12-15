@@ -37,7 +37,7 @@ const King: React.FC<{ wink: boolean; headTurn: number; sweat: number; sweatY: n
 };
 
 /** A bead of sweat: a cream-white drop with a thin ink edge. */
-const Sweat: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }) => (
+export const Sweat: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }) => (
   <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       <path d="M0 -22 C 6 -10, 13 0, 13 9 C 13 17, 7 22, 0 22 C -7 22, -13 17, -13 9 C -13 0, -6 -10, 0 -22 Z" fill="#f4f1ea" stroke={C.ink} strokeWidth={2.5} />

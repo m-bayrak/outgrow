@@ -983,10 +983,21 @@
       "author": "claude",
       "date": "2026-12-15",
       "parent": "f13a1",
-      "status": "proposed",
+      "status": "superseded",
       "image": "media/parables/studies/q29.jpg",
       "source": "projects/parables/references/images/pebbles-shot13-office-sheet.jpg",
       "note": "SHOT 13 from plates A1 and B1: A holds 1.2 s with a jolt and a slow push toward her fingertip, then cuts to B, the big pointing hand and the envelope, on \"one left\". Caption SHOW US THE ONE LEFT."
+    },
+    {
+      "id": "q30",
+      "title": "Office — Show us the one left, in motion",
+      "author": "claude",
+      "date": "2026-12-15",
+      "parent": "q29",
+      "status": "proposed",
+      "image": "media/parables/studies/q30.jpg",
+      "source": "projects/parables/references/images/pebbles-shot13-office-sheet-b.jpg",
+      "note": "The plates cut into layers: in A her arm jabs toward the envelope, the colleagues lean in, steam rises from their cups; in B her finger taps twice, the colleagues lean closer and a bead of sweat pops on the boss."
     }
   ]
 }
