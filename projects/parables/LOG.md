@@ -183,3 +183,11 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-15 · claude · claude/parables-concept-frames-3ca41e
 - The owner chose palace model sheet 2 as the canon: studies `s4a` (explored), `s4b` (chosen), BRIEF decision with the heights; the generation prompt file put into the site format.
 - SHOT 18 (palace, 19.0 s) concept message for the local Codex, 2 variants each: A "Debt forgiven." (torn note, father), B "Wedding cancelled." (ring, sulking king, the girl leaving), C the wide version: `prompts/2026-12-15-pebbles-shot18-palace-codex.md`. Open: the owner runs it.
+
+## 2026-12-15 · codex · claude/parables-concept-frames-3ca41e
+- Generated six independent SHOT 18 palace concepts with built-in image_gen from chosen palace model sheet 2, SHOT 1 B1 and SHOT 8 A (no rough four-era sheet): `references/images/pebbles-shot-18-{a1-debt,a2-debt,b1-ring,b2-ring,c1-wide,c2-wide}.png`, all 1080 × 1920. A has debt halves/father, B free rolling ring/sulking king/departing girl, C combines both. Targeted edits separated prop silhouettes, removed nails and reduced frame tilt; A/C purse-only edits restored the dark empty opening and cords. Prompts saved in `prompts/2026-12-15-pebbles-shot18-generation.md`; references index updated.
+- Visually reviewed all final concepts: no text, free plain ring (not on a hand), one girl braid, three-point crowns, sand purse held inverted overhead, note halves/ring separated from figures on plain sand. Open: owner choice; heights/perspective and tiny finger detail are generative approximations, some key props extend into lower 22%; inspect selected frame before animation. No montage/source changes, publication, commit or push.
+
+## 2026-12-15 · claude · claude/parables-concept-frames-3ca41e
+- The owner noticed that the cords and tassels of the king's bag are pink on model sheet 2; frame 0 and sheet 1 have them plum. Recoloured to frame 0's plum (`src/claude/scripts/fix-model-sheet-bag.py`) → `references/images/pebbles-model-sheet-palace-2-fixed.png`, study `s4c`, now the canon. The bag is not in SHOT 18.
+- Six SHOT 18 concepts from Codex reviewed for the owner; the choice is open.

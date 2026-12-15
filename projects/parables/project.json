@@ -1231,10 +1231,21 @@
       "date": "2026-12-15",
       "parent": "s2",
       "group": "Palace model sheet",
-      "status": "chosen",
+      "status": "superseded",
       "image": "media/parables/studies/s4b.jpg",
       "source": "projects/parables/references/images/pebbles-model-sheet-palace-2.png",
-      "note": "The clean canon for the palace, in place of Sheet 2: the father tallest, the girl a head over the king, two different courtiers, the king's plum bag and the father's sand purse impossible to mix up, the debt note whole and torn. Hand and ring still come from frame 0."
+      "note": "Chosen by the owner in place of Sheet 2; the pink cords of the king's bag are corrected in the next study: the father tallest, the girl a head over the king, two different courtiers, the king's plum bag and the father's sand purse impossible to mix up, the debt note whole and torn. Hand and ring still come from frame 0."
+    },
+    {
+      "id": "s4c",
+      "title": "Palace model sheet — 2, bag corrected",
+      "author": "claude",
+      "date": "2026-12-15",
+      "parent": "s4b",
+      "status": "chosen",
+      "image": "media/parables/studies/s4c.jpg",
+      "source": "projects/parables/references/images/pebbles-model-sheet-palace-2-fixed.png",
+      "note": "The canon for the palace cast and props. The cords and tassels of the king's bag are plum, as in frame 0; only the rim is pink. Hand and ring still come from frame 0."
     }
   ]
 }

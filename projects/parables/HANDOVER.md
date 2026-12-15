@@ -22,10 +22,10 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- SHOT 18 (palace): Codex concept message, 2 variants each; the father returns with his empty purse. Cast from the clean palace model sheet (`s4b`, `pebbles-model-sheet-palace-2.png`). Message `prompts/2026-12-15-pebbles-shot18-palace-codex.md` (A "Debt forgiven.", B "Wedding cancelled.", C wide), waiting for `pebbles-shot-18-{a,b,c}{1,2}-*.png`. Then the final words.
+- SHOT 18 (palace): Codex concept message, 2 variants each; the father returns with his empty purse. Cast from the clean palace model sheet (`s4c`, `pebbles-model-sheet-palace-2-fixed.png`). Message `prompts/2026-12-15-pebbles-shot18-palace-codex.md` (A "Debt forgiven.", B "Wedding cancelled.", C wide), waiting for `pebbles-shot-18-{a,b,c}{1,2}-*.png`. Then the final words.
 
 ## Traps
-- SHEET 2 (four eras) has wrong details that Codex copies: for the palace use `s4b` instead (heights in BRIEF 2026-12-15).
+- SHEET 2 (four eras) has wrong details that Codex copies: for the palace use `s4c` instead (heights in BRIEF 2026-12-15).
 - Codex plates start their frame at ~25% of the height: scale the plate so its frame fills ours; extending smears the top (SHOT 15).
 - Codex rarely keeps an edit aligned; when it does (C1), swap only the changed region, hard cut, no crossfade; never scale a feathered layer alone (doubled edges).
 - Two plates of one gag must start in the same state (SHOT 17 A showed the king already sunk: his head was replaced).
