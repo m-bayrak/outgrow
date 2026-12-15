@@ -2419,7 +2419,7 @@
           "date": "2026-12-15",
           "parent": "f15c",
           "group": "The gulp",
-          "status": "proposed",
+          "status": "chosen",
           "image": "media/parables/studies/f15c1.jpg",
           "source": "projects/parables/references/images/pebbles-shot-15-c1-gulp.png",
           "note": "C edited: mouth shut in a wavy line, cheeks puffed, eyebrows up, a gulp bump on the throat. Everything outside the face stays aligned with C, so the face can be swapped alone.",
@@ -2441,7 +2441,7 @@
           "date": "2026-12-15",
           "parent": "f15c",
           "group": "The gulp",
-          "status": "proposed",
+          "status": "explored",
           "image": "media/parables/studies/f15c2.jpg",
           "source": "projects/parables/references/images/pebbles-shot-15-c2-gulp.png",
           "note": "C edited: lips pressed and pulled to one side, one cheek puffed. Funnier, but the whole picture shifted against C.",
@@ -2455,6 +2455,17 @@
               "text": "Make 3 concept images for SHOT 15 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it (earthly world).\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-sheet-02-four-eras-f.png — the GAME SHOW row is the cast and props: the girl in her orange jumpsuit with a contestant badge and the long dark braid in front; the king as the host, tiny head with neat hair (no crown on his head), huge pear-shaped body in a crimson tuxedo with a bow tie, a crown-shaped lemon-yellow microphone, the heavy ring on his right hand; the studio audience in plum and teal; the small transparent lottery drum on its plum stand.\n2. projects/parables/references/images/pebbles-shot-13-a-office-eye-level-initial.png — the shot just before (the office): match its drawing manner, faces, colours and the king's face exactly.\n3. projects/parables/src/claude/public/f0/png/pebble.png — THE black pebble: matte #111111 flattened oval, one small white highlight. The pebble in this shot must look exactly like it, small (a fingertip in size).\n4. projects/parables/src/claude/public/f2/raw/pebbles-f2-show-container.png — the lottery drum's shape.\n\nEvery image: vertical 9:16, 1080 x 1920, inside the floating frame (black around it, the thin white contour line), the frame's TOP EDGE at about 19–22% of the height (about 370–420 px), its bottom at about 95%; the black area above the frame EMPTY. NO TEXT anywhere: no caption, no letters or numbers on the set, the drum, the podium or the badge, no screens with writing. Keep clear margins: no key element touches the canvas edge; keep faces and the pebble out of the right 12% strip and the bottom 22%.\n\nSHOT 15 — the GAME SHOW: \"BLACK.\" A TV studio, plum #4a1f3d and bulb yellow: a row of round light bulbs, one warm spotlight cone; flat shapes, generous dark space. The lottery drum has just given up ONE BLACK pebble; it lies on the king's open crimson-gloved palm (the ring visible on the glove) under the spotlight. The king as the host: his mouth OPEN to protest, his eyes sliding sideways toward the studio audience, who all stare back at him. Smug turned uneasy, comic, never menacing. The girl in her orange jumpsuit stands calmly at her contestant podium, eyes on him.\n  A — the pebble on his palm large and close in the foreground (wide-angle), the king's face behind it, his eyes sliding to the audience, the audience as a row of watching eyes along one side.\n  B — wide stage: the spotlight cone, the drum on its stand, the king with the pebble on his palm, the girl at her podium at the left, the audience in silhouette along the bottom.\n  C — close-up of the king's face, mouth open, eyes sliding sideways, the black pebble on his palm just in the lower part of the frame.\n\nSave as projects/parables/references/images/pebbles-shot-15-a-palm.png, pebbles-shot-15-b-wide-stage.png and pebbles-shot-15-c-close.png and tell me the full paths."
             }
           ]
+        },
+        {
+          "id": "q31",
+          "title": "Game show — BLACK. and the gulp",
+          "author": "claude",
+          "date": "2026-12-15",
+          "parent": "f15c1",
+          "status": "proposed",
+          "image": "media/parables/studies/q31.jpg",
+          "source": "projects/parables/references/images/pebbles-shot15-show-sheet.jpg",
+          "note": "SHOT 15 from plates A, C and C1: 0.5 s on the pebble glowing in the spotlight on his palm, then his face mid-protest; at 0.78 s he swallows it (the face swaps to C1 with a bump of the picture) and a bead of sweat pops. Caption BLACK."
         }
       ]
     },
