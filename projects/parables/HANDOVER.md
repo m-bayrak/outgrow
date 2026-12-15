@@ -22,7 +22,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- SHOT 18 (palace): Codex concept message, 2 variants each; the father returns with his empty purse. Before it, consider the clean model sheet (below). Then the final words.
+- SHOT 18 (palace): Codex concept message, 2 variants each; the father returns with his empty purse. First the clean palace model sheet (owner): message `prompts/2026-12-15-pebbles-model-sheet-palace-codex.md`, waiting for `pebbles-model-sheet-palace-{1,2}.png`. Then the final words.
 
 ## Traps
 - SHEET 2 (four eras) has wrong details that Codex copies: make a clean model sheet before shots that lean on it (BRIEF 2026-12-15).

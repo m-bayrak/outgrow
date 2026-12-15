@@ -173,3 +173,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Sheet `references/images/pebbles-shot17-court-sheet.jpg`, study `q33`. Lint clean. Open: the owner's review, then the `Shots2to17` draft.
 - Composition `Shots2to17` (`Shots2to16` 912 + `Court` 168 frames, 18.0 s) in `src/Root.tsx`; half-size draft `src/claude/out/shots2to17-draft.mp4` (local). Strip check: clean cuts red → courtroom and A → B, the drop and the face swap read without a double face. Lint clean. Open: the owner's review.
 - Owner approved the SHOT 17 stills (`q33` chosen) and the `Shots2to17` draft (18.0 s). SHOT 17 is done; next is SHOT 18 (palace, 19.0 s).
+- Clean palace model sheet before SHOT 18 (owner): message for the local Codex, 2 variants, `prompts/2026-12-15-pebbles-model-sheet-palace-codex.md`. Canon: frame 0 (king, bag, girl's face) and SHOT 8 (father), not SHEET 2. Open: the owner runs it.
