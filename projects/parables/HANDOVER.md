@@ -46,6 +46,7 @@
 - SHOT 13 (office, 9.9–12.0 s): `Office.tsx` from cloud Codex plates A1/B1 (`f13a1`, `f13b1`; `public/f13` via prep-plate then `scripts/prep-office13.py` for the layers, git-ignored), stills `q30`; draft `Shots2to13` (534 + 126 frames, 11.0 s) approved. Next: SHOT 15 (game show, "BLACK.", 12.0 s) and SHOT 14 (reveal across eras, A1's composition). Open question (owner): whether era cuts work in this form at all; decide when the whole piece is watchable. A1's composition is the master for SHOT 14.
 
 ## Traps
+- SHEET 2 (four eras) is a rough sheet with wrong details, and Codex copies them into shots: make a clean, corrected model sheet before the next shots that lean on it (BRIEF decision 2026-12-15).
 - Codex cannot keep an edit pixel-aligned with its source: when a layer is split off, take the edited plate as the new base rather than A.
 - Codex swaps props: in SHOT 4's concepts the plum bag became the father's sand purse. Name the king's plum bag and attach frame 0.
 - Hands: palm toward the viewer, fingers pointing right, thumb up = a LEFT hand. Mirroring changes the hand and moves the arm to the other shoulder. Hands turn only partly (owner). For a new pose, ask Codex to EDIT the existing hand layer.
