@@ -1211,6 +1211,30 @@
       "image": "media/parables/studies/q33.jpg",
       "source": "projects/parables/references/images/pebbles-shot17-court-sheet.jpg",
       "note": "SHOT 17 in code: a push over the jury toward the king; close on him, head up; he drops into the collar up to the eyes, the robe bounces, sweat pops, the eyes dart to the girl and back."
+    },
+    {
+      "id": "s4a",
+      "title": "Palace model sheet — 1",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "s2",
+      "group": "Palace model sheet",
+      "status": "explored",
+      "image": "media/parables/studies/s4a.jpg",
+      "source": "projects/parables/references/images/pebbles-model-sheet-palace-1.png",
+      "note": "The clean palace cast, first take: right heights and props, but the long tunic hides the father's legs and the king's red is brighter than in frame 0."
+    },
+    {
+      "id": "s4b",
+      "title": "Palace model sheet — 2",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "s2",
+      "group": "Palace model sheet",
+      "status": "chosen",
+      "image": "media/parables/studies/s4b.jpg",
+      "source": "projects/parables/references/images/pebbles-model-sheet-palace-2.png",
+      "note": "The clean canon for the palace, in place of Sheet 2: the father tallest, the girl a head over the king, two different courtiers, the king's plum bag and the father's sand purse impossible to mix up, the debt note whole and torn. Hand and ring still come from frame 0."
     }
   ]
 }

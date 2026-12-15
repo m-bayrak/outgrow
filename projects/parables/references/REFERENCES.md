@@ -58,6 +58,8 @@
 | `pebbles-shot-17-a1-clean-{1,2}.png`, `pebbles-shot-17-b1-clean-{1,2}.png`, `pebbles-shot-17-b1-up-{1,2}.png` (Codex, 2026-12-15) | Six SHOT 17 edits. Father/purse removed; B has six different amused adult jurors. Each raised-head state derives from its matching clean B, with SHOT 15 C1 as facial reference; no sweat in raised-head states. Generative edits, close visual alignment rather than pixel-identical registration. |
 | `pebbles-shot17-court-sheet.jpg` (Claude, 2026-12-15) | SHOT 17 stills sheet (study `q33`), composition `Court`. |
 
+| `pebbles-model-sheet-palace-1.png`, `pebbles-model-sheet-palace-2.png` (Codex, 2026-12-15) | Two corrected palace model-sheet candidates. Five figures share a floor; girl taller than bare-headed king, father taller than crown, courtiers lower. Canon from SHOT 1 / SHOT 8, not rough SHEET 2 faces. Three-point crowns, clarified five-digit ring hand, distinct bags, inverted empty father's purse, paired pebbles, intact and torn debt note. Height ratios are visually close rather than measured exact. Await owner choice before treating one sheet as sole canon. |
+
 ## External references (not stored)
 
 | Source | Specific lesson (with time ranges) |
