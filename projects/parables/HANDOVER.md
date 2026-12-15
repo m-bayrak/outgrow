@@ -22,7 +22,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- SHOT 18 (palace): Codex concept message, 2 variants each; the father returns with his empty purse. Cast from the clean palace model sheet (`s4d`, `pebbles-model-sheet-palace-3.png`). The owner chose A2 (`f18a2`) → B2 (`f18b2`). `Palace.tsx` (204 frames, 19.0–22.4 s) with layers by `scripts/prep-palace18.py`; stills `q34` wait for the owner. Then the draft `Shots2to18` (1080 + 204 = 1284 frames). Then the final words.
+- SHOT 18 (palace): Codex concept message, 2 variants each; the father returns with his empty purse. Cast from the clean palace model sheet (`s4d`, `pebbles-model-sheet-palace-3.png`). The owner chose A2 (`f18a2`) → B2 (`f18b2`). `Palace.tsx` (204 frames, 19.0–22.4 s) with layers by `scripts/prep-palace18.py`; stills `q34`; draft `Shots2to18` (1080 + 204 = 1284 frames, 21.4 s) waits for the owner. Then the final words.
 
 ## Traps
 - SHEET 2 (four eras) has wrong details that Codex copies: for the palace use `s4d` instead (heights in BRIEF 2026-12-15).

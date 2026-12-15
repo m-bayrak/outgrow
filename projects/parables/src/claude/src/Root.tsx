@@ -164,6 +164,18 @@ const Shots2to17: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → 18: adds the palace (204 frames, 19.0–22.4 s).
+const Shots2to18: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={912 + COURT_FRAMES}>
+      <Shots2to17 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={PALACE_FRAMES}>
+      <Palace />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -184,6 +196,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
     <Composition id="Shots2to12" component={Shots2to12} {...{ ...still, durationInFrames: 534 }} />
+    <Composition id="Shots2to18" component={Shots2to18} {...{ ...still, durationInFrames: 912 + COURT_FRAMES + PALACE_FRAMES }} />
     <Composition id="Shots2to17" component={Shots2to17} {...{ ...still, durationInFrames: 912 + COURT_FRAMES }} />
     <Composition id="Shots2to16" component={Shots2to16} {...{ ...still, durationInFrames: 912 }} />
     <Composition id="Shots2to15" component={Shots2to15} {...{ ...still, durationInFrames: 732 }} />

@@ -93,7 +93,8 @@ const FatherOver: React.FC<{ u: number }> = ({ u }) => (
 );
 
 // the ring's highlights run round the band: places on its outer face, with the turn of the pair there
-const BAND = { k: [0, 0.2, 0.45, 0.72, 1], x: [205, 152, 160, 198, 270], y: [1650, 1560, 1440, 1360, 1302], r: [92, 74, 46, 22, 0], s: [0.5, 0.8, 0.95, 1, 1] };
+// (k = 1: on top, as drawn; past it they slip over the far edge)
+const BAND = { k: [0, 0.2, 0.45, 0.72, 1, 1.3], x: [215, 152, 160, 198, 270, 352], y: [1672, 1560, 1440, 1360, 1302, 1262], r: [92, 74, 46, 22, 0, -14], s: [0.1, 0.75, 0.95, 1, 1, 0.1] };
 const Highlights: React.FC<{ k: number }> = ({ k }) => {
   const v = (a: number[]) => interpolate(k, BAND.k, a, cl);
   const mask = `url(${staticFile("f18/b-ringmask.png")})`;
@@ -146,7 +147,7 @@ const ShotB: React.FC<{ u: number }> = ({ u }) => {
           <Layer name="b-ringshade" />
           <div style={{ ...full, transformOrigin: "245px 1700px", transform: `translateY(${hop.toFixed(2)}px) rotate(${lean.toFixed(3)}deg)` }}>
             <Layer name="b-ring" />
-            {(p >= 1 || k <= 1) && <Highlights k={p >= 1 ? 1 : k} />}
+            {(p >= 1 || k <= 1.3) && <Highlights k={p >= 1 ? 1 : k} />}
           </div>
         </div>
       </div>
