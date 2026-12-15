@@ -2211,6 +2211,54 @@
           "image": "media/parables/studies/q28.jpg",
           "source": "projects/parables/references/images/pebbles-shot09-attention-codex-bag-sheet.jpg",
           "note": "SHOT 9 with Codex's vector bag: no stream lines left in the bag; the pebbles pour from its lower left and the bag squeezes a little as it pours."
+        },
+        {
+          "id": "f13a1",
+          "title": "Office, eye level — first take",
+          "author": "codex",
+          "date": "2026-12-15",
+          "parent": "q25",
+          "group": "Office",
+          "status": "proposed",
+          "image": "media/parables/studies/f13a1.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-13-a-office-eye-level-initial.png",
+          "note": "SHOT 13 by cloud Codex: the girl at the left third points at the envelope, the boss behind the desk, two colleagues lean in at the right; all four figures readable."
+        },
+        {
+          "id": "f13a",
+          "title": "Office, eye level",
+          "author": "codex",
+          "date": "2026-12-15",
+          "parent": "q25",
+          "group": "Office",
+          "status": "proposed",
+          "image": "media/parables/studies/f13a.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-13-a-office-eye-level.png",
+          "note": "Second take, the envelope moved up to 55% of the height: the figures shrink into the top third and the desk fills the lower half."
+        },
+        {
+          "id": "f13b1",
+          "title": "Office, close and low — first take",
+          "author": "codex",
+          "date": "2026-12-15",
+          "parent": "q25",
+          "group": "Office",
+          "status": "proposed",
+          "image": "media/parables/studies/f13b1.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-13-b-office-from-above-initial.png",
+          "note": "A low wide-angle take: her pointing hand big in front, the envelope large at the bottom, the boss's grin behind."
+        },
+        {
+          "id": "f13b",
+          "title": "Office, from above",
+          "author": "codex",
+          "date": "2026-12-15",
+          "parent": "q25",
+          "group": "Office",
+          "status": "proposed",
+          "image": "media/parables/studies/f13b.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-13-b-office-from-above.png",
+          "note": "Second take from above: a big hand and envelope on the desk, the four figures in a thin strip at the top."
         }
       ]
     },

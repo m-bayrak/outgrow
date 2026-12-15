@@ -2,7 +2,7 @@
 date: 2026-12-14
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: []
+used_for: ["f13a1","f13a","f13b1","f13b"]
 ---
 
 # Pebbles SHOT 13 — the office, "Show us the one left.", concepts
