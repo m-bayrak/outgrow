@@ -9,9 +9,9 @@ used_for: ["f15a","f15b","f15c"]
 
 Source request: `2026-12-15-pebbles-shot15-game-show-codex.md`. References supplied in its listed order. Local repository prefix omitted from stored prompts.
 
-## Prompt
+The first block is the generation of A; the layout corrections and B and C follow.
 
-### A — generation
+## Prompt
 
 ```text
 Create one concept illustration for Parables SHOT 15, earthly GAME SHOW. Use the four attached references in order: 1 GAME SHOW row for cast/costumes/props; 2 office still for exact drawing manner and facial identity especially king; 3 black pebble shape (ignore green background); 4 transparent lottery drum shape (ignore green background).
