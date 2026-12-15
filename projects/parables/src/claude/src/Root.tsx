@@ -177,6 +177,18 @@ const Shots2to18: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → 19: adds the final words (216 frames, 22.4–26.0 s).
+const Shots2to19: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={912 + COURT_FRAMES + PALACE_FRAMES}>
+      <Shots2to18 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={FINAL_FRAMES}>
+      <Final />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -197,6 +209,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
     <Composition id="Shots2to12" component={Shots2to12} {...{ ...still, durationInFrames: 534 }} />
+    <Composition id="Shots2to19" component={Shots2to19} {...{ ...still, durationInFrames: 912 + COURT_FRAMES + PALACE_FRAMES + FINAL_FRAMES }} />
     <Composition id="Shots2to18" component={Shots2to18} {...{ ...still, durationInFrames: 912 + COURT_FRAMES + PALACE_FRAMES }} />
     <Composition id="Shots2to17" component={Shots2to17} {...{ ...still, durationInFrames: 912 + COURT_FRAMES }} />
     <Composition id="Shots2to16" component={Shots2to16} {...{ ...still, durationInFrames: 912 }} />

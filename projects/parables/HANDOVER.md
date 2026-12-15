@@ -22,7 +22,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- SHOT 19, the final words (`Final.tsx`, 216 frames, 22.4–26.0 s): stills `q35` wait for the owner, red (`Final`) or black (`FinalBlack`) ground. Then the draft `Shots2to19` (1284 + 216 = 1500 frames, 25.0 s).
+- SHOT 19, the final words (`Final.tsx`, 216 frames, 22.4–26.0 s): stills `q35`, red ground (`Final`) chosen; draft `Shots2to19` (1284 + 216 = 1500 frames, 25.0 s) waits for the owner.
 - After that: the girl's walk in SHOT 18 B. The owner asked for a more realistic one, after the final words: one Codex sheet with 4–6 step phases of her skirt and legs only; head, torso, arms and braid stay from B2 and move in code (~12 poses per second).
 - Then the whole piece: add frame 0, decide on the era cuts and the loop (SHOT 20).
 
