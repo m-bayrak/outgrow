@@ -138,6 +138,18 @@ const Shots2to15: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → 16: adds the red dimension "one of each" (180 frames, 13.2–16.2 s).
+const Shots2to16: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={732}>
+      <Shots2to15 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={180}>
+      <Pair />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -158,6 +170,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
     <Composition id="Shots2to12" component={Shots2to12} {...{ ...still, durationInFrames: 534 }} />
+    <Composition id="Shots2to16" component={Shots2to16} {...{ ...still, durationInFrames: 912 }} />
     <Composition id="Shots2to15" component={Shots2to15} {...{ ...still, durationInFrames: 732 }} />
     <Composition id="Shots2to13" component={Shots2to13} {...{ ...still, durationInFrames: 660 }} />
     <Composition id="Pair" component={Pair} {...{ ...still, durationInFrames: 180 }} />
