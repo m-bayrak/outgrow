@@ -1,20 +1,20 @@
-# Handover · parables · 2026-12-15 · claude · claude/parables-concept-frames-3ca41e (after SHOT 16)
+# Handover · parables · 2026-12-15 · claude · claude/parables-concept-frames-3ca41e (after SHOT 17)
 
 ## Now
-- Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). Latest approved draft: `Shots2to16` (SHOT 2 → 13, 15, 16; 15.2 s; frame 0 / SHOT 1 is not in it). Next: SHOT 17, courtroom, "Unless His Majesty fancied confessing.", at 16.2 s.
+- Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). Latest approved draft: `Shots2to17` (SHOT 2 → 13, 15, 16, 17; 18.0 s; frame 0 / SHOT 1 is not in it). Next: SHOT 18, palace, "Debt forgiven. Wedding cancelled.", at 19.0 s.
 - Timeline vs the BRIEF beats table: +0.3 s (SHOT 3 is 0.8 s), +0.5 s (SHOT 12 insert), −1.2 s (SHOT 16 is 3.0 s). SHOT 6 dropped, SHOT 14 set aside; the owner doubts the era cuts in this form: decide on the whole piece.
 - Not pushed; nothing on `main`. Keep working on this branch.
 
 ## Approved (stills / study ids)
-- Style F (`s1f`), frame 0 (`f1b1`); SHOT 2 `q3`, 3 `q9`/`q10`, 4 `q16`, 5 `q17`, 7B `q18`, 8 `q20`, 9 `q28`, 10 `q22`, 11 `q23`, 12 `q25`, 13 `q30`, 15 `q31`, 16 `q32`.
+- Style F (`s1f`), frame 0 (`f1b1`); SHOT 2 `q3`, 3 `q9`/`q10`, 4 `q16`, 5 `q17`, 7B `q18`, 8 `q20`, 9 `q28`, 10 `q22`, 11 `q23`, 12 `q25`, 13 `q30`, 15 `q31`, 16 `q32`, 17 `q33`.
 - Figurative characters come from generated images, never hand-coded SVG; the red dimension is vector code. The ring is on the ring finger.
 - Codex concept messages ask for 2 variants of each option (owner).
 
 ## Files
-- `BRIEF.md` (beats, Decisions), `LOG.md`; `prompts/2026-12-11-pebbles-concept-frames.md`: SHARED STYLE + every shot spec (SHOT 17 next).
+- `BRIEF.md` (beats, Decisions), `LOG.md`; `prompts/2026-12-11-pebbles-concept-frames.md`: SHARED STYLE + every shot spec (SHOT 18 next).
 - Message pattern: local Codex `prompts/2026-12-15-pebbles-shot15-game-show-codex.md`; cloud Codex `prompts/2026-12-14-pebbles-shot13-office-codex.md`, *Cloud version*.
-- `src/claude/src/Root.tsx`: one composition per shot plus the chained drafts (`Shots2to16` = `Shots2to15` 732 + `Pair` 180 frames).
-- `src/claude/src/pebbles/`: `Office.tsx` (layers cut from plates: `scripts/prep-office13.py`), `Show.tsx` (two aligned plates, face swap), `Pair.tsx` (contours by marching squares, soul strike), `RedBag.tsx` (line recipes), `RulesWink.tsx` (`Floating`, `Sweat`), `Frame0Layers.tsx` (`FRAME`, `ABOVE`, pebble).
+- `src/claude/src/Root.tsx`: one composition per shot plus the chained drafts (`Shots2to17` = `Shots2to16` 912 + `Court` 168 frames).
+- `src/claude/src/pebbles/`: `Office.tsx` (layers cut from plates: `scripts/prep-office13.py`), `Show.tsx` (two aligned plates, face swap), `Court.tsx` (head, robe and eyes as layers: `scripts/prep-court17.py`), `Pair.tsx` (contours by marching squares, soul strike), `RedBag.tsx` (line recipes), `RulesWink.tsx` (`Floating`, `Sweat`), `Frame0Layers.tsx` (`FRAME`, `ABOVE`, pebble).
 - `src/claude/scripts/prep-plate.py`: extends a Codex plate past its own frame. `public/f*/` is git-ignored: rerun the prep scripts after a fresh checkout (sources named at the top of each shot's .tsx).
 
 ## How
@@ -22,13 +22,13 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- SHOT 17 (courtroom, 16.2–19.0 s, 168 frames): `Court.tsx` from Codex edits set 1 (`f17a3`, `f17b3`, `f17b5`), layers by `scripts/prep-court17.py`; stills `q33`; draft `Shots2to17` (`Shots2to16` 912 + `Court` 168 = 1080 frames, 18.0 s) waits for the owner.
-- Then SHOT 18 (palace, "Debt forgiven. Wedding cancelled.") and the final words.
+- SHOT 18 (palace): Codex concept message, 2 variants each; the father returns with his empty purse. Before it, consider the clean model sheet (below). Then the final words.
 
 ## Traps
 - SHEET 2 (four eras) has wrong details that Codex copies: make a clean model sheet before shots that lean on it (BRIEF 2026-12-15).
 - Codex plates start their frame at ~25% of the height: scale the plate so its frame fills ours; extending smears the top (SHOT 15).
 - Codex rarely keeps an edit aligned; when it does (C1), swap only the changed region, hard cut, no crossfade; never scale a feathered layer alone (doubled edges).
+- Two plates of one gag must start in the same state (SHOT 17 A showed the king already sunk: his head was replaced).
 - Cutting a layer from a plate: include its whole edge (a fingertip left behind showed in SHOT 13 B); place effects (steam) from measured points.
 - Literal numbers in a prompt ("envelope at 55%") can wreck the composition; first takes were often better.
 - Cloud Codex works from `main`: paste the style in, the owner attaches references, it pushes to `codex/...`; take files with `git checkout origin/<branch> -- <paths>`. Local Codex may add its own prompt file: fix it to the site format.
