@@ -3097,10 +3097,21 @@
           "author": "claude",
           "date": "2026-12-15",
           "parent": "f18b2",
-          "status": "proposed",
+          "status": "chosen",
           "image": "media/parables/studies/q34.jpg",
           "source": "projects/parables/references/images/pebbles-shot18-palace-sheet.jpg",
           "note": "SHOT 18 in code: the debt note flies in and tears, the father jumps with the empty purse, his hands breaking out over the frame; then the ring rolls to the sulking king and the girl walks out."
+        },
+        {
+          "id": "q35",
+          "title": "Final words — red or black ground",
+          "author": "claude",
+          "date": "2026-12-15",
+          "parent": "q34",
+          "status": "proposed",
+          "image": "media/parables/studies/q35.jpg",
+          "source": "projects/parables/references/images/pebbles-shot19-final-sheet.jpg",
+          "note": "SHOT 19 in code: two black pebbles in the pair of islands; on \"changed\" the soul strikes one into a white outline, then lands as the full stop. Shown on the red ground and on black."
         }
       ]
     },

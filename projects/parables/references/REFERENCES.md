@@ -66,6 +66,7 @@
 
 | `pebbles-shot-18-a0-room-{1,2}.png`, `pebbles-shot-18-b0-room-{1,2}.png` (Codex, 2026-12-15) | Clean background edits: A retains only the two clapping courtiers, removes father/purse/note; B retains king, removes girl/ring and their shadows. Two independent built-in image_gen takes per source. Generative plates have slight contour/frame drift; compare registration before layered animation. |
 | `pebbles-shot18-palace-sheet.jpg` (Claude, 2026-12-15) | SHOT 18 stills sheet (study `q34`), composition `Palace`. |
+| `pebbles-shot19-final-sheet.jpg` (Claude, 2026-12-15) | SHOT 19 stills sheet (study `q35`), compositions `Final` (red) and `FinalBlack`. |
 
 ## External references (not stored)
 

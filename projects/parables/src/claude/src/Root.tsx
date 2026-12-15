@@ -5,6 +5,7 @@ import { EraBurst } from "./pebbles/EraBurst";
 import { RedBag } from "./pebbles/RedBag";
 import { RulesWink } from "./pebbles/RulesWink";
 import { XRay } from "./pebbles/XRay";
+import { Final, FINAL_FRAMES } from "./pebbles/Final";
 import { HerView } from "./pebbles/HerView";
 import { Refuse } from "./pebbles/Refuse";
 import { Attention } from "./pebbles/Attention";
@@ -201,6 +202,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2to16" component={Shots2to16} {...{ ...still, durationInFrames: 912 }} />
     <Composition id="Shots2to15" component={Shots2to15} {...{ ...still, durationInFrames: 732 }} />
     <Composition id="Shots2to13" component={Shots2to13} {...{ ...still, durationInFrames: 660 }} />
+    <Composition id="Final" component={Final} defaultProps={{ ground: "red" as const }} {...{ ...still, durationInFrames: FINAL_FRAMES }} />
+    <Composition id="FinalBlack" component={Final} defaultProps={{ ground: "black" as const }} {...{ ...still, durationInFrames: FINAL_FRAMES }} />
     <Composition id="Palace" component={Palace} {...{ ...still, durationInFrames: PALACE_FRAMES }} />
     <Composition id="Court" component={Court} {...{ ...still, durationInFrames: COURT_FRAMES }} />
     <Composition id="Pair" component={Pair} {...{ ...still, durationInFrames: 180 }} />

@@ -4,6 +4,7 @@
 // The black pebble (frame 0's) drops into the left island; the right one is empty.
 // "SO HERS WAS WHITE." — the soul strikes the right island, the lines flash orange and a ripple rolls inward, and a
 // white outline of the missing pebble draws itself in its centre.
+// The pieces are exported for SHOT 19 (Final.tsx), where the pair returns.
 // Recipes from the outgrow-style skill and SHOT 3 (RedBag.tsx): contour field, push, travelling colour, wave, sparks.
 
 import React from "react";
@@ -12,24 +13,24 @@ import { fontFamily } from "./draw";
 
 export const PAIR_FRAMES = 180;
 
-type Vec = { x: number; y: number };
-const clamp = (v: number, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, v));
-const outCubic = (x: number) => 1 - Math.pow(1 - clamp(x), 3);
+export type Vec = { x: number; y: number };
+export const clamp = (v: number, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, v));
+export const outCubic = (x: number) => 1 - Math.pow(1 - clamp(x), 3);
 const inCubic = (x: number) => Math.pow(clamp(x), 3);
 const hash = (n: number) => {
   const s = Math.sin(n * 127.1 + 311.7) * 43758.5453;
   return s - Math.floor(s);
 };
-const f1 = (n: number) => n.toFixed(1);
+export const f1 = (n: number) => n.toFixed(1);
 
-const RED = "#8a0c13";
-const WHITE = "#ffffff";
-const ORANGE = "#ff6a00";
-const LINE_W = 3.6;
+export const RED = "#8a0c13";
+export const WHITE = "#ffffff";
+export const ORANGE = "#ff6a00";
+export const LINE_W = 3.6;
 
 // ---- the field and its contours (computed once) ----
-const L: Vec = { x: 318, y: 1150 };
-const R: Vec = { x: 762, y: 1150 };
+export const L: Vec = { x: 318, y: 1150 };
+export const R: Vec = { x: 762, y: 1150 };
 const A = 160; // island half-width at r = 1
 const B = 146;
 const ROT = (-8 / 180) * Math.PI;
@@ -137,18 +138,18 @@ const resample = (loop: Vec[], spacing = 6): Vec[] => {
   return q;
 };
 type Line = { pts: Vec[]; order: number }; // order 0 = innermost
-const LINES: Line[] = LEVELS.flatMap((lv, k) => contours(lv).map((loop) => ({ pts: resample(loop), order: k })));
+export const LINES: Line[] = LEVELS.flatMap((lv, k) => contours(lv).map((loop) => ({ pts: resample(loop), order: k })));
 
 // ---- the action ----
 const DROP = 0.0; // the black pebble lands in the left island
 const BEAT2 = 1.4; // "SO HERS WAS WHITE."
-const STRIKE = 1.6; // the soul strikes the right island
+export const STRIKE = 1.6; // the soul strikes the right island
 const HIT: Vec = { x: R.x + 150, y: R.y - 150 };
 const IN_DIR = (() => {
   const d = Math.hypot(R.x - HIT.x, R.y - HIT.y);
   return { x: (R.x - HIT.x) / d, y: (R.y - HIT.y) / d };
 })();
-const soulPos = (t: number): Vec => {
+export const soulPos = (t: number): Vec => {
   const dt = t - STRIKE;
   if (dt < 0) {
     const k = clamp(-dt / 0.22);
@@ -161,7 +162,7 @@ const WAVE_SPEED = 900;
 const WAVE_SIGMA = 60;
 
 type P = Vec & { orange: number };
-const shape = (line: Line, t: number): P[] => {
+export const shape = (line: Line, t: number): P[] => {
   const soul = soulPos(t);
   const ds = t - STRIKE;
   const dd = t - DROP;
@@ -204,8 +205,8 @@ const shape = (line: Line, t: number): P[] => {
     return { x: p.x, y: p.y, orange };
   });
 };
-const path = (pts: Vec[]) => pts.map((q, j) => `${j ? "L" : "M"}${f1(q.x)} ${f1(q.y)}`).join("") + "Z";
-const orangeRuns = (pts: P[]) => {
+export const path = (pts: Vec[]) => pts.map((q, j) => `${j ? "L" : "M"}${f1(q.x)} ${f1(q.y)}`).join("") + "Z";
+export const orangeRuns = (pts: P[]) => {
   const levels = 6;
   const runs: { d: string; level: number }[] = [];
   const n = pts.length;
@@ -223,7 +224,7 @@ const orangeRuns = (pts: P[]) => {
   }
   return runs;
 };
-const sparks = (t: number) => {
+export const sparks = (t: number) => {
   const dt = t - STRIKE;
   if (dt <= 0 || dt > 0.5) return [];
   const base = Math.atan2(-IN_DIR.y, -IN_DIR.x);
@@ -238,10 +239,10 @@ const sparks = (t: number) => {
 };
 
 // the black pebble: frame 0's drawing, cropped from its sheet
-const PEB_IMG = { file: "f0/png/pebble.png", size: 1024, box: [354, 399, 669, 627] } as const;
-const PEB_W = 150;
+export const PEB_IMG = { file: "f0/png/pebble.png", size: 1024, box: [354, 399, 669, 627] } as const;
+export const PEB_W = 150;
 // the white outline of the missing pebble (the same flattened oval)
-const OUTLINE = (() => {
+export const OUTLINE = (() => {
   const pts: Vec[] = [];
   for (let s = 0; s < 64; s++) {
     const a = (s / 64) * Math.PI * 2;
