@@ -161,3 +161,13 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-15 · claude · claude/parables-concept-frames-3ca41e
 - Codex's four SHOT 17 concepts filed as studies `f17a1`, `f17a2`, `f17b1`, `f17b2` (group "Courtroom", parent `q32`); its generation prompt file put into the site format. The owner chose A1 → B1 without the father (BRIEF decision).
 - Edit message for the local Codex: the father removed from both, a mixed jury in B1, and B1 with the king's head up (the state before he sinks), 2 variants each: section *The edits* in `prompts/2026-12-15-pebbles-shot17-courtroom-codex.md`. Open: the owner runs it.
+
+## 2026-12-15 · codex · claude/parables-concept-frames-3ca41e
+- Made six built-in image_gen edits, all 1080 × 1920: `references/images/pebbles-shot-17-a1-clean-{1,2}.png` (father/purse removed), `pebbles-shot-17-b1-clean-{1,2}.png` (father/purse removed; six distinct amused adult jurors; pupils upper right), and matching `pebbles-shot-17-b1-up-{1,2}.png` (head raised, whole face restored from SHOT 15 C1, no sweat). Each up state uses its matching clean B result. Up-1 received a pupil-only correction. Sources retained, no montage changes. Prompts saved in `prompts/2026-12-15-pebbles-shot17-clean-up-generation.md`; references index updated.
+- Visually reviewed all six: father/purse absent, distinct B jury, collar retained, raised heads do not cover juror/girl faces. Open: owner choice and alignment review before animation; generative outputs are not guaranteed pixel-identical outside edited regions, and head proportions/tilt are approximate. No commit, push or publication.
+
+## 2026-12-15 · claude · claude/parables-concept-frames-3ca41e
+- The owner chose set 1 of Codex's SHOT 17 edits; six edits filed as studies `f17a3`, `f17a4`, `f17b3`–`f17b6`, the generation prompt file put into the site format.
+- Composition `Court` (168 frames, 16.2–19.0 s, `src/pebbles/Court.tsx`), layers cut by `scripts/prep-court17.py` into `public/f17` (git-ignored). A, 1.0 s: a push over the jury to the king, the bench and jury as a nearer layer. B, 1.8 s: head up, a small stretch, a 0.2 s drop into the collar, the face swaps on landing, the robe bounces, sweat pops, the eyes dart to the girl and back. Caption: UNLESS HIS MAJESTY, then FANCIED CONFESSING. on the cut.
+- Plate A showed him already sunk, so he would have sunk twice: its head is replaced by the raised head from `b1-up-1`, scaled down behind the collar.
+- Sheet `references/images/pebbles-shot17-court-sheet.jpg`, study `q33`. Lint clean. Open: the owner's review, then the `Shots2to17` draft.

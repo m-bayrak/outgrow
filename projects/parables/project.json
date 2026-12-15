@@ -1128,6 +1128,89 @@
       "image": "media/parables/studies/f17b2.jpg",
       "source": "projects/parables/references/images/pebbles-shot-17-b2-collar.png",
       "note": "A diagonal version with lively eyes; the ring reads as a bracelet and the father looms right over the king."
+    },
+    {
+      "id": "f17a3",
+      "title": "The jury, no father — 1",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f17a1",
+      "group": "Courtroom, jury cleaned",
+      "status": "chosen",
+      "image": "media/parables/studies/f17a3.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-17-a1-clean-1.png",
+      "note": "A1 with the father and his purse removed; the king is now the only pale shape the eye goes to."
+    },
+    {
+      "id": "f17a4",
+      "title": "The jury, no father — 2",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f17a1",
+      "group": "Courtroom, jury cleaned",
+      "status": "explored",
+      "image": "media/parables/studies/f17a4.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-17-a1-clean-2.png",
+      "note": "The second take of the same edit, nearly identical."
+    },
+    {
+      "id": "f17b3",
+      "title": "Sunk, a mixed jury — 1",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f17b1",
+      "group": "Courtroom, collar cleaned",
+      "status": "chosen",
+      "image": "media/parables/studies/f17b3.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-17-b1-clean-1.png",
+      "note": "B1 without the father; six different jurors, amused; the king glances at them."
+    },
+    {
+      "id": "f17b5",
+      "title": "Head up — 1",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f17b1",
+      "group": "Courtroom, collar cleaned",
+      "status": "chosen",
+      "image": "media/parables/studies/f17b5.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-17-b1-up-1.png",
+      "note": "The moment before he sinks: the same picture with the head raised, aligned with the sunken state. Only the head is used."
+    },
+    {
+      "id": "f17b4",
+      "title": "Sunk, a mixed jury — 2",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f17b1",
+      "group": "Courtroom, collar cleaned",
+      "status": "explored",
+      "image": "media/parables/studies/f17b4.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-17-b1-clean-2.png",
+      "note": "The second take of the same edit."
+    },
+    {
+      "id": "f17b6",
+      "title": "Head up — 2",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f17b1",
+      "group": "Courtroom, collar cleaned",
+      "status": "explored",
+      "image": "media/parables/studies/f17b6.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-17-b1-up-2.png",
+      "note": "Heavy cheeks and a double chin make him another man; the robe also shifts slightly."
+    },
+    {
+      "id": "q33",
+      "title": "Courtroom — he sinks into his collar",
+      "author": "claude",
+      "date": "2026-12-15",
+      "parent": "f17b3",
+      "status": "proposed",
+      "image": "media/parables/studies/q33.jpg",
+      "source": "projects/parables/references/images/pebbles-shot17-court-sheet.jpg",
+      "note": "SHOT 17 in code: a push over the jury toward the king; close on him, head up; he drops into the collar up to the eyes, the robe bounces, sweat pops, the eyes dart to the girl and back."
     }
   ]
 }

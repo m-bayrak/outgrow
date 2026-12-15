@@ -55,6 +55,9 @@
 
 | `pebbles-shot-17-a1-jury.png`, `pebbles-shot-17-a2-jury.png`, `pebbles-shot-17-b1-collar.png`, `pebbles-shot-17-b2-collar.png` (Codex, 2026-12-15) | Courtroom concepts: two rear-jury compositions and two close-ups of the king hiding in his high collar. Father peeks over his empty cloth purse. Built-in image_gen, specified cast/shot references, one correction per take. Review frame placement, squared frame edges and more rounded facial styling in B. |
 
+| `pebbles-shot-17-a1-clean-{1,2}.png`, `pebbles-shot-17-b1-clean-{1,2}.png`, `pebbles-shot-17-b1-up-{1,2}.png` (Codex, 2026-12-15) | Six SHOT 17 edits. Father/purse removed; B has six different amused adult jurors. Each raised-head state derives from its matching clean B, with SHOT 15 C1 as facial reference; no sweat in raised-head states. Generative edits, close visual alignment rather than pixel-identical registration. |
+| `pebbles-shot17-court-sheet.jpg` (Claude, 2026-12-15) | SHOT 17 stills sheet (study `q33`), composition `Court`. |
+
 ## External references (not stored)
 
 | Source | Specific lesson (with time ranges) |

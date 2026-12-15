@@ -22,7 +22,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- SHOT 17 (courtroom): the owner chose A1 (`f17a1`, ~1 s) → B1 (`f17b1`, ~1.8 s), no father (BRIEF). Waiting for Codex edits (`pebbles-shot-17-{a1-clean,b1-clean,b1-up}-{1,2}.png`, message in `prompts/2026-12-15-pebbles-shot17-courtroom-codex.md`, *The edits*); then the owner picks and the shot is built: `b1-up` sinks to `b1-clean`.
+- SHOT 17 (courtroom, 16.2–19.0 s, 168 frames): `Court.tsx` from Codex edits set 1 (`f17a3`, `f17b3`, `f17b5`), layers by `scripts/prep-court17.py`; stills `q33` wait for the owner. Then the draft `Shots2to17` (`Shots2to16` 912 + `Court` 168 = 1080 frames) and the cut check.
 - Then SHOT 18 (palace, "Debt forgiven. Wedding cancelled.") and the final words.
 
 ## Traps

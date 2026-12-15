@@ -13,6 +13,7 @@ import { Turn } from "./pebbles/Turn";
 import { Lost } from "./pebbles/Lost";
 import { Office } from "./pebbles/Office";
 import { Show } from "./pebbles/Show";
+import { Court, COURT_FRAMES } from "./pebbles/Court";
 import { Pair } from "./pebbles/Pair";
 
 // SHOT 2 (0.8 s) cut into SHOT 3 (0.5 s): the draft for timing the cut.
@@ -173,6 +174,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2to16" component={Shots2to16} {...{ ...still, durationInFrames: 912 }} />
     <Composition id="Shots2to15" component={Shots2to15} {...{ ...still, durationInFrames: 732 }} />
     <Composition id="Shots2to13" component={Shots2to13} {...{ ...still, durationInFrames: 660 }} />
+    <Composition id="Court" component={Court} {...{ ...still, durationInFrames: COURT_FRAMES }} />
     <Composition id="Pair" component={Pair} {...{ ...still, durationInFrames: 180 }} />
     <Composition id="Show" component={Show} {...{ ...still, durationInFrames: 72 }} />
     <Composition id="Office" component={Office} {...{ ...still, durationInFrames: 126 }} />
