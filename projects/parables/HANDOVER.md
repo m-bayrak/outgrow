@@ -22,7 +22,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- SHOT 17 (courtroom, 16.2–19.0 s, 168 frames): `Court.tsx` from Codex edits set 1 (`f17a3`, `f17b3`, `f17b5`), layers by `scripts/prep-court17.py`; stills `q33` wait for the owner. Then the draft `Shots2to17` (`Shots2to16` 912 + `Court` 168 = 1080 frames) and the cut check.
+- SHOT 17 (courtroom, 16.2–19.0 s, 168 frames): `Court.tsx` from Codex edits set 1 (`f17a3`, `f17b3`, `f17b5`), layers by `scripts/prep-court17.py`; stills `q33`; draft `Shots2to17` (`Shots2to16` 912 + `Court` 168 = 1080 frames, 18.0 s) waits for the owner.
 - Then SHOT 18 (palace, "Debt forgiven. Wedding cancelled.") and the final words.
 
 ## Traps
