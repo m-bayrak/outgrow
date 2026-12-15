@@ -29,3 +29,19 @@ SHOT 15 — the GAME SHOW: "BLACK." A TV studio, plum #4a1f3d and bulb yellow: a
 
 Save as projects/parables/references/images/pebbles-shot-15-a-palm.png, pebbles-shot-15-b-wide-stage.png and pebbles-shot-15-c-close.png and tell me the full paths.
 ```
+
+## The gulp: C with the mouth shut
+
+The owner chose A then C: A carries "BLACK." (the pebble in the spotlight), C the swallowed denial. The gulp needs C with the mouth shut; the cut between the two states hides a small misalignment, and the edited plate becomes the base. Two variants, as the owner now asks. Sent to the local Codex as one message:
+
+```text
+Edit projects/parables/references/images/pebbles-shot-15-c-close.png in the repo <repo>. Keep EVERYTHING else exactly as it is: the frame, the camera, the king's head size and position, his body, the gloved hand with the black pebble and the ring, the microphone, the girl, the drum, the audience, the colours and the drawing manner; 1080 x 1920, no text.
+
+Change ONLY the king's mouth and eyes: he has just swallowed the protest. Mouth SHUT tight in a wobbly flat line, cheeks a little puffed, eyes still sliding sideways toward the audience, eyebrows raised in alarm; the throat above the bow tie shows a small gulp bump. Comic, uneasy, not angry. No sweat (it is added in code).
+
+Make 2 variants:
+  1 — mouth a tight wavy line, cheeks puffed.
+  2 — lips pressed together and pulled to one side, a nervous half-grimace.
+
+Save as projects/parables/references/images/pebbles-shot-15-c1-gulp.png and pebbles-shot-15-c2-gulp.png and tell me the full paths.
+```
