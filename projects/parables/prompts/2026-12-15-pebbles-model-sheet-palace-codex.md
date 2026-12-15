@@ -44,3 +44,21 @@ Flat colours, clean edges, one flat shadow tone per colour, no gradients, no tex
 Make 2 variants: the same content, two independent takes.
 Save as projects/parables/references/images/pebbles-model-sheet-palace-1.png and pebbles-model-sheet-palace-2.png and tell me the full paths.
 ```
+
+## The heights
+
+The owner: the girl and the father look short on the sheet. SHEET 2 fitted every figure into an equal cell, so all came out the same height; "true relative height" alone gave Codex no measure. Sent to the same Codex chat as an addition:
+
+```text
+A correction to the palace model sheet (pebbles-model-sheet-palace-1.png and -2.png). The girl and the father must be clearly TALL. If the two images are already made, edit both and change only the figures named here; if not, make them with this correction from the start.
+
+Relative heights, all standing on the same floor line. Take the king from the floor to the top of his bare head, without the crown, as 100:
+- THE KING: 100 to the top of his head, about 130 with the crown. Wide and low: his size is in his width.
+- THE GIRL: 125. She is a full head taller than the king. Long legs under the dress, long neck, small head: her head is about one ninth of her height.
+- THE FATHER: 140, measured as he stands, already stooped. He is the tallest of all, taller than the tip of the crown. Very long thin legs, long neck, small head, narrow shoulders.
+- COURTIER ONE, the woman: 112. COURTIER TWO, the young man: 118.
+
+Do not squeeze the figures to the same height and do not enlarge their heads. Make room by giving the top row about 65% of the sheet's height and making the details in the bottom row smaller. Nothing is cropped. Everything else stays as requested.
+
+Save under the same names (these two files are drafts, you may replace them) and tell me the full paths.
+```
