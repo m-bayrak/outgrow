@@ -2,7 +2,7 @@
 date: 2026-12-15
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: []
+used_for: ["f15a","f15b","f15c"]
 ---
 
 # Pebbles SHOT 15 — the game show, "BLACK.", concepts
