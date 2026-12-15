@@ -2923,7 +2923,7 @@
           "status": "chosen",
           "image": "media/parables/studies/f18b2.jpg",
           "source": "projects/parables/references/images/pebbles-shot-18-b2-ring.png",
-          "note": "The huge ring rolls to the sulking king, the girl walks out with a half-smile. Chosen for the second half; the father and a half of the note are added behind in code.",
+          "note": "The huge ring rolls to the sulking king, the girl walks out with a half-smile. Chosen for the second half.",
           "prompts": [
             {
               "file": "projects/parables/prompts/2026-12-15-pebbles-shot18-generation.md",

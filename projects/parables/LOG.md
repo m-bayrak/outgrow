@@ -193,3 +193,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Six SHOT 18 concepts from Codex reviewed for the owner; the choice is open.
 - The owner wants the whole bag of sheet 1 on sheet 2: `pebbles-model-sheet-palace-3.png` (`src/claude/scripts/fix-model-sheet-bag.py`, rewritten), study `s4d`, now the canon; `s4c` superseded.
 - SHOT 18: the owner chose A2 → B2 and asked for more of the father and the torn contract. Concepts filed as studies `f18a1`–`f18c2`. Proposed: A2 ~1.8 s, B2 with the father and a note half behind, cut from A2 in code. Message for the clean plates: section *The clean plates* in `prompts/2026-12-15-pebbles-shot18-palace-codex.md`. Open: the owner's yes and the plates.
+- The owner confirmed A2 → B2 as drawn: the father and the torn note are already in A2, so nothing is added to B2 (BRIEF decision). Open: the clean plates from Codex.
