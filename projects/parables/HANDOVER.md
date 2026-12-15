@@ -42,8 +42,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- SHOT 12 is done (draft approved).
-- Then SHOT 13 (office, "SHOW US THE ONE LEFT.", 9.9 s): spec in `prompts/2026-12-11-pebbles-concept-frames.md`; its composition repeats across eras in SHOT 14, so fix it first.
+- SHOT 13 (office, 9.9–12.0 s): `Office.tsx` from cloud Codex plates A1/B1 (`f13a1`, `f13b1`; `public/f13` via prep-plate, git-ignored), stills `q29` wait for the owner; then the draft `Shots2to13` (534 + 126 frames). A1's composition is the master for SHOT 14.
 
 ## Traps
 - Codex cannot keep an edit pixel-aligned with its source: when a layer is split off, take the edited plate as the new base rather than A.
@@ -52,5 +51,6 @@
 - Ask Codex for margins: plates that touch the canvas edge get cut. Keep the right 12% strip and the bottom 22% free of key elements.
 - A still hold reads as dead; keep a slow push-in or something breathing.
 - Zooming a raster plate past ~1.3 looks soft and cropped (SHOT 9 at 2x). For red-dimension line art, go vector: trace with `prep-vector9.py` or ask Codex for an SVG of stroked lines (it wrote a clean one for the bag, `f9d`).
+- Cloud Codex works from `main` (this branch is not pushed): paste the style in, the owner attaches the references, it pushes PNGs to a `codex/...` branch (SHOT 13 message, *Cloud version*). Literal numbers in a prompt ("envelope at 55%") can wreck its composition; its first takes were better.
 - Codex in the cloud saves to its own sandbox (`/workspace/...`); ask it to push files to a `codex/...` branch of m-bayrak/outgrow, then take them by file (`git checkout origin/<branch> -- <paths>`).
 - Give the owner feedback in text first, before acting on a critique. Ask for images by PNG path. Scrub `/Users/...` paths from saved prompts (the SHOT 4 palm prompt still has some).

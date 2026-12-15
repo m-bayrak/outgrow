@@ -11,6 +11,7 @@ import { Attention } from "./pebbles/Attention";
 import { Macro } from "./pebbles/Macro";
 import { Turn } from "./pebbles/Turn";
 import { Lost } from "./pebbles/Lost";
+import { Office } from "./pebbles/Office";
 
 // SHOT 2 (0.8 s) cut into SHOT 3 (0.5 s): the draft for timing the cut.
 const Shots23: React.FC = () => (
@@ -131,6 +132,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
     <Composition id="Shots2to12" component={Shots2to12} {...{ ...still, durationInFrames: 534 }} />
+    <Composition id="Office" component={Office} {...{ ...still, durationInFrames: 126 }} />
     <Composition id="Lost" component={Lost} {...{ ...still, durationInFrames: 30 }} />
     <Composition id="Turn" component={Turn} {...{ ...still, durationInFrames: 96 }} />
     <Composition id="Macro" component={Macro} {...{ ...still, durationInFrames: 18 }} />

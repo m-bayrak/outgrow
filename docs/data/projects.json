@@ -2219,10 +2219,20 @@
           "date": "2026-12-15",
           "parent": "q25",
           "group": "Office",
-          "status": "proposed",
+          "status": "chosen",
           "image": "media/parables/studies/f13a1.jpg",
           "source": "projects/parables/references/images/pebbles-shot-13-a-office-eye-level-initial.png",
-          "note": "SHOT 13 by cloud Codex: the girl at the left third points at the envelope, the boss behind the desk, two colleagues lean in at the right; all four figures readable."
+          "note": "SHOT 13 by cloud Codex: the girl at the left third points at the envelope, the boss behind the desk, two colleagues lean in at the right; all four figures readable.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot13-office-codex.md",
+              "title": "Pebbles SHOT 13 — the office, \"Show us the one left.\", concepts",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make 2 concept images for SHOT 13 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it (earthly world).\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-sheet-02-four-eras-f.png — the OFFICE row is the cast and props: the girl in her orange suit with the long dark braid in front; the king as the boss, tiny head with neat hair (no crown on his head), huge pear-shaped body in a crimson suit, a small yellow crown logo on his dark tie, the heavy ring on his right hand; the two colleagues (one plum, one teal) holding coffee cups; the cream envelope on a dark wood desk.\n2. projects/parables/references/images/pebbles-shot-04-a1-medium.png — the drawing manner, the faces, the floating frame and the camera grammar (the girl cropped at the left, the king in the middle, witnesses at the right). Do NOT copy its palace set or caption.\n3. projects/parables/src/claude/public/f2/raw/pebbles-f2-office-container.png — the envelope's shape and colours.\n\nEvery image: vertical 9:16, 1080 x 1920, inside the floating frame (black around it, the thin white contour line), the frame's TOP EDGE at about 19–22% of the height (about 370–420 px), its bottom at about 95%; the black area above the frame EMPTY. NO TEXT anywhere: no caption, no letters on the envelope, no signs, no screens with writing. Keep clear margins: no key element touches the canvas edge; keep faces and the envelope out of the right 12% strip and the bottom 22%.\n\nSHOT 13 — the OFFICE: \"Show us the one left.\" A boss's office, flat cream walls and pale olive #b9b98a, a window band or a simple shelf at most; generous empty space. The king as the boss sits or stands behind his dark wood desk, smug but uneasy, eyes on the envelope. The cream envelope lies on the desk, closed flap up, holding the last pebble (nothing visible inside). The girl, in her orange suit, stands and calmly points at the envelope with her arm straight out, index finger extended, the other fingers curled; her face calm, eyes on the king. The two colleagues lean in from the right, curious, coffee cups in hand, cropped by the frame's right edge.\nComposition (fixed; it will be repeated in the other eras): the girl at the LEFT THIRD, standing, pointing to the right; the envelope at the CENTRE at about 55% of the height; the king BEHIND it, right of centre; the colleagues at the RIGHT edge, cropped. Her pointing hand and the envelope must not overlap other shapes: a clear gap of wall or desk between her fingertip and the envelope.\n  A — eye level, medium-wide, as described: all four figures readable from the waist up, the desk edge across the lower part of the frame.\n  B — slightly from above, wide-angle: the desk and the envelope larger in the foreground, the girl's pointing hand big and close at the left, the king's tiny head and big body behind the desk, the colleagues leaning in at the right edge.\n\nSave as projects/parables/references/images/pebbles-shot-13-a-office-eye-level.png and pebbles-shot-13-b-office-from-above.png and tell me the full paths."
+            }
+          ]
         },
         {
           "id": "f13a",
@@ -2231,10 +2241,20 @@
           "date": "2026-12-15",
           "parent": "q25",
           "group": "Office",
-          "status": "proposed",
+          "status": "explored",
           "image": "media/parables/studies/f13a.jpg",
           "source": "projects/parables/references/images/pebbles-shot-13-a-office-eye-level.png",
-          "note": "Second take, the envelope moved up to 55% of the height: the figures shrink into the top third and the desk fills the lower half."
+          "note": "Second take, the envelope moved up to 55% of the height: the figures shrink into the top third and the desk fills the lower half.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot13-office-codex.md",
+              "title": "Pebbles SHOT 13 — the office, \"Show us the one left.\", concepts",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make 2 concept images for SHOT 13 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it (earthly world).\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-sheet-02-four-eras-f.png — the OFFICE row is the cast and props: the girl in her orange suit with the long dark braid in front; the king as the boss, tiny head with neat hair (no crown on his head), huge pear-shaped body in a crimson suit, a small yellow crown logo on his dark tie, the heavy ring on his right hand; the two colleagues (one plum, one teal) holding coffee cups; the cream envelope on a dark wood desk.\n2. projects/parables/references/images/pebbles-shot-04-a1-medium.png — the drawing manner, the faces, the floating frame and the camera grammar (the girl cropped at the left, the king in the middle, witnesses at the right). Do NOT copy its palace set or caption.\n3. projects/parables/src/claude/public/f2/raw/pebbles-f2-office-container.png — the envelope's shape and colours.\n\nEvery image: vertical 9:16, 1080 x 1920, inside the floating frame (black around it, the thin white contour line), the frame's TOP EDGE at about 19–22% of the height (about 370–420 px), its bottom at about 95%; the black area above the frame EMPTY. NO TEXT anywhere: no caption, no letters on the envelope, no signs, no screens with writing. Keep clear margins: no key element touches the canvas edge; keep faces and the envelope out of the right 12% strip and the bottom 22%.\n\nSHOT 13 — the OFFICE: \"Show us the one left.\" A boss's office, flat cream walls and pale olive #b9b98a, a window band or a simple shelf at most; generous empty space. The king as the boss sits or stands behind his dark wood desk, smug but uneasy, eyes on the envelope. The cream envelope lies on the desk, closed flap up, holding the last pebble (nothing visible inside). The girl, in her orange suit, stands and calmly points at the envelope with her arm straight out, index finger extended, the other fingers curled; her face calm, eyes on the king. The two colleagues lean in from the right, curious, coffee cups in hand, cropped by the frame's right edge.\nComposition (fixed; it will be repeated in the other eras): the girl at the LEFT THIRD, standing, pointing to the right; the envelope at the CENTRE at about 55% of the height; the king BEHIND it, right of centre; the colleagues at the RIGHT edge, cropped. Her pointing hand and the envelope must not overlap other shapes: a clear gap of wall or desk between her fingertip and the envelope.\n  A — eye level, medium-wide, as described: all four figures readable from the waist up, the desk edge across the lower part of the frame.\n  B — slightly from above, wide-angle: the desk and the envelope larger in the foreground, the girl's pointing hand big and close at the left, the king's tiny head and big body behind the desk, the colleagues leaning in at the right edge.\n\nSave as projects/parables/references/images/pebbles-shot-13-a-office-eye-level.png and pebbles-shot-13-b-office-from-above.png and tell me the full paths."
+            }
+          ]
         },
         {
           "id": "f13b1",
@@ -2243,10 +2263,20 @@
           "date": "2026-12-15",
           "parent": "q25",
           "group": "Office",
-          "status": "proposed",
+          "status": "chosen",
           "image": "media/parables/studies/f13b1.jpg",
           "source": "projects/parables/references/images/pebbles-shot-13-b-office-from-above-initial.png",
-          "note": "A low wide-angle take: her pointing hand big in front, the envelope large at the bottom, the boss's grin behind."
+          "note": "A low wide-angle take: her pointing hand big in front, the envelope large at the bottom, the boss's grin behind.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot13-office-codex.md",
+              "title": "Pebbles SHOT 13 — the office, \"Show us the one left.\", concepts",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make 2 concept images for SHOT 13 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it (earthly world).\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-sheet-02-four-eras-f.png — the OFFICE row is the cast and props: the girl in her orange suit with the long dark braid in front; the king as the boss, tiny head with neat hair (no crown on his head), huge pear-shaped body in a crimson suit, a small yellow crown logo on his dark tie, the heavy ring on his right hand; the two colleagues (one plum, one teal) holding coffee cups; the cream envelope on a dark wood desk.\n2. projects/parables/references/images/pebbles-shot-04-a1-medium.png — the drawing manner, the faces, the floating frame and the camera grammar (the girl cropped at the left, the king in the middle, witnesses at the right). Do NOT copy its palace set or caption.\n3. projects/parables/src/claude/public/f2/raw/pebbles-f2-office-container.png — the envelope's shape and colours.\n\nEvery image: vertical 9:16, 1080 x 1920, inside the floating frame (black around it, the thin white contour line), the frame's TOP EDGE at about 19–22% of the height (about 370–420 px), its bottom at about 95%; the black area above the frame EMPTY. NO TEXT anywhere: no caption, no letters on the envelope, no signs, no screens with writing. Keep clear margins: no key element touches the canvas edge; keep faces and the envelope out of the right 12% strip and the bottom 22%.\n\nSHOT 13 — the OFFICE: \"Show us the one left.\" A boss's office, flat cream walls and pale olive #b9b98a, a window band or a simple shelf at most; generous empty space. The king as the boss sits or stands behind his dark wood desk, smug but uneasy, eyes on the envelope. The cream envelope lies on the desk, closed flap up, holding the last pebble (nothing visible inside). The girl, in her orange suit, stands and calmly points at the envelope with her arm straight out, index finger extended, the other fingers curled; her face calm, eyes on the king. The two colleagues lean in from the right, curious, coffee cups in hand, cropped by the frame's right edge.\nComposition (fixed; it will be repeated in the other eras): the girl at the LEFT THIRD, standing, pointing to the right; the envelope at the CENTRE at about 55% of the height; the king BEHIND it, right of centre; the colleagues at the RIGHT edge, cropped. Her pointing hand and the envelope must not overlap other shapes: a clear gap of wall or desk between her fingertip and the envelope.\n  A — eye level, medium-wide, as described: all four figures readable from the waist up, the desk edge across the lower part of the frame.\n  B — slightly from above, wide-angle: the desk and the envelope larger in the foreground, the girl's pointing hand big and close at the left, the king's tiny head and big body behind the desk, the colleagues leaning in at the right edge.\n\nSave as projects/parables/references/images/pebbles-shot-13-a-office-eye-level.png and pebbles-shot-13-b-office-from-above.png and tell me the full paths."
+            }
+          ]
         },
         {
           "id": "f13b",
@@ -2255,10 +2285,31 @@
           "date": "2026-12-15",
           "parent": "q25",
           "group": "Office",
-          "status": "proposed",
+          "status": "explored",
           "image": "media/parables/studies/f13b.jpg",
           "source": "projects/parables/references/images/pebbles-shot-13-b-office-from-above.png",
-          "note": "Second take from above: a big hand and envelope on the desk, the four figures in a thin strip at the top."
+          "note": "Second take from above: a big hand and envelope on the desk, the four figures in a thin strip at the top.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-14-pebbles-shot13-office-codex.md",
+              "title": "Pebbles SHOT 13 — the office, \"Show us the one left.\", concepts",
+              "date": "2026-12-14",
+              "author": "claude",
+              "tool": "Codex image generation (built-in image_gen)",
+              "text": "Make 2 concept images for SHOT 13 of the Parables project in the repo <repo>. Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it (earthly world).\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-sheet-02-four-eras-f.png — the OFFICE row is the cast and props: the girl in her orange suit with the long dark braid in front; the king as the boss, tiny head with neat hair (no crown on his head), huge pear-shaped body in a crimson suit, a small yellow crown logo on his dark tie, the heavy ring on his right hand; the two colleagues (one plum, one teal) holding coffee cups; the cream envelope on a dark wood desk.\n2. projects/parables/references/images/pebbles-shot-04-a1-medium.png — the drawing manner, the faces, the floating frame and the camera grammar (the girl cropped at the left, the king in the middle, witnesses at the right). Do NOT copy its palace set or caption.\n3. projects/parables/src/claude/public/f2/raw/pebbles-f2-office-container.png — the envelope's shape and colours.\n\nEvery image: vertical 9:16, 1080 x 1920, inside the floating frame (black around it, the thin white contour line), the frame's TOP EDGE at about 19–22% of the height (about 370–420 px), its bottom at about 95%; the black area above the frame EMPTY. NO TEXT anywhere: no caption, no letters on the envelope, no signs, no screens with writing. Keep clear margins: no key element touches the canvas edge; keep faces and the envelope out of the right 12% strip and the bottom 22%.\n\nSHOT 13 — the OFFICE: \"Show us the one left.\" A boss's office, flat cream walls and pale olive #b9b98a, a window band or a simple shelf at most; generous empty space. The king as the boss sits or stands behind his dark wood desk, smug but uneasy, eyes on the envelope. The cream envelope lies on the desk, closed flap up, holding the last pebble (nothing visible inside). The girl, in her orange suit, stands and calmly points at the envelope with her arm straight out, index finger extended, the other fingers curled; her face calm, eyes on the king. The two colleagues lean in from the right, curious, coffee cups in hand, cropped by the frame's right edge.\nComposition (fixed; it will be repeated in the other eras): the girl at the LEFT THIRD, standing, pointing to the right; the envelope at the CENTRE at about 55% of the height; the king BEHIND it, right of centre; the colleagues at the RIGHT edge, cropped. Her pointing hand and the envelope must not overlap other shapes: a clear gap of wall or desk between her fingertip and the envelope.\n  A — eye level, medium-wide, as described: all four figures readable from the waist up, the desk edge across the lower part of the frame.\n  B — slightly from above, wide-angle: the desk and the envelope larger in the foreground, the girl's pointing hand big and close at the left, the king's tiny head and big body behind the desk, the colleagues leaning in at the right edge.\n\nSave as projects/parables/references/images/pebbles-shot-13-a-office-eye-level.png and pebbles-shot-13-b-office-from-above.png and tell me the full paths."
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "title": "Office — Show us the one left",
+          "author": "claude",
+          "date": "2026-12-15",
+          "parent": "f13a1",
+          "status": "proposed",
+          "image": "media/parables/studies/q29.jpg",
+          "source": "projects/parables/references/images/pebbles-shot13-office-sheet.jpg",
+          "note": "SHOT 13 from plates A1 and B1: A holds 1.2 s with a jolt and a slow push toward her fingertip, then cuts to B, the big pointing hand and the envelope, on \"one left\". Caption SHOW US THE ONE LEFT."
         }
       ]
     },
