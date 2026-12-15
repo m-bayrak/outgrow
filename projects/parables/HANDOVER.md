@@ -22,7 +22,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- SHOT 17 (courtroom): Codex concept message, 2 variants each. Before it, consider the clean model sheet (below).
+- SHOT 17 (courtroom): the owner chose A1 (`f17a1`, ~1 s) → B1 (`f17b1`, ~1.8 s), no father (BRIEF). Waiting for Codex edits (`pebbles-shot-17-{a1-clean,b1-clean,b1-up}-{1,2}.png`, message in `prompts/2026-12-15-pebbles-shot17-courtroom-codex.md`, *The edits*); then the owner picks and the shot is built: `b1-up` sinks to `b1-clean`.
 - Then SHOT 18 (palace, "Debt forgiven. Wedding cancelled.") and the final words.
 
 ## Traps

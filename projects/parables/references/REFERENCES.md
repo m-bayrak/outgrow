@@ -53,6 +53,8 @@
 | `pebbles-shot-15-c1-gulp.png`, `pebbles-shot-15-c2-gulp.png` (Codex, 2026-12-15) | Independent edits of SHOT 15 C: swallowed protest, closed mouth, puffed cheeks, alarmed sideways eyes and a small gulp mark; C1 wavy mouth, C2 asymmetric pressed lips. No sweat. Generative edits retain a close composition but are not pixel-identical outside the face. |
 | `pebbles-shot-15-c{1,2}-gulp.png` (Codex, 2026-12-15) | SHOT 15, C with the mouth shut (studies `f15c1`, `f15c2`), from the same prompt, section *The gulp*. Take from C1: the face alone (the rest is aligned with C). |
 
+| `pebbles-shot-17-a1-jury.png`, `pebbles-shot-17-a2-jury.png`, `pebbles-shot-17-b1-collar.png`, `pebbles-shot-17-b2-collar.png` (Codex, 2026-12-15) | Courtroom concepts: two rear-jury compositions and two close-ups of the king hiding in his high collar. Father peeks over his empty cloth purse. Built-in image_gen, specified cast/shot references, one correction per take. Review frame placement, squared frame edges and more rounded facial styling in B. |
+
 ## External references (not stored)
 
 | Source | Specific lesson (with time ranges) |

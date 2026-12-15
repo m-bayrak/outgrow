@@ -153,3 +153,11 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Composition `Shots2to16` (`Shots2to15` 732 + `Pair` 180 frames, 15.2 s) in `src/Root.tsx`; half-size draft `src/claude/out/shots2to16-draft.mp4` (local). Strip check: the sweating king cuts cleanly to the red pair, the black pebble drops in on the cut; the strike reads. Lint clean. Open: the owner's review.
 - Owner approved the SHOT 16 stills (`q32` chosen) and the `Shots2to16` draft (15.2 s). SHOT 16 is done; next is SHOT 17 (courtroom, 16.2 s).
 - SHOT 17 (courtroom, 16.2 s) concept message for the local Codex, A (jury from behind) and B (king sunk into the collar), 2 variants each: `prompts/2026-12-15-pebbles-shot17-courtroom-codex.md`. Open: the owner runs it.
+
+## 2026-12-15 · codex · claude/parables-concept-frames-3ca41e
+- Generated four SHOT 17 courtroom concepts with built-in image_gen: `references/images/pebbles-shot-17-{a1-jury,a2-jury,b1-collar,b2-collar}.png`, all 1080 × 1920. A has jury backs in foreground; B has king chest/collar close-up. One targeted correction per take aligns jury attention and raises father's empty cloth purse to his eyes. Saved prompts in `prompts/2026-12-15-pebbles-shot17-generation.md`; references index updated.
+- Visually reviewed all four: no text or crown on head; nose/mouth hidden by collar; father peeks over empty purse. Open: owner choice; frame tops remain somewhat lower than 19–22%, edits squared off the frame edges, B facial features became rounder and some witnesses look stern. No montage/source changes, publication, commit or push.
+
+## 2026-12-15 · claude · claude/parables-concept-frames-3ca41e
+- Codex's four SHOT 17 concepts filed as studies `f17a1`, `f17a2`, `f17b1`, `f17b2` (group "Courtroom", parent `q32`); its generation prompt file put into the site format. The owner chose A1 → B1 without the father (BRIEF decision).
+- Edit message for the local Codex: the father removed from both, a mixed jury in B1, and B1 with the king's head up (the state before he sinks), 2 variants each: section *The edits* in `prompts/2026-12-15-pebbles-shot17-courtroom-codex.md`. Open: the owner runs it.

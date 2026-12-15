@@ -1080,6 +1080,54 @@
       "image": "media/parables/studies/q32.jpg",
       "source": "projects/parables/references/images/pebbles-shot16-pair-sheet.jpg",
       "note": "SHOT 16 drawn in code: the promised pair as two contour islands (level sets of a two-peak field, merging round the pair); the black pebble drops into the left one. On SO HERS WAS WHITE. the soul strikes the right island, the lines stack and flash orange, a ripple rolls through the pair and a white outline of the missing pebble draws itself."
+    },
+    {
+      "id": "f17a1",
+      "title": "Courtroom, the jury from behind",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "q32",
+      "group": "Courtroom",
+      "status": "chosen",
+      "image": "media/parables/studies/f17a1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-17-a1-jury.png",
+      "note": "SHOT 17: two rows of jurors from behind, all turned to the king, who hides in his collar up to the eyes. Chosen as the short opening; the father and his purse are to be removed."
+    },
+    {
+      "id": "f17a2",
+      "title": "Courtroom, between two heads",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "q32",
+      "group": "Courtroom",
+      "status": "explored",
+      "image": "media/parables/studies/f17a2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-17-a2-jury.png",
+      "note": "The king seen through the gap between two large jurors. More depth, but the heads are heavy and the father with his purse is larger still."
+    },
+    {
+      "id": "f17b1",
+      "title": "Sunk into the collar, front",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "q32",
+      "group": "Courtroom",
+      "status": "chosen",
+      "image": "media/parables/studies/f17b1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-17-b1-collar.png",
+      "note": "Close on the king: collar up to the eyes, sweat, the embroidered crown huge in front. Chosen for the gag; to fix: remove the father, give the jurors different faces."
+    },
+    {
+      "id": "f17b2",
+      "title": "Sunk into the collar, three-quarter",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "q32",
+      "group": "Courtroom",
+      "status": "explored",
+      "image": "media/parables/studies/f17b2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-17-b2-collar.png",
+      "note": "A diagonal version with lively eyes; the ring reads as a bracelet and the father looms right over the king."
     }
   ]
 }
