@@ -1,25 +1,24 @@
-"""Model sheet 2: the cords and tassels of the king's bag from pink to plum, as in frame 0. Run from src/claude:
-uv run -q --with pillow --with numpy --with scipy python scripts/fix-model-sheet-bag.py
+"""Model sheet 3: sheet 2 with the king's bag of sheet 1 in place of its own. Run from src/claude:
+uv run -q --with pillow --with numpy python scripts/fix-model-sheet-bag.py
 """
 
 import numpy as np
 from PIL import Image
-from scipy import ndimage as nd
 
-R = "../../references/images/pebbles-model-sheet-palace-2"
-im = np.asarray(Image.open(R + ".png").convert("RGB")).astype(float)
-H, W, _ = im.shape
-Y, X = np.mgrid[0:H, 0:W]
-r, g = im[..., 0], im[..., 1]
-sides = (Y > 824) & (Y < 980) & (X > 474) & (X < 696) & ((X < 548) | (X > 622))  # below the pink rim
-pink = sides & (r > 150) & (r - g > 60)
-pink = nd.binary_dilation(pink, iterations=2) & sides & (r >= 125) & (r - g > 18)
-tassel = sides & (Y > 942) & ((X < 510) | (X > 652))
-specks = tassel & (r < 160) & (r - g > 25) & ~pink  # the edges of the dark gaps
-bg = im[880:884, 478:482].reshape(-1, 3).mean(0)
-plum = np.array([87, 24.5, 53.5])  # measured on frame 0's cord
-t = np.clip((bg[1] - g) / (bg[1] - 75), 0, 1)[..., None]  # ink over the paper, so the edges stay soft
-out = im.copy()
-out[pink] = (bg * (1 - t) + plum * t)[pink]
-out[specks] = plum * 0.7
-Image.fromarray(out.astype(np.uint8)).save(R + "-fixed.png")
+R = "../../references/images/pebbles-model-sheet-palace-"
+one = np.asarray(Image.open(R + "1.png").convert("RGB")).astype(float)
+two = np.asarray(Image.open(R + "2.png").convert("RGB")).astype(float)
+S = 1.1
+x0, y0, x1, y1 = 474, 804, 672, 980  # the bag on sheet 1
+a, b, c, d = 472, 776, 697, 984  # the bag on sheet 2
+size = (round((x1 - x0) * S), round((y1 - y0) * S))
+cut = np.asarray(Image.fromarray(one[y0:y1, x0:x1].astype(np.uint8)).resize(size, Image.LANCZOS)).astype(float)
+paper1 = np.median(cut[:6].reshape(-1, 3), 0)
+paper2 = np.median(two[b : b + 5, a:c].reshape(-1, 3), 0)
+two[b:d, a:c] = paper2
+# as ink on paper: the paper around the bag turns into sheet 2's own, its edges stay as drawn
+ink = np.clip(cut / paper1, 0, 1)
+ink[np.abs(cut - paper1).max(2) < 9] = 1
+X, Y = 584 - size[0] // 2, 984 - size[1]
+two[Y : Y + size[1], X : X + size[0]] = paper2 * ink
+Image.fromarray(two.round().astype(np.uint8)).save(R + "3.png")

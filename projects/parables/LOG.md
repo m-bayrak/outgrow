@@ -191,3 +191,5 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-15 · claude · claude/parables-concept-frames-3ca41e
 - The owner noticed that the cords and tassels of the king's bag are pink on model sheet 2; frame 0 and sheet 1 have them plum. Recoloured to frame 0's plum (`src/claude/scripts/fix-model-sheet-bag.py`) → `references/images/pebbles-model-sheet-palace-2-fixed.png`, study `s4c`, now the canon. The bag is not in SHOT 18.
 - Six SHOT 18 concepts from Codex reviewed for the owner; the choice is open.
+- The owner wants the whole bag of sheet 1 on sheet 2: `pebbles-model-sheet-palace-3.png` (`src/claude/scripts/fix-model-sheet-bag.py`, rewritten), study `s4d`, now the canon; `s4c` superseded.
+- SHOT 18: the owner chose A2 → B2 and asked for more of the father and the torn contract. Concepts filed as studies `f18a1`–`f18c2`. Proposed: A2 ~1.8 s, B2 with the father and a note half behind, cut from A2 in code. Message for the clean plates: section *The clean plates* in `prompts/2026-12-15-pebbles-shot18-palace-codex.md`. Open: the owner's yes and the plates.

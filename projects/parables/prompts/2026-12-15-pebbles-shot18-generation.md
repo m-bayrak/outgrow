@@ -2,7 +2,7 @@
 date: 2026-12-15
 author: codex
 tool: built-in image_gen
-used_for: []
+used_for: ["f18a1", "f18a2", "f18b1", "f18b2", "f18c1", "f18c2"]
 ---
 
 # SHOT 18 — palace concepts, generation prompts

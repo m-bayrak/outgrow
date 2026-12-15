@@ -1242,10 +1242,93 @@
       "author": "claude",
       "date": "2026-12-15",
       "parent": "s4b",
-      "status": "chosen",
+      "status": "superseded",
       "image": "media/parables/studies/s4c.jpg",
       "source": "projects/parables/references/images/pebbles-model-sheet-palace-2-fixed.png",
-      "note": "The canon for the palace cast and props. The cords and tassels of the king's bag are plum, as in frame 0; only the rim is pink. Hand and ring still come from frame 0."
+      "note": "Sheet 2 with only the cords and tassels recoloured from pink to plum."
+    },
+    {
+      "id": "s4d",
+      "title": "Palace model sheet — 3, the bag of sheet 1",
+      "author": "claude",
+      "date": "2026-12-15",
+      "parent": "s4c",
+      "status": "chosen",
+      "image": "media/parables/studies/s4d.jpg",
+      "source": "projects/parables/references/images/pebbles-model-sheet-palace-3.png",
+      "note": "The canon for the palace cast and props: sheet 2 with the whole king's bag moved over from sheet 1 (the owner: it is drawn better there). Hand and ring still come from frame 0."
+    },
+    {
+      "id": "f18a1",
+      "title": "Debt forgiven, head-on",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "q33",
+      "group": "Debt forgiven, wedding cancelled",
+      "status": "explored",
+      "image": "media/parables/studies/f18a1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-a1-debt.png",
+      "note": "The two halves of the note huge in front, the father between them. Reads at once, but the hard black outline is off-style and the courtiers look like children."
+    },
+    {
+      "id": "f18a2",
+      "title": "Debt forgiven, on the diagonal",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "q33",
+      "group": "Debt forgiven, wedding cancelled",
+      "status": "chosen",
+      "image": "media/parables/studies/f18a2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-a2-debt.png",
+      "note": "The father's joy with the empty purse as a flag, the torn note flying, the courtiers clapping. Chosen for the first half of SHOT 18."
+    },
+    {
+      "id": "f18b1",
+      "title": "Wedding cancelled, the girl on the left",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "q33",
+      "group": "Debt forgiven, wedding cancelled",
+      "status": "explored",
+      "image": "media/parables/studies/f18b1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-b1-ring.png",
+      "note": "The girl looks back at us; the king's face drifted from the model sheet."
+    },
+    {
+      "id": "f18b2",
+      "title": "Wedding cancelled, the girl leaves right",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "q33",
+      "group": "Debt forgiven, wedding cancelled",
+      "status": "chosen",
+      "image": "media/parables/studies/f18b2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-b2-ring.png",
+      "note": "The huge ring rolls to the sulking king, the girl walks out with a half-smile. Chosen for the second half; the father and a half of the note are added behind in code."
+    },
+    {
+      "id": "f18c1",
+      "title": "Everything in one frame — 1",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "q33",
+      "group": "Debt forgiven, wedding cancelled",
+      "status": "explored",
+      "image": "media/parables/studies/f18c1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-c1-wide.png",
+      "note": "All four gags at once: too crowded for three seconds."
+    },
+    {
+      "id": "f18c2",
+      "title": "Everything in one frame — 2",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "q33",
+      "group": "Debt forgiven, wedding cancelled",
+      "status": "explored",
+      "image": "media/parables/studies/f18c2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-c2-wide.png",
+      "note": "The same, the king in the middle; also crowded."
     }
   ]
 }

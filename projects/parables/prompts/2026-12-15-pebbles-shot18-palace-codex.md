@@ -2,7 +2,7 @@
 date: 2026-12-15
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: []
+used_for: ["f18a1", "f18a2", "f18b1", "f18b2", "f18c1", "f18c2"]
 ---
 
 # Pebbles SHOT 18 — the palace, "Debt forgiven. Wedding cancelled.", concepts
@@ -33,4 +33,22 @@ The note halves and the ring must not touch or overlap any figure: they will be 
 Make 2 variants of each, each a different take on the composition. Before saving, check: the ring in B is a ring lying on nobody's hand; the girl has one braid; the king's crown has three points; every hand has five fingers; the father's purse is sand-coloured, not plum.
 
 Save as projects/parables/references/images/pebbles-shot-18-a1-debt.png, pebbles-shot-18-a2-debt.png, pebbles-shot-18-b1-ring.png, pebbles-shot-18-b2-ring.png, pebbles-shot-18-c1-wide.png and pebbles-shot-18-c2-wide.png and tell me the full paths.
+```
+
+## The clean plates
+
+The owner chose A2, then B2, and asked for the father and the torn contract to stay in the story longer, since most frames hold only the king and the girl. So A2 gets more time, and in B2 the father with his purse and a half of the note appear behind the king and the girl. They are cut out of A2 in code, so no new drawing of them is needed; what is missing is the rooms without the moving figures. Sent to the local Codex as one message:
+
+```text
+Make clean background plates from two SHOT 18 images in the repo <repo>: 4 images in total. These are EDITS of existing pictures: only remove things. Everything that stays must remain in exactly the same place, size, shape and colour, pixel for pixel where you can; 1080 x 1920; the same frame; no text.
+
+EDIT 1 — source: projects/parables/references/images/pebbles-shot-18-a2-debt.png
+Remove the father completely (his hands, arms, the sand purse with its cords and tassels, head, robe, legs, shoes) and both halves of the torn note with the seal. Continue the palace behind them: the teal wall, the arches, the column on the right, the steps, the horizon line, the flat sand floor. No shadows left on the floor. The two clapping courtiers stay exactly as they are.
+Make 2 variants: pebbles-shot-18-a0-room-1.png and pebbles-shot-18-a0-room-2.png.
+
+EDIT 2 — source: projects/parables/references/images/pebbles-shot-18-b2-ring.png
+Remove the girl completely and her shadow, and the big ring and its shadow. Continue the palace behind her: the teal wall, the arches and columns, the steps, the horizon line, the flat sand floor. The king stays exactly as he is.
+Make 2 variants: pebbles-shot-18-b0-room-1.png and pebbles-shot-18-b0-room-2.png.
+
+Put nobody and nothing in the empty places. Save all four in projects/parables/references/images/ and tell me the full paths. Do not overwrite the source images.
 ```

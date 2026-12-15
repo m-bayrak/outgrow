@@ -59,7 +59,8 @@
 | `pebbles-shot17-court-sheet.jpg` (Claude, 2026-12-15) | SHOT 17 stills sheet (study `q33`), composition `Court`. |
 
 | `pebbles-model-sheet-palace-1.png`, `pebbles-model-sheet-palace-2.png` (Codex, 2026-12-15) | Two corrected palace model-sheet candidates. Five figures share a floor; girl taller than bare-headed king, father taller than crown, courtiers lower. Canon from SHOT 1 / SHOT 8, not rough SHEET 2 faces. Three-point crowns, clarified five-digit ring hand, distinct bags, inverted empty father's purse, paired pebbles, intact and torn debt note. Height ratios are visually close rather than measured exact. Await owner choice before treating one sheet as sole canon. |
-| `pebbles-model-sheet-palace-2-fixed.png` (Codex, corrected by Claude, 2026-12-15) | THE canon for the palace cast and props (study `s4c`): sheet 2 with plum cords and tassels on the king's bag. |
+| `pebbles-model-sheet-palace-2-fixed.png` (Codex, corrected by Claude, 2026-12-15) | Sheet 2 with plum cords and tassels on the king's bag (study `s4c`, superseded). |
+| `pebbles-model-sheet-palace-3.png` (Codex, assembled by Claude, 2026-12-15) | THE canon for the palace cast and props (study `s4d`): sheet 2 with the king's bag of sheet 1. |
 
 | `pebbles-shot-18-a{1,2}-debt.png`, `pebbles-shot-18-b{1,2}-ring.png`, `pebbles-shot-18-c{1,2}-wide.png` (Codex, 2026-12-15) | Six SHOT 18 palace concepts from chosen model sheet 2. A: torn debt note, relieved father and clapping courtiers. B: isolated free plain rolling ring, sulking king and departing girl. C: both beats together. Prop silhouettes separated from figures on plain sand for cutouts; father's empty inverted purse restored after spacing edits. Prompts in `2026-12-15-pebbles-shot18-generation.md`. |
 
