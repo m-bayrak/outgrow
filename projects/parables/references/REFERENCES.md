@@ -50,6 +50,9 @@
 
 | `pebbles-shot-15-a-palm.png`, `pebbles-shot-15-b-wide-stage.png`, `pebbles-shot-15-c-close.png` (Codex, 2026-12-15) | SHOT 15 game-show concepts: enlarged palm, wide stage, host close-up. One black pebble, crimson gloves, crown microphone, blank contestant badge. Generated with built-in image_gen; frame top in A/C remains lower than the requested 19–22%; gaze directions need review. |
 
+| `pebbles-shot-15-c1-gulp.png`, `pebbles-shot-15-c2-gulp.png` (Codex, 2026-12-15) | Independent edits of SHOT 15 C: swallowed protest, closed mouth, puffed cheeks, alarmed sideways eyes and a small gulp mark; C1 wavy mouth, C2 asymmetric pressed lips. No sweat. Generative edits retain a close composition but are not pixel-identical outside the face. |
+| `pebbles-shot-15-c{1,2}-gulp.png` (Codex, 2026-12-15) | SHOT 15, C with the mouth shut (studies `f15c1`, `f15c2`), from the same prompt, section *The gulp*. Take from C1: the face alone (the rest is aligned with C). |
+
 ## External references (not stored)
 
 | Source | Specific lesson (with time ranges) |

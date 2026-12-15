@@ -145,3 +145,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Visually reviewed both. Open: owner choice; slight contour/composition drift outside the face means these are not pixel-identical replacements. No montage changes, commit or push.
 - Owner's rule: after the cast/props sheet is approved, fix its details and make one clean model sheet before generating shots from it (BRIEF decision; HANDOVER trap). For Parables: a corrected model sheet in place of SHEET 2.
 - The clean-model-sheet rule added to `AGENTS.md` (How a piece is made) and `skills/outgrow-style/SKILL.md` (Working with the owner), at the owner's request.
+- SHOT 15 gulp edits from Codex: `references/images/pebbles-shot-15-c{1,2}-gulp.png`, studies `f15c1`, `f15c2` (group "The gulp", parent `f15c`). C1 stays aligned with C outside the face (mean difference 1.3/255); C2 shifted the whole picture. Open: the owner's choice.

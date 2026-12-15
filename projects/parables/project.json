@@ -1034,6 +1034,30 @@
       "image": "media/parables/studies/f15c.jpg",
       "source": "projects/parables/references/images/pebbles-shot-15-c-close.png",
       "note": "The king's big face, mouth open, eyes sliding toward the audience; the pebble on his palm below; the girl and the drum behind. The face to animate the gulp on."
+    },
+    {
+      "id": "f15c1",
+      "title": "The gulp — wavy mouth",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f15c",
+      "group": "The gulp",
+      "status": "proposed",
+      "image": "media/parables/studies/f15c1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-15-c1-gulp.png",
+      "note": "C edited: mouth shut in a wavy line, cheeks puffed, eyebrows up, a gulp bump on the throat. Everything outside the face stays aligned with C, so the face can be swapped alone."
+    },
+    {
+      "id": "f15c2",
+      "title": "The gulp — lips pulled aside",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f15c",
+      "group": "The gulp",
+      "status": "proposed",
+      "image": "media/parables/studies/f15c2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-15-c2-gulp.png",
+      "note": "C edited: lips pressed and pulled to one side, one cheek puffed. Funnier, but the whole picture shifted against C."
     }
   ]
 }
