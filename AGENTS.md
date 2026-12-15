@@ -121,6 +121,8 @@ Each stage waits for the owner's approval before the next:
 3. **Draft** — half-resolution video for timing and motion.
 4. **Final** — full render, then publish it as a version.
 
+When a piece has characters or props drawn from generated images: once the owner approves the sheet that plans them, edit its wrong details and make one clean model sheet before any shot is generated from it. Image models copy whatever the sheet shows, mistakes included, into every shot.
+
 Check your own work visually before showing it: render frames and look at them, compare against the references.
 
 ## Tech

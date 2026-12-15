@@ -23,6 +23,8 @@ The owner writes in Ukrainian and thinks visually. They supply references (image
 4. **Final.** 1080×1920, 60 fps, `--codec=h264 --crf=18`.
 5. Wait for an explicit go-ahead between stages. Never commit, push, open a PR or merge unless the owner says so in that message; branch per task, and in the studio repo follow its `AGENTS.md` (branch prefixes, `LOG.md`, publishing versions and studies).
 
+When characters or props come from generated images, an approved cast/props sheet is first cleaned up: list its wrong details, have them edited, and use the one clean model sheet as the reference for every shot (image models copy the sheet's mistakes into every shot).
+
 When a reference is a still the owner made (a target frame), match it closely: derive positions from it (see "Landing on a target frame" in the recipes). When it is a video by someone else, take the motion idea, never its palette, branding or frames.
 
 ## Building a piece
