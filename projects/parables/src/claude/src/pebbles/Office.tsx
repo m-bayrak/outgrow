@@ -22,7 +22,7 @@ const full: React.CSSProperties = { position: "absolute", left: 0, top: 0, width
 type Pt = { x: number; y: number };
 const SHOTS = {
   a: { tip: { x: 470, y: 1300 }, shoulder: { x: 250, y: 960 }, lean: { x: 1000, y: 1390 }, cups: [{ x: 872, y: 962 }, { x: 996, y: 896 }], desk: 1392 },
-  b: { tip: { x: 470, y: 1390 }, shoulder: { x: 200, y: 1045 }, lean: { x: 1030, y: 1180 }, cups: [{ x: 886, y: 762 }, { x: 1016, y: 750 }], desk: 0 },
+  b: { tip: { x: 470, y: 1390 }, shoulder: { x: 200, y: 1045 }, lean: { x: 1030, y: 1180 }, cups: [{ x: 884, y: 712 }, { x: 1015, y: 702 }], desk: 0 },
 };
 
 /** A layer of the plate, transformed around a point. */
@@ -33,17 +33,39 @@ const Layer: React.FC<{ src: string; origin: Pt; transform: string; children?: R
   </div>
 );
 
-/** Two wisps of steam over a cup, rising and swaying. */
-const Steam: React.FC<{ at: Pt; t: number }> = ({ at, t }) => (
-  <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
-    {[-12, 12].map((dx, i) => {
-      const ph = t * 5 + i * 1.7;
-      const y0 = at.y - 14;
-      const d = Array.from({ length: 9 }, (_, k) => `${(at.x + dx + Math.sin(ph + k * 0.6) * 8).toFixed(1)},${y0 - k * 10}`).join(" L ");
-      return <path key={i} d={`M ${d}`} fill="none" stroke="#f6ead2" strokeOpacity={0.75 - 0.15 * Math.sin(ph)} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />;
-    })}
-  </svg>
-);
+/** Two wisps of steam over a cup, rising and swaying. `fade` (B): they start at the coffee and fade in from it. */
+const Steam: React.FC<{ at: Pt; t: number; fade?: boolean }> = ({ at, t, fade }) => {
+  const y0 = at.y - (fade ? 4 : 14);
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
+      {fade && (
+        <defs>
+          <linearGradient id={`steam-${at.x}`} gradientUnits="userSpaceOnUse" x1={0} y1={y0} x2={0} y2={y0 - 80}>
+            <stop offset={0} stopColor="#f6ead2" stopOpacity={0} />
+            <stop offset={0.35} stopColor="#f6ead2" stopOpacity={1} />
+            <stop offset={1} stopColor="#f6ead2" stopOpacity={0.6} />
+          </linearGradient>
+        </defs>
+      )}
+      {[-12, 12].map((dx, i) => {
+        const ph = t * 5 + i * 1.7;
+        const d = Array.from({ length: 9 }, (_, k) => `${(at.x + dx + Math.sin(ph + k * 0.6) * 8).toFixed(1)},${y0 - k * 10}`).join(" L ");
+        return (
+          <path
+            key={i}
+            d={`M ${d}`}
+            fill="none"
+            stroke={fade ? `url(#steam-${at.x})` : "#f6ead2"}
+            strokeOpacity={0.75 - 0.15 * Math.sin(ph)}
+            strokeWidth={5}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        );
+      })}
+    </svg>
+  );
+};
 
 const Scene: React.FC<{ p: "a" | "b"; u: number }> = ({ p, u }) => {
   const s = SHOTS[p];
@@ -62,7 +84,7 @@ const Scene: React.FC<{ p: "a" | "b"; u: number }> = ({ p, u }) => {
       {sweat > 0 && <Sweat x={562} y={700 + sweatY} s={sweat} />}
       <Layer src={`f13/${p}-colleagues.png`} origin={s.lean} transform={`translate(${-10 * lean}px, ${4 * lean}px) rotate(${-2.2 * lean}deg)`}>
         {s.cups.map((c, i) => (
-          <Steam key={i} at={c} t={u + i * 0.4} />
+          <Steam key={i} at={c} t={u + i * 0.4} fade={p === "b"} />
         ))}
       </Layer>
       {/* the desk in front of the colleagues (A): the plate's own pixels below the desk top */}
