@@ -125,6 +125,18 @@ const Shots2to13: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → 15: adds the game show (72 frames, 12.0–13.2 s). SHOT 14 is set aside.
+const Shots2to15: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={660}>
+      <Shots2to13 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={72}>
+      <Show />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -145,6 +157,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
     <Composition id="Shots2to12" component={Shots2to12} {...{ ...still, durationInFrames: 534 }} />
+    <Composition id="Shots2to15" component={Shots2to15} {...{ ...still, durationInFrames: 732 }} />
     <Composition id="Shots2to13" component={Shots2to13} {...{ ...still, durationInFrames: 660 }} />
     <Composition id="Show" component={Show} {...{ ...still, durationInFrames: 72 }} />
     <Composition id="Office" component={Office} {...{ ...still, durationInFrames: 126 }} />

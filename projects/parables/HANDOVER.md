@@ -43,7 +43,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- SHOT 13 (office, 9.9–12.0 s): `Office.tsx` from cloud Codex plates A1/B1 (`f13a1`, `f13b1`; `public/f13` via prep-plate then `scripts/prep-office13.py` for the layers, git-ignored), stills `q30`; draft `Shots2to13` (534 + 126 frames, 11.0 s) approved. Next: SHOT 15 (game show, "BLACK.", 12.0 s) and SHOT 14 (reveal across eras, A1's composition). Open question (owner): whether era cuts work in this form at all; decide when the whole piece is watchable. A1's composition is the master for SHOT 14.
+- SHOT 13 (office, 9.9–12.0 s): `Office.tsx` from cloud Codex plates A1/B1 (`f13a1`, `f13b1`; `public/f13` via prep-plate then `scripts/prep-office13.py` for the layers, git-ignored), stills `q30`; draft `Shots2to13` (534 + 126 frames, 11.0 s) approved. SHOT 15 (game show, 12.0–13.2 s): `Show.tsx` from Codex plates A, C, C1 (`f15a`, `f15c`, `f15c1`; `public/f15` via prep-plate, git-ignored; each plate scaled so its frame fills ours), stills `q31`; draft `Shots2to15` (660 + 72 frames, 12.2 s) waits for the owner. SHOT 14 set aside. Next: SHOT 16 (red dimension, "one of each", 13.2 s). Open question (owner): whether era cuts work in this form at all; decide when the whole piece is watchable. A1's composition is the master for SHOT 14.
 
 ## Traps
 - SHEET 2 (four eras) is a rough sheet with wrong details, and Codex copies them into shots: make a clean, corrected model sheet before the next shots that lean on it (BRIEF decision 2026-12-15).
