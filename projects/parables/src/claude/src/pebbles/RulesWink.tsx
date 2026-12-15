@@ -58,13 +58,13 @@ const Gaze: React.FC<{ from: [number, number]; to: [number, number]; p: number; 
   );
 };
 
-export const Floating: React.FC<{ t: number; scene: React.ReactNode; over?: React.ReactNode }> = ({ t, scene, over }) => (
+export const Floating: React.FC<{ t: number; scene: React.ReactNode; over?: React.ReactNode; overClip?: string }> = ({ t, scene, over, overClip = clip(ABOVE) }) => (
   <div style={{ position: "absolute", inset: 0, transform: `rotate(${Math.sin(t * 1.7) * 0.35}deg)`, transformOrigin: "540px 1100px" }}>
     <svg width={1080} height={1920} style={{ position: "absolute" }}>
       <polygon points={outer(FRAME, 14)} fill="none" stroke={C.white} strokeWidth={4} />
     </svg>
     <div style={{ position: "absolute", inset: 0, clipPath: clip(FRAME) }}>{scene}</div>
-    {over && <div style={{ position: "absolute", inset: 0, clipPath: clip(ABOVE) }}>{over}</div>}
+    {over && <div style={{ position: "absolute", inset: 0, clipPath: overClip }}>{over}</div>}
   </div>
 );
 

@@ -3002,6 +3002,105 @@
               "text": "Make concept images for SHOT 18 of the Parables project in the repo <repo>: 3 options, 2 variants of each (6 images). Read the SHARED STYLE block in projects/parables/prompts/2026-12-11-pebbles-concept-frames.md (the first ```text block under \"## Prompt\") and follow it (earthly world).\n\nReferences, in this order:\n1. projects/parables/references/images/pebbles-model-sheet-palace-2.png — THE CAST AND PROPS. Every face, costume, height and prop comes from here: the girl, the king (grinning and sulking), the father (worried and relieved), the two courtiers, the father's sand purse, the debt note whole and torn. Keep the heights: the father is the tallest, the girl is a head taller than the king without his crown.\n2. projects/parables/references/images/pebbles-shot-01-b1-over-shoulder.png — the manner of the finished film: sharp angular shapes, the king's hand (angular, NO fingernails), his RING (a thick plain yellow band with two small white highlights, not a signet), the floating frame and the palace: dark teal wall #0f5b5c, cream columns and arches, steps.\n3. projects/parables/references/images/pebbles-shot-08-a-father-centre.png — the same palace room with its sand floor, and the father in it.\nDo NOT use pebbles-sheet-02-four-eras-f.png.\n\nEvery image: vertical 9:16, 1080 x 1920, inside the floating frame (black around it, the thin white contour line), the frame's TOP EDGE at about 19–22% of the height (about 370–420 px), its bottom at about 95%; the black area above the frame EMPTY. NO TEXT anywhere: no caption, no letters or numbers; the note carries plain lines instead of writing. Keep clear margins: no key element touches the canvas edge; keep faces out of the right 12% strip and the bottom 22%.\n\nThe story: the king has lost. The debt is cancelled, and so is the wedding. Light, comic, relieved; nobody is cruel.\n\n  A — \"Debt forgiven.\" Close and wide-angle: the two halves of the torn debt note fly toward us, large in the foreground, tilted apart, the crimson seal split between them. Between and behind them the father, full of relief, long arms straight up, holds his empty sand purse over his head by its bottom, like a flag. The two courtiers, small behind him, clap. No king, no girl.\n  B — \"Wedding cancelled.\" Low camera at floor level: the heavy ring, huge in the foreground, rolls on its edge across the sand floor toward the king. The king in the middle distance, crown slightly tilted, arms folded, sulks and looks at the ring. On the other side the girl walks away toward the edge of the frame, her back half turned, braid swinging, a half-smile over her shoulder. No father.\n  C — everything in one wide frame, for comparison: the note's two halves in the air, the father with the purse over his head, the ring rolling to the sulking king, the girl walking out. Clear groups with space between them, one strong diagonal.\n\nThe note halves and the ring must not touch or overlap any figure: they will be cut out and animated. Plain floor or wall behind them. No motion lines, no confetti, no sweat.\n\nMake 2 variants of each, each a different take on the composition. Before saving, check: the ring in B is a ring lying on nobody's hand; the girl has one braid; the king's crown has three points; every hand has five fingers; the father's purse is sand-coloured, not plum.\n\nSave as projects/parables/references/images/pebbles-shot-18-a1-debt.png, pebbles-shot-18-a2-debt.png, pebbles-shot-18-b1-ring.png, pebbles-shot-18-b2-ring.png, pebbles-shot-18-c1-wide.png and pebbles-shot-18-c2-wide.png and tell me the full paths."
             }
           ]
+        },
+        {
+          "id": "f18a3",
+          "title": "Empty room for A — 1",
+          "author": "codex",
+          "date": "2026-12-15",
+          "parent": "f18a2",
+          "group": "Clean plates",
+          "status": "chosen",
+          "image": "media/parables/studies/f18a3.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-18-a0-room-1.png",
+          "note": "A without the father and the note; the closest to the drawn plate, used to cut the figures out.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-15-pebbles-shot18-background-generation.md",
+              "title": "SHOT 18 — clean background plates",
+              "date": "2026-12-15",
+              "author": "codex",
+              "tool": "built-in image_gen",
+              "text": "Create a CLEAN BACKGROUND PLATE by ONLY REMOVING specified objects from the attached exact source picture. This is a PRECISE INPAINTING EDIT, NOT a new composition. Same1080x1920, SAME FRAME, black margin, white border vertices, camera and crop. Every surviving pixel should remain as close to pixel-for-pixel original as possible: no repositioning, scaling, redrawing faces or altering palette/lighting. NO TEXT, add nobody and nothing.\nREMOVE father COMPLETELY: both hands at top, long raised arms, upside-down sand purse and ALL cords/tassels, head/white hair/nose, tunic/teal patches, dark legs/pointed shoes. Also REMOVE BOTH torn parchment halves in foreground, their plain lines, outlines and ALL crimson wax seal parts. Remove EVERY residual shadow from removed objects on floor. KEEP TWO CLAPPING COURTIERS EXACTLY unchanged at left: grey-haired woman plum gown and curly-haired man teal coat, their hands, faces, clothing, shadows/feet and complete silhouettes.\nFill father region with continuation of SAME teal wall, cream arches, RIGHT cream column and steps. Align existing architectural edges and SAME horizon line; below horizon continue FLAT SAME SAND FLOOR seamlessly. Fill note regions with uninterrupted same sand floor, no stains, marks, shadows or shapes. Do not remove/repaint/move courtiers. Father and paper are GONE, no replacement objects.\nIndependent removal take 1. Only missing background is inferred; surviving scene should not change."
+            }
+          ]
+        },
+        {
+          "id": "f18a4",
+          "title": "Empty room for A — 2",
+          "author": "codex",
+          "date": "2026-12-15",
+          "parent": "f18a2",
+          "group": "Clean plates",
+          "status": "explored",
+          "image": "media/parables/studies/f18a4.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-18-a0-room-2.png",
+          "note": "The second take; the courtiers shift a little more.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-15-pebbles-shot18-background-generation.md",
+              "title": "SHOT 18 — clean background plates",
+              "date": "2026-12-15",
+              "author": "codex",
+              "tool": "built-in image_gen",
+              "text": "Create a CLEAN BACKGROUND PLATE by ONLY REMOVING specified objects from the attached exact source picture. This is a PRECISE INPAINTING EDIT, NOT a new composition. Same1080x1920, SAME FRAME, black margin, white border vertices, camera and crop. Every surviving pixel should remain as close to pixel-for-pixel original as possible: no repositioning, scaling, redrawing faces or altering palette/lighting. NO TEXT, add nobody and nothing.\nREMOVE father COMPLETELY: both hands at top, long raised arms, upside-down sand purse and ALL cords/tassels, head/white hair/nose, tunic/teal patches, dark legs/pointed shoes. Also REMOVE BOTH torn parchment halves in foreground, their plain lines, outlines and ALL crimson wax seal parts. Remove EVERY residual shadow from removed objects on floor. KEEP TWO CLAPPING COURTIERS EXACTLY unchanged at left: grey-haired woman plum gown and curly-haired man teal coat, their hands, faces, clothing, shadows/feet and complete silhouettes.\nFill father region with continuation of SAME teal wall, cream arches, RIGHT cream column and steps. Align existing architectural edges and SAME horizon line; below horizon continue FLAT SAME SAND FLOOR seamlessly. Fill note regions with uninterrupted same sand floor, no stains, marks, shadows or shapes. Do not remove/repaint/move courtiers. Father and paper are GONE, no replacement objects.\nIndependent removal take 1. Only missing background is inferred; surviving scene should not change."
+            }
+          ]
+        },
+        {
+          "id": "f18b3",
+          "title": "Empty room for B — 1",
+          "author": "codex",
+          "date": "2026-12-15",
+          "parent": "f18b2",
+          "group": "Clean plates",
+          "status": "explored",
+          "image": "media/parables/studies/f18b3.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-18-b0-room-1.png",
+          "note": "B without the girl and the ring.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-15-pebbles-shot18-background-generation.md",
+              "title": "SHOT 18 — clean background plates",
+              "date": "2026-12-15",
+              "author": "codex",
+              "tool": "built-in image_gen",
+              "text": "Create a CLEAN BACKGROUND PLATE by ONLY REMOVING specified objects from the attached exact source picture. This is a PRECISE INPAINTING EDIT, NOT a new composition. Same1080x1920, SAME FRAME, black margin, white border vertices, camera and crop. Every surviving pixel should remain as close to pixel-for-pixel original as possible: no repositioning, scaling, redrawing faces or altering palette/lighting. NO TEXT, add nobody and nothing.\nREMOVE father COMPLETELY: both hands at top, long raised arms, upside-down sand purse and ALL cords/tassels, head/white hair/nose, tunic/teal patches, dark legs/pointed shoes. Also REMOVE BOTH torn parchment halves in foreground, their plain lines, outlines and ALL crimson wax seal parts. Remove EVERY residual shadow from removed objects on floor. KEEP TWO CLAPPING COURTIERS EXACTLY unchanged at left: grey-haired woman plum gown and curly-haired man teal coat, their hands, faces, clothing, shadows/feet and complete silhouettes.\nFill father region with continuation of SAME teal wall, cream arches, RIGHT cream column and steps. Align existing architectural edges and SAME horizon line; below horizon continue FLAT SAME SAND FLOOR seamlessly. Fill note regions with uninterrupted same sand floor, no stains, marks, shadows or shapes. Do not remove/repaint/move courtiers. Father and paper are GONE, no replacement objects.\nIndependent removal take 1. Only missing background is inferred; surviving scene should not change."
+            }
+          ]
+        },
+        {
+          "id": "f18b4",
+          "title": "Empty room for B — 2",
+          "author": "codex",
+          "date": "2026-12-15",
+          "parent": "f18b2",
+          "group": "Clean plates",
+          "status": "chosen",
+          "image": "media/parables/studies/f18b4.jpg",
+          "source": "projects/parables/references/images/pebbles-shot-18-b0-room-2.png",
+          "note": "The same, a little closer to the drawn plate; used.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-15-pebbles-shot18-background-generation.md",
+              "title": "SHOT 18 — clean background plates",
+              "date": "2026-12-15",
+              "author": "codex",
+              "tool": "built-in image_gen",
+              "text": "Create a CLEAN BACKGROUND PLATE by ONLY REMOVING specified objects from the attached exact source picture. This is a PRECISE INPAINTING EDIT, NOT a new composition. Same1080x1920, SAME FRAME, black margin, white border vertices, camera and crop. Every surviving pixel should remain as close to pixel-for-pixel original as possible: no repositioning, scaling, redrawing faces or altering palette/lighting. NO TEXT, add nobody and nothing.\nREMOVE father COMPLETELY: both hands at top, long raised arms, upside-down sand purse and ALL cords/tassels, head/white hair/nose, tunic/teal patches, dark legs/pointed shoes. Also REMOVE BOTH torn parchment halves in foreground, their plain lines, outlines and ALL crimson wax seal parts. Remove EVERY residual shadow from removed objects on floor. KEEP TWO CLAPPING COURTIERS EXACTLY unchanged at left: grey-haired woman plum gown and curly-haired man teal coat, their hands, faces, clothing, shadows/feet and complete silhouettes.\nFill father region with continuation of SAME teal wall, cream arches, RIGHT cream column and steps. Align existing architectural edges and SAME horizon line; below horizon continue FLAT SAME SAND FLOOR seamlessly. Fill note regions with uninterrupted same sand floor, no stains, marks, shadows or shapes. Do not remove/repaint/move courtiers. Father and paper are GONE, no replacement objects.\nIndependent removal take 1. Only missing background is inferred; surviving scene should not change."
+            }
+          ]
+        },
+        {
+          "id": "q34",
+          "title": "Palace — debt forgiven, wedding cancelled",
+          "author": "claude",
+          "date": "2026-12-15",
+          "parent": "f18b2",
+          "status": "proposed",
+          "image": "media/parables/studies/q34.jpg",
+          "source": "projects/parables/references/images/pebbles-shot18-palace-sheet.jpg",
+          "note": "SHOT 18 in code: the debt note flies in and tears, the father jumps with the empty purse, his hands breaking out over the frame; then the ring rolls to the sulking king and the girl walks out."
         }
       ]
     },

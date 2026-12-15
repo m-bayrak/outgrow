@@ -64,6 +64,9 @@
 
 | `pebbles-shot-18-a{1,2}-debt.png`, `pebbles-shot-18-b{1,2}-ring.png`, `pebbles-shot-18-c{1,2}-wide.png` (Codex, 2026-12-15) | Six SHOT 18 palace concepts from chosen model sheet 2. A: torn debt note, relieved father and clapping courtiers. B: isolated free plain rolling ring, sulking king and departing girl. C: both beats together. Prop silhouettes separated from figures on plain sand for cutouts; father's empty inverted purse restored after spacing edits. Prompts in `2026-12-15-pebbles-shot18-generation.md`. |
 
+| `pebbles-shot-18-a0-room-{1,2}.png`, `pebbles-shot-18-b0-room-{1,2}.png` (Codex, 2026-12-15) | Clean background edits: A retains only the two clapping courtiers, removes father/purse/note; B retains king, removes girl/ring and their shadows. Two independent built-in image_gen takes per source. Generative plates have slight contour/frame drift; compare registration before layered animation. |
+| `pebbles-shot18-palace-sheet.jpg` (Claude, 2026-12-15) | SHOT 18 stills sheet (study `q34`), composition `Palace`. |
+
 ## External references (not stored)
 
 | Source | Specific lesson (with time ranges) |

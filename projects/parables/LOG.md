@@ -194,3 +194,12 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The owner wants the whole bag of sheet 1 on sheet 2: `pebbles-model-sheet-palace-3.png` (`src/claude/scripts/fix-model-sheet-bag.py`, rewritten), study `s4d`, now the canon; `s4c` superseded.
 - SHOT 18: the owner chose A2 → B2 and asked for more of the father and the torn contract. Concepts filed as studies `f18a1`–`f18c2`. Proposed: A2 ~1.8 s, B2 with the father and a note half behind, cut from A2 in code. Message for the clean plates: section *The clean plates* in `prompts/2026-12-15-pebbles-shot18-palace-codex.md`. Open: the owner's yes and the plates.
 - The owner confirmed A2 → B2 as drawn: the father and the torn note are already in A2, so nothing is added to B2 (BRIEF decision). Open: the clean plates from Codex.
+
+## 2026-12-15 · codex · claude/parables-concept-frames-3ca41e
+- Made four built-in image_gen background edits, all 1080 × 1920: `references/images/pebbles-shot-18-a0-room-{1,2}.png` from A2 (father, purse, note halves/seal removed; clapping courtiers retained); `pebbles-shot-18-b0-room-{1,2}.png` from B2 (girl, ring and their shadows removed; king retained). Palace wall/arches/columns/steps/horizon/floor continued, no replacement objects. Sources retained. Prompts saved in `prompts/2026-12-15-pebbles-shot18-background-generation.md`; references index updated.
+- Visually reviewed all four: removed objects and shadows absent, no text, surviving cast present. Open: owner choice and registration check before layering; slight contour/frame shifts mean pixel-identical alignment is not guaranteed. No montage/source changes, publication, commit or push.
+
+## 2026-12-15 · claude · claude/parables-concept-frames-3ca41e
+- Codex's four clean rooms filed as studies `f18a3`, `f18a4`, `f18b3`, `f18b4`; used: A room 1, B room 2 (the smallest difference from the drawn plates).
+- Composition `Palace` (204 frames, 19.0–22.4 s, `src/pebbles/Palace.tsx`), layers cut by `scripts/prep-palace18.py` into `public/f18` (git-ignored) as the difference between plate and empty room. A, 1.8 s: the note flies in whole, tears at 0.5 s, the father jumps three times, his hands break out over the frame, the courtiers bob. B, 1.6 s: the ring rolls to the king, its highlights running round the band, and wobbles to a stop; the king huffs; the girl walks out right, braid swinging. `Floating` got an optional `overClip`.
+- Sheet `references/images/pebbles-shot18-palace-sheet.jpg`, study `q34`. Lint clean. Open: the owner's review, then the `Shots2to18` draft.

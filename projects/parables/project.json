@@ -1329,6 +1329,65 @@
       "image": "media/parables/studies/f18c2.jpg",
       "source": "projects/parables/references/images/pebbles-shot-18-c2-wide.png",
       "note": "The same, the king in the middle; also crowded."
+    },
+    {
+      "id": "f18a3",
+      "title": "Empty room for A — 1",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f18a2",
+      "group": "Clean plates",
+      "status": "chosen",
+      "image": "media/parables/studies/f18a3.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-a0-room-1.png",
+      "note": "A without the father and the note; the closest to the drawn plate, used to cut the figures out."
+    },
+    {
+      "id": "f18a4",
+      "title": "Empty room for A — 2",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f18a2",
+      "group": "Clean plates",
+      "status": "explored",
+      "image": "media/parables/studies/f18a4.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-a0-room-2.png",
+      "note": "The second take; the courtiers shift a little more."
+    },
+    {
+      "id": "f18b3",
+      "title": "Empty room for B — 1",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f18b2",
+      "group": "Clean plates",
+      "status": "explored",
+      "image": "media/parables/studies/f18b3.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-b0-room-1.png",
+      "note": "B without the girl and the ring."
+    },
+    {
+      "id": "f18b4",
+      "title": "Empty room for B — 2",
+      "author": "codex",
+      "date": "2026-12-15",
+      "parent": "f18b2",
+      "group": "Clean plates",
+      "status": "chosen",
+      "image": "media/parables/studies/f18b4.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-b0-room-2.png",
+      "note": "The same, a little closer to the drawn plate; used."
+    },
+    {
+      "id": "q34",
+      "title": "Palace — debt forgiven, wedding cancelled",
+      "author": "claude",
+      "date": "2026-12-15",
+      "parent": "f18b2",
+      "status": "proposed",
+      "image": "media/parables/studies/q34.jpg",
+      "source": "projects/parables/references/images/pebbles-shot18-palace-sheet.jpg",
+      "note": "SHOT 18 in code: the debt note flies in and tears, the father jumps with the empty purse, his hands breaking out over the frame; then the ring rolls to the sulking king and the girl walks out."
     }
   ]
 }
