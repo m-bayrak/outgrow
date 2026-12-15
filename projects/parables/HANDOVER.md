@@ -42,7 +42,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs`.
 
 ## Next
-- SHOT 13 (office, 9.9–12.0 s): `Office.tsx` from cloud Codex plates A1/B1 (`f13a1`, `f13b1`; `public/f13` via prep-plate, git-ignored), stills `q29` wait for the owner; then the draft `Shots2to13` (534 + 126 frames). A1's composition is the master for SHOT 14.
+- SHOT 13 (office, 9.9–12.0 s): `Office.tsx` from cloud Codex plates A1/B1 (`f13a1`, `f13b1`; `public/f13` via prep-plate, git-ignored), stills `q29`; draft `Shots2to13` (534 + 126 frames, 11.0 s) waits for the owner. Open question (owner): whether era cuts work in this form at all; decide when the whole piece is watchable. A1's composition is the master for SHOT 14.
 
 ## Traps
 - Codex cannot keep an edit pixel-aligned with its source: when a layer is split off, take the edited plate as the new base rather than A.

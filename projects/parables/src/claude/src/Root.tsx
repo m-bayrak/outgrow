@@ -112,6 +112,18 @@ const Shots2to12: React.FC = () => (
   </Series>
 );
 
+// SHOT 2 → 13: adds the office (126 frames, 9.9–12.0 s).
+const Shots2to13: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={534}>
+      <Shots2to12 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={126}>
+      <Office />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -132,6 +144,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
     <Composition id="Shots2to12" component={Shots2to12} {...{ ...still, durationInFrames: 534 }} />
+    <Composition id="Shots2to13" component={Shots2to13} {...{ ...still, durationInFrames: 660 }} />
     <Composition id="Office" component={Office} {...{ ...still, durationInFrames: 126 }} />
     <Composition id="Lost" component={Lost} {...{ ...still, durationInFrames: 30 }} />
     <Composition id="Turn" component={Turn} {...{ ...still, durationInFrames: 96 }} />
