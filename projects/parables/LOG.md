@@ -233,3 +233,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
 - The owner keeps the era cuts and takes the longer caption (BRIEF, Decisions). `EraBurst`: frame 0's caption in its place over the burst; the cards' top edge lowered (y 258–300 → 334–366) and their landing scaled from the top, so no frame line crosses the text; hand, containers and pebbles did not move, the cut into SHOT 3 holds.
 - `out/film-draft.mp4` and `out/film-loop-check.mp4` rendered again, the overview sheet (`q37`) refreshed. Lint clean. Open: the placeholder voice against the picture.
+- Correction to the entry above: the refreshed overview had overwritten `docs/media/parables/studies/q37.jpg`, against the rule; `q37` is restored as it was and the new sheet is `pebbles-film-overview-sheet-2.jpg`, study `q38`.

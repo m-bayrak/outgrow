@@ -1465,10 +1465,21 @@
       "author": "claude",
       "date": "2026-12-16",
       "parent": "q35",
-      "status": "proposed",
+      "status": "superseded",
       "image": "media/parables/studies/q37.jpg",
       "source": "projects/parables/references/images/pebbles-film-overview-sheet.jpg",
       "note": "Frame 0 to the loop, 26.5 s: after the final words the king lets the second pebble go again, and the film restarts in the middle of its fall."
+    },
+    {
+      "id": "q38",
+      "title": "The whole piece, the question held longer",
+      "author": "claude",
+      "date": "2026-12-16",
+      "parent": "q37",
+      "status": "chosen",
+      "image": "media/parables/studies/q38.jpg",
+      "source": "projects/parables/references/images/pebbles-film-overview-sheet-2.jpg",
+      "note": "The same cut; frame 0's question now stays up over the era burst, 1.8 s in all."
     }
   ]
 }

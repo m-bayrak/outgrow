@@ -22,7 +22,7 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- The whole piece: composition `Film` (1590 frames, 26.5 s: SHOT 1 60 + `Shots2to19` 1500 + SHOT 20 loop 30), local draft `out/film-draft.mp4`, loop check `out/film-loop-check.mp4`, sheet `q37`. The era cuts stay (owner); frame 0's caption holds over the era burst (1.8 s).
+- The whole piece: composition `Film` (1590 frames, 26.5 s: SHOT 1 60 + `Shots2to19` 1500 + SHOT 20 loop 30), local draft `out/film-draft.mp4`, loop check `out/film-loop-check.mp4`, sheet `q38`. The era cuts stay (owner); frame 0's caption holds over the era burst (1.8 s).
 - Next: the placeholder voice (Kokoro, `tools/voice-over.py`) against the picture, the owner's final voice, sound effects, final render.
 
 ## Traps
