@@ -268,3 +268,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-16 · claude · claude/parables-01-master
 - Version 01 merged (PR 34) and live on the site. The master is in the GitHub release `parables-01` and linked from `project.json`, so the site offers it as a download.
 - Open: the next parable.
+
+## 2026-12-16 · claude · claude/parables-01-posts
+- Post texts for version 01, YouTube Shorts and LinkedIn: `posts/2026-12-16-pebbles.md` (a new folder for texts around a film). Drafts, not posted yet.
+- Open: one spelling of the series name; after posting, the results go to `PUBLISHING.md`.
