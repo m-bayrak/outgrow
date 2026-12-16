@@ -261,3 +261,6 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
 - The owner approved the film. Version 01, "The Pebbles": `docs/media/parables/01-claude-pebbles.mp4` (7.9 MB) and `.jpg` (frame 0), entry in `project.json` (based on q38), README row. The narrator's text with delivery tags: `prompts/2026-12-16-pebbles-voice-elevenlabs.md`. Checked on the local site: it plays and loops.
 - Not pushed. Open: the owner confirms the ElevenLabs licence; then a PR and the master as a release, when asked.
+
+## 2026-12-16 · claude · claude/parables-01-pebbles
+- The owner confirmed the voice may be published and asked for the PR. It goes from `claude/parables-01-pebbles`: the same commits as `claude/parables-concept-frames-3ca41e` with one local path replaced in three old ones, so their hashes differ. Continue from the published branch, or from `main` once merged.
