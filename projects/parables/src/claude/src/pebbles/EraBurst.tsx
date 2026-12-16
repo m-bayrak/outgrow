@@ -192,7 +192,7 @@ export const EraBurst: React.FC<{ stack?: boolean }> = ({ stack = true }) => {
           inset: 0,
           transformOrigin: `${CARD_C[0]}px ${CARD_C[1]}px`,
           transform: `translate(${rest.dx}px, ${rest.dy + (1 - k) * -50}px) rotate(${rest.r + (1 - k) * 2.5}deg) scale(${s})`,
-          opacity: interpolate(k, [0, 0.25], [0, 1], { extrapolateRight: "clamp" }),
+          opacity: i === 0 ? 1 : interpolate(k, [0, 0.25], [0, 1], { extrapolateRight: "clamp" }), // the first card cuts in: no black frame after SHOT 1
         };
         return (
           <div key={era} style={style}>

@@ -90,10 +90,13 @@ export const outer = (p: Poly, d: number) => {
   return pts(p.map(([x, y]) => [x + ((x - cx) / Math.hypot(x - cx, y - cy)) * d, y + ((y - cy) / Math.hypot(x - cx, y - cy)) * d]));
 };
 
-export const Frame0Layers: React.FC<{ kind: "png" | "svg"; zoom?: number }> = ({ kind, zoom }) => {
+/** SHOT 20, the loop: the half second before frame 0 (`before`), no caption; its next frame would be frame 0. */
+export const LOOP_FRAMES = 30;
+
+export const Frame0Layers: React.FC<{ kind: "png" | "svg"; zoom?: number; before?: boolean }> = ({ kind, zoom, before }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const t = frame / fps;
+  const t = (frame - (before ? LOOP_FRAMES : 0)) / fps;
 
   // camera: slow push-in toward the bag
   const cam = zoom ?? interpolate(t, [0, 2], [1, 1.07], { extrapolateRight: "clamp" });
@@ -104,8 +107,8 @@ export const Frame0Layers: React.FC<{ kind: "png" | "svg"; zoom?: number }> = ({
     transformOrigin: zoom ? "420px 1000px" : "600px 1150px",
   };
   // the pebble is already falling at frame 0 and drops into the bag at 0.32 s
-  const fall = interpolate(t, [0, 0.32], [0, 1], { extrapolateRight: "clamp", easing: Easing.in(Easing.quad) });
-  const pebY = interpolate(fall, [0, 1], [1050, 1190]);
+  // (let go 0.8 s earlier, behind the fingers, which the loop shows)
+  const pebY = Math.min(1190, 905 + 0.5 * 457 * Math.pow(t + 0.797, 2));
   const landed = t >= 0.32;
   // the bag "sighs": a squash on landing, then a slow settle
   const sq = landed ? Math.exp(-(t - 0.32) * 5) * Math.sin((t - 0.32) * 14) : 0;
@@ -129,11 +132,12 @@ export const Frame0Layers: React.FC<{ kind: "png" | "svg"; zoom?: number }> = ({
       <div style={{ position: "absolute", inset: 0, clipPath: clip(COLLAR_FRONT) }}>
         <Put kind={kind} l={winking ? L.wink : L.head} x={HEAD.x} y={HEAD.y} w={HEAD.w} origin={[0.3, 0.98]} style={headStyle} />
       </div>
+      {t < 0 && <Put kind={kind} l={L.pebble} x={590} y={pebY - 24} w={70} style={{ transform: "rotate(-14deg)" }} />}
       <Put kind={kind} l={L.hand} x={300} y={770} w={640} origin={[0.05, 0.3]} style={handStyle} />
       <Put kind={kind} l={L.girl} x={-30} y={720} w={480} origin={[0.5, 0.9]} style={girlStyle} />
       {landed && <Put kind={kind} l={L.pebble} x={590} y={pebY - 24} w={70} />}
       <Put kind={kind} l={L.bag} x={410} y={1140} w={440} origin={[0.5, 1]} style={bagStyle} />
-      {!landed && <Put kind={kind} l={L.pebble} x={590} y={pebY - 24} w={70} style={{ transform: "rotate(-14deg)" }} />}
+      {!landed && t >= 0 && <Put kind={kind} l={L.pebble} x={590} y={pebY - 24} w={70} style={{ transform: "rotate(-14deg)" }} />}
     </div>
   );
 
@@ -151,15 +155,17 @@ export const Frame0Layers: React.FC<{ kind: "png" | "svg"; zoom?: number }> = ({
           </div>
         </div>
       </div>
-      <svg width={1080} height={1920} style={{ position: "absolute" }}>
-        <Caption
-          y={56}
-          lines={[
-            ["BOTH BLACK.", 132],
-            ["HOW DOES SHE WIN?", 82],
-          ]}
-        />
-      </svg>
+      {!before && (
+        <svg width={1080} height={1920} style={{ position: "absolute" }}>
+          <Caption
+            y={56}
+            lines={[
+              ["BOTH BLACK.", 132],
+              ["HOW DOES SHE WIN?", 82],
+            ]}
+          />
+        </svg>
+      )}
     </AbsoluteFill>
   );
 };

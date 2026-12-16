@@ -3239,10 +3239,21 @@
           "author": "claude",
           "date": "2026-12-16",
           "parent": "f18w2",
-          "status": "proposed",
+          "status": "chosen",
           "image": "media/parables/studies/q36.jpg",
           "source": "projects/parables/references/images/pebbles-shot18-walk-sheet.jpg",
           "note": "The skirt flows between the four drawn phases, the planted foot stays on the ground, the arms and the braid swing with the steps."
+        },
+        {
+          "id": "q37",
+          "title": "The whole piece, two frames a second",
+          "author": "claude",
+          "date": "2026-12-16",
+          "parent": "q35",
+          "status": "proposed",
+          "image": "media/parables/studies/q37.jpg",
+          "source": "projects/parables/references/images/pebbles-film-overview-sheet.jpg",
+          "note": "Frame 0 to the loop, 26.5 s: after the final words the king lets the second pebble go again, and the film restarts in the middle of its fall."
         }
       ]
     },

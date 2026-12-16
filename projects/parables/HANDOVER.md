@@ -1,12 +1,12 @@
-# Handover · parables · 2026-12-15 · claude · claude/parables-concept-frames-3ca41e (after SHOT 19)
+# Handover · parables · 2026-12-15 · claude · claude/parables-concept-frames-3ca41e (whole piece assembled)
 
 ## Now
-- Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). Latest approved draft: `Shots2to19` (SHOT 2 → 13, 15–19; 25.0 s; frame 0 / SHOT 1 is not in it).
+- Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). All shots approved, SHOT 14 set aside; the whole piece is composition `Film`.
 - Timeline vs the BRIEF beats table: +0.3 s (SHOT 3 is 0.8 s), +0.5 s (SHOT 12 insert), −1.2 s (SHOT 16 is 3.0 s). SHOT 6 dropped, SHOT 14 set aside; the owner doubts the era cuts in this form: decide on the whole piece.
 - Not pushed; nothing on `main`. Keep working on this branch.
 
 ## Approved (stills / study ids)
-- Style F (`s1f`), frame 0 (`f1b1`); SHOT 2 `q3`, 3 `q9`/`q10`, 4 `q16`, 5 `q17`, 7B `q18`, 8 `q20`, 9 `q28`, 10 `q22`, 11 `q23`, 12 `q25`, 13 `q30`, 15 `q31`, 16 `q32`, 17 `q33`, 18 `q34`, 19 `q35`.
+- Style F (`s1f`), frame 0 (`f1b1`); SHOT 2 `q3`, 3 `q9`/`q10`, 4 `q16`, 5 `q17`, 7B `q18`, 8 `q20`, 9 `q28`, 10 `q22`, 11 `q23`, 12 `q25`, 13 `q30`, 15 `q31`, 16 `q32`, 17 `q33`, 18 `q34`, 18 B walk `q36`, 19 `q35`.
 - Figurative characters come from generated images, never hand-coded SVG; the red dimension is vector code. The ring is on the ring finger.
 - Codex concept messages ask for 2 variants of each option (owner).
 
@@ -22,9 +22,9 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- SHOT 19, the final words (`Final.tsx`, 216 frames, 22.4–26.0 s): stills `q35`, red ground (`Final`) chosen; draft `Shots2to19` (1284 + 216 = 1500 frames, 25.0 s) approved.
-- The girl's new walk in SHOT 18 B (`q36`; `Girl18.tsx`, `girlWalk.ts` made by `scripts/prep-walk18.py` from walk sheet A2) waits for the owner, in the draft `Shots2to19` (local `out/shots2to19-walk-draft.mp4`).
-- Then the whole piece: add frame 0, decide on the era cuts and the loop (SHOT 20).
+- The whole piece: composition `Film` (1590 frames, 26.5 s: SHOT 1 60 + `Shots2to19` 1500 + SHOT 20 loop 30), local draft `out/film-draft.mp4`, loop check `out/film-loop-check.mp4`, sheet `q37`. Waits for the owner, who also decides whether the era cuts stay.
+- Offered: keep frame 0's caption on screen over the era burst (1.0 s is short for seven words).
+- Then the placeholder voice (Kokoro, `tools/voice-over.py`) against the picture, the owner's final voice, sound effects, final render.
 
 ## Traps
 - SHEET 2 (four eras) has wrong details that Codex copies: for the palace use `s4d` instead (heights in BRIEF 2026-12-15).

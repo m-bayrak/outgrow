@@ -1,6 +1,6 @@
 import { Composition, Series } from "remotion";
 import { Frame0Brief, Frame0Concept } from "./pebbles/Frame0";
-import { Frame0Layers } from "./pebbles/Frame0Layers";
+import { Frame0Layers, LOOP_FRAMES } from "./pebbles/Frame0Layers";
 import { EraBurst } from "./pebbles/EraBurst";
 import { RedBag } from "./pebbles/RedBag";
 import { RulesWink } from "./pebbles/RulesWink";
@@ -189,6 +189,22 @@ const Shots2to19: React.FC = () => (
   </Series>
 );
 
+// The whole piece: SHOT 1 (1.0 s) → 19, then SHOT 20, the half second before frame 0, so the restart is one movement.
+const BODY = 912 + COURT_FRAMES + PALACE_FRAMES + FINAL_FRAMES;
+const Film: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={60}>
+      <Frame0Layers kind="png" />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={BODY}>
+      <Shots2to19 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={LOOP_FRAMES}>
+      <Frame0Layers kind="png" before />
+    </Series.Sequence>
+  </Series>
+);
+
 const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
@@ -209,6 +225,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
     <Composition id="Shots2to12" component={Shots2to12} {...{ ...still, durationInFrames: 534 }} />
+    <Composition id="Film" component={Film} {...{ ...still, durationInFrames: 60 + BODY + LOOP_FRAMES }} />
     <Composition id="Shots2to19" component={Shots2to19} {...{ ...still, durationInFrames: 912 + COURT_FRAMES + PALACE_FRAMES + FINAL_FRAMES }} />
     <Composition id="Shots2to18" component={Shots2to18} {...{ ...still, durationInFrames: 912 + COURT_FRAMES + PALACE_FRAMES }} />
     <Composition id="Shots2to17" component={Shots2to17} {...{ ...still, durationInFrames: 912 + COURT_FRAMES }} />
