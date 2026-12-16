@@ -1,0 +1,25 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+build
+public/f0/
+public/f2/
+public/f3/
+public/f4/
+public/f5/
+public/f7/
+public/f8/
+public/f9/
+public/f10/
+public/f11/
+public/f12/
+public/f13/
+public/f15/
+public/f17/
+public/f18/
+public/voice/
+public/pebbles-sfx.wav
