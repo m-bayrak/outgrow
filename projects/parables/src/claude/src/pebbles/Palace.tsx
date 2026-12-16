@@ -7,6 +7,7 @@
 
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { Girl, STRIDE } from "./Girl18";
 import { C, fontFamily } from "./draw";
 import { Floating } from "./RulesWink";
 
@@ -109,6 +110,9 @@ const Highlights: React.FC<{ k: number }> = ({ k }) => {
   );
 };
 
+const GIRL_S = 0.936; // the walk sheet on the plate
+const GIRL_X = -150; // where she starts, from her place on the plate
+const STEP = 0.74; // s, one step
 const ShotB: React.FC<{ u: number }> = ({ u }) => {
   const jolt = 1 + 0.035 * Math.exp(-u * 16);
   const push = interpolate(u, [0, 1.6], [1, 1.12], { ...cl, easing: Easing.inOut(Easing.quad) });
@@ -121,33 +125,31 @@ const ShotB: React.FC<{ u: number }> = ({ u }) => {
   const lean = g < 0 ? 3 * Math.sin(u * 8) : 7 * Math.exp(-g * 5) * Math.cos(g * 24);
   const hop = g < 0 ? 0 : -16 * Math.exp(-g * 8) * Math.abs(Math.sin(g * 16));
   const turn = 2.62 * p; // rounds of the band; it stops with the pair on top, as drawn
-  const k = (turn % 1) / 0.62; // the far side of the band hides them for the rest of a round
+  const hk = (turn % 1) / 0.62; // the far side of the band hides them for the rest of a round
   const ring = `translate(${rx.toFixed(2)}px, ${ry.toFixed(2)}px) scale(${rs.toFixed(4)})`;
   // the king huffs: up only, the room holds him at rest
   const huff = 0.006 * (1 + Math.sin(u * 6)) + (g > 0 ? 0.035 * Math.exp(-g * 6) * Math.abs(Math.sin(g * 12)) : 0);
-  // the girl walks out: two steps, a bob and a sway, the braid behind the beat
-  const w = interpolate(u, [0, 1.6], [0, 330], { ...cl, easing: Easing.in(Easing.ease) });
-  const step = u * 7.5;
-  const bob = -9 * Math.abs(Math.sin(step));
-  const tilt = 1.1 * Math.sin(step);
-  const braid = 6 * Math.sin(step - 0.9);
+  // the girl crosses in front of the king's hem and walks out: the ground goes by at the pace of her steps
+  const k = 1.1 + (u / STEP) * 4;
+  const w = GIRL_X + ((k - 1.1) / 4) * STRIDE * GIRL_S;
   return (
     <div style={{ ...full, transformOrigin: at(FIT.b, 400, 1130), transform: `scale(${(jolt * push).toFixed(5)})` }}>
       <div style={fit(FIT.b)}>
         <Layer name="b-room" />
         <Layer name="b-king" o="370px 1194px" t={`scaleY(${(1 + huff).toFixed(5)})`} />
         <div style={{ ...full, transform: `translateX(${w.toFixed(2)}px)` }}>
-          <Layer name="b-shade" />
-          <div style={{ ...full, transformOrigin: "800px 1360px", transform: `translateY(${bob.toFixed(2)}px) rotate(${tilt.toFixed(3)}deg)` }}>
-            <Layer name="b-girl" />
-            <Layer name="b-braid" o="858px 672px" t={`rotate(${braid.toFixed(3)}deg)`} />
+          <div style={{ ...full, transform: "translateX(4px)" }}>
+            <Layer name="b-shade" />
+          </div>
+          <div style={{ position: "absolute", left: 626, top: 495, width: 450, height: 960, transformOrigin: "0 0", transform: `scale(${GIRL_S})` }}>
+            <Girl k={k} />
           </div>
         </div>
         <div style={{ ...full, transformOrigin: "245px 1700px", transform: ring }}>
           <Layer name="b-ringshade" />
           <div style={{ ...full, transformOrigin: "245px 1700px", transform: `translateY(${hop.toFixed(2)}px) rotate(${lean.toFixed(3)}deg)` }}>
             <Layer name="b-ring" />
-            {(p >= 1 || k <= 1.3) && <Highlights k={p >= 1 ? 1 : k} />}
+            {(p >= 1 || hk <= 1.3) && <Highlights k={p >= 1 ? 1 : hk} />}
           </div>
         </div>
       </div>

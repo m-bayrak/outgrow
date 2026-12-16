@@ -2,7 +2,7 @@
 date: 2026-12-16
 author: claude
 tool: Codex image generation (built-in image_gen)
-used_for: []
+used_for: ["f18w1", "f18w2", "f18w3", "f18w4"]
 ---
 
 # Pebbles SHOT 18 B — the girl's walk, step phases

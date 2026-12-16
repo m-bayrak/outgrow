@@ -23,7 +23,7 @@
 
 ## Next
 - SHOT 19, the final words (`Final.tsx`, 216 frames, 22.4–26.0 s): stills `q35`, red ground (`Final`) chosen; draft `Shots2to19` (1284 + 216 = 1500 frames, 25.0 s) approved.
-- Now: a more realistic walk for the girl in SHOT 18 B. Message `prompts/2026-12-16-pebbles-shot18-walk-codex.md` (four phases of one step) is with the owner; waiting for `pebbles-shot-18-walk-{a1,a2,b1,b2}.png`. Then use skirt and legs from the sheet in `Palace.tsx`; head, torso and braid stay from B2.
+- The girl's new walk in SHOT 18 B (`q36`; `Girl18.tsx`, `girlWalk.ts` made by `scripts/prep-walk18.py` from walk sheet A2) waits for the owner, in the draft `Shots2to19` (local `out/shots2to19-walk-draft.mp4`).
 - Then the whole piece: add frame 0, decide on the era cuts and the loop (SHOT 20).
 
 ## Traps

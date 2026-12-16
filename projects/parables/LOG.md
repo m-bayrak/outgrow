@@ -214,3 +214,12 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
 - The owner approved the `Shots2to19` draft.
 - Codex message for the girl's walk in SHOT 18 B: `prompts/2026-12-16-pebbles-shot18-walk-codex.md` (four phases of one step; A whole figures, B lower half; 2 variants each). Open: the owner sends the PNG paths.
+
+## 2026-12-16 · codex · claude/parables-concept-frames-3ca41e
+- Generated four independent walk sheets with built-in image_gen: `references/images/pebbles-shot-18-walk-{a1,a2,b1,b2}.png`, all 1536 × 1024. A: whole girl; B: waist down only. Four ordered rightward poses per sheet (contact, weight, passing, reach), orange ankle-length skirt with darker fold and plum small-heel boots, plain sand background. Used SHOT 18 B2 and palace model sheet 3 in requested order; one correction per sheet increased figures to roughly 85% / 80% height. Prompts saved in `prompts/2026-12-16-pebbles-shot18-walk-generation.md`; references index updated.
+- Visually reviewed all four: exactly four poses, two feet per pose, distinct wide/narrow/reopening skirts, no neighbor/edge overlaps, no text/arrows/room/shadows, B has nothing above waist. Open: owner choice and exact foot-contact/waist registration check before animation; generated poses are not mechanically registered frames. Sources retained, no montage changes, commit or push.
+
+## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
+- Codex's walk sheets filed as `f18w1`–`f18w4` (group "The walk"); A2 used.
+- The girl of SHOT 18 B really walks: `src/pebbles/Girl18.tsx`. The skirt and its fold are traced from the four phases (`scripts/prep-walk18.py` → `girlWalk.ts`) and flow between them at 60 fps; the boots follow one path half a cycle apart, a planted foot moves with the ground; head, braid and arms are cut from phase 1 and swing. The whole girl now comes from sheet A2, not from plate B2. One step is 0.74 s; to keep the feet from sliding she starts 150 px further left, in front of the king's hem, and is gone about 1.1 s into the shot, which leaves the king alone with the ring for the last 0.5 s.
+- Sheet `references/images/pebbles-shot18-walk-sheet.jpg`, study `q36`; draft `out/shots2to19-walk-draft.mp4` (local, 25.0 s). Lint clean. Open: the owner's review, then the whole piece with frame 0.

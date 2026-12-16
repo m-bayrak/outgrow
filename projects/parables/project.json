@@ -1399,6 +1399,65 @@
       "image": "media/parables/studies/q35.jpg",
       "source": "projects/parables/references/images/pebbles-shot19-final-sheet.jpg",
       "note": "SHOT 19 in code: two black pebbles in the pair of islands; on \"changed\" the soul strikes one into a white outline, then lands as the full stop. Shown on the red ground and on black."
+    },
+    {
+      "id": "f18w1",
+      "title": "Walk, whole figure — 1",
+      "author": "codex",
+      "date": "2026-12-16",
+      "parent": "q34",
+      "group": "The walk",
+      "status": "explored",
+      "image": "media/parables/studies/f18w1.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-walk-a1.png",
+      "note": "Four phases of one step: contact, weight, passing, reach."
+    },
+    {
+      "id": "f18w2",
+      "title": "Walk, whole figure — 2",
+      "author": "codex",
+      "date": "2026-12-16",
+      "parent": "q34",
+      "group": "The walk",
+      "status": "chosen",
+      "image": "media/parables/studies/f18w2.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-walk-a2.png",
+      "note": "The closest to the girl of B2; the skirt, boots, arms, head and braid of the animated walk come from it."
+    },
+    {
+      "id": "f18w3",
+      "title": "Walk, skirt and boots — 1",
+      "author": "codex",
+      "date": "2026-12-16",
+      "parent": "q34",
+      "group": "The walk",
+      "status": "explored",
+      "image": "media/parables/studies/f18w3.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-walk-b1.png",
+      "note": "The lower half only."
+    },
+    {
+      "id": "f18w4",
+      "title": "Walk, skirt and boots — 2",
+      "author": "codex",
+      "date": "2026-12-16",
+      "parent": "q34",
+      "group": "The walk",
+      "status": "explored",
+      "image": "media/parables/studies/f18w4.jpg",
+      "source": "projects/parables/references/images/pebbles-shot-18-walk-b2.png",
+      "note": "The lower half only; the skirt hangs straighter."
+    },
+    {
+      "id": "q36",
+      "title": "Palace — the girl really walks out",
+      "author": "claude",
+      "date": "2026-12-16",
+      "parent": "f18w2",
+      "status": "proposed",
+      "image": "media/parables/studies/q36.jpg",
+      "source": "projects/parables/references/images/pebbles-shot18-walk-sheet.jpg",
+      "note": "The skirt flows between the four drawn phases, the planted foot stays on the ground, the arms and the braid swing with the steps."
     }
   ]
 }

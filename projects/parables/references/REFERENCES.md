@@ -68,6 +68,9 @@
 | `pebbles-shot18-palace-sheet.jpg` (Claude, 2026-12-15) | SHOT 18 stills sheet (study `q34`), composition `Palace`. |
 | `pebbles-shot19-final-sheet.jpg` (Claude, 2026-12-15) | SHOT 19 stills sheet (study `q35`), compositions `Final` (red) and `FinalBlack`. |
 
+| `pebbles-shot-18-walk-a{1,2}.png`, `pebbles-shot-18-walk-b{1,2}.png` (Codex, 2026-12-16) | Four-phase rightward step for the girl in SHOT 18 B2: contact, weight, passing, reach. A shows whole figures; B isolates waist-down skirt/boots. Four poses per sheet, flat sand background, no text/shadows. Independent built-in image_gen takes with height correction. Check selected poses for registration and exact foot contacts before animation. |
+| `pebbles-shot18-walk-sheet.jpg` (Claude, 2026-12-16) | SHOT 18 B with the new walk (study `q36`), composition `Palace`. |
+
 ## External references (not stored)
 
 | Source | Specific lesson (with time ranges) |
