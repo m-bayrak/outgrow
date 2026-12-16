@@ -816,7 +816,7 @@
           "video": "media/parables/01-claude-pebbles.mp4",
           "poster": "media/parables/01-claude-pebbles.jpg",
           "source": "projects/parables/src/claude",
-          "commit": "ecb4768",
+          "commit": "468d665",
           "summary": "The first parable. A king puts two black pebbles in the bag where he promised one of each; the girl sees it, drops the one she drew among the cobbles and asks to see the one left. A montage in two worlds: illustrated scenes in a floating frame, retold in four eras (palace, office, game show, court), and her thinking as white contour lines and one orange soul on deep red. Hook \"BOTH BLACK. / HOW DOES SHE WIN?\", final words \"He fixed the game. / She changed the question.\" Narrated, with sound effects synthesized in code; the last half second leads back into frame 0.",
           "prompts": [
             {
