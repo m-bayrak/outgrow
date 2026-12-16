@@ -229,3 +229,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The whole piece: composition `Film` (26.5 s) = SHOT 1 (`Frame0Layers`, 1.0 s) + `Shots2to19` + SHOT 20, the loop (0.5 s, `Frame0Layers before`): the half second before frame 0, no caption, the second pebble falls out from behind the king's fingers, so the restart continues its fall. The pebble's fall in SHOT 1 is now one motion from the fingers into the bag (frame 0 itself is unchanged).
 - Fixed: SHOT 2 began with one black frame (its first card faded in); no black frame is left in the film (ffmpeg blackdetect).
 - Draft `out/film-draft.mp4`, the seam `out/film-loop-check.mp4` (both local); overview sheet, study `q37`. Lint clean. Open: the owner's view of the whole, the era cuts, the caption over the era burst; then the voice.
+
+## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
+- The owner keeps the era cuts and takes the longer caption (BRIEF, Decisions). `EraBurst`: frame 0's caption in its place over the burst; the cards' top edge lowered (y 258–300 → 334–366) and their landing scaled from the top, so no frame line crosses the text; hand, containers and pebbles did not move, the cut into SHOT 3 holds.
+- `out/film-draft.mp4` and `out/film-loop-check.mp4` rendered again, the overview sheet (`q37`) refreshed. Lint clean. Open: the placeholder voice against the picture.

@@ -6,7 +6,7 @@
 
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { C, type Poly } from "./draw";
+import { C, Caption, type Poly } from "./draw";
 
 type Box = [number, number, number, number]; // visible pixels in the source image
 type Layer = { file: string; size: [number, number]; box: Box };
@@ -147,8 +147,8 @@ const Scene: React.FC<{ era: Era; t: number }> = ({ era, t }) => {
 
 // One card: an irregular scissor-cut window, the scene scaled into it.
 const CARD: Poly = [
-  [88, 300],
-  [1004, 258],
+  [85, 366], // the top clears the caption, on the most tilted card too
+  [1006, 334],
   [1024, 880],
   [994, 1702],
   [112, 1736],
@@ -186,12 +186,12 @@ export const EraBurst: React.FC<{ stack?: boolean }> = ({ stack = true }) => {
         const i = ERAS.indexOf(era);
         const k = interpolate(t - i * ERA_S, [0, LAND_S], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
         const rest = REST[era];
-        const s = interpolate(k, [0, 1], [1.14, 1]);
+        const s = interpolate(k, [0, 1], [1.14, 1]); // with the 95 px down, the card lands from its top edge, under the caption
         const style: React.CSSProperties = {
           position: "absolute",
           inset: 0,
           transformOrigin: `${CARD_C[0]}px ${CARD_C[1]}px`,
-          transform: `translate(${rest.dx}px, ${rest.dy + (1 - k) * -50}px) rotate(${rest.r + (1 - k) * 2.5}deg) scale(${s})`,
+          transform: `translate(${rest.dx}px, ${rest.dy + (1 - k) * 95}px) rotate(${rest.r + (1 - k) * 2.5}deg) scale(${s})`,
           opacity: i === 0 ? 1 : interpolate(k, [0, 0.25], [0, 1], { extrapolateRight: "clamp" }), // the first card cuts in: no black frame after SHOT 1
         };
         return (
@@ -218,6 +218,16 @@ export const EraBurst: React.FC<{ stack?: boolean }> = ({ stack = true }) => {
           </div>
         );
       })}
+      {/* frame 0's question stays up, in its place, over the burst: 1.8 s to read it */}
+      <svg width={1080} height={1920} style={{ position: "absolute" }}>
+        <Caption
+          y={56}
+          lines={[
+            ["BOTH BLACK.", 132],
+            ["HOW DOES SHE WIN?", 82],
+          ]}
+        />
+      </svg>
     </AbsoluteFill>
   );
 };

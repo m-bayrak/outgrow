@@ -2,7 +2,7 @@
 
 ## Now
 - Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). All shots approved, SHOT 14 set aside; the whole piece is composition `Film`.
-- Timeline vs the BRIEF beats table: +0.3 s (SHOT 3 is 0.8 s), +0.5 s (SHOT 12 insert), −1.2 s (SHOT 16 is 3.0 s). SHOT 6 dropped, SHOT 14 set aside; the owner doubts the era cuts in this form: decide on the whole piece.
+- Timeline vs the BRIEF beats table: +0.3 s (SHOT 3 is 0.8 s), +0.5 s (SHOT 12 insert), −1.2 s (SHOT 16 is 3.0 s). SHOT 6 dropped, SHOT 14 set aside; the era cuts stay.
 - Not pushed; nothing on `main`. Keep working on this branch.
 
 ## Approved (stills / study ids)
@@ -22,9 +22,8 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- The whole piece: composition `Film` (1590 frames, 26.5 s: SHOT 1 60 + `Shots2to19` 1500 + SHOT 20 loop 30), local draft `out/film-draft.mp4`, loop check `out/film-loop-check.mp4`, sheet `q37`. Waits for the owner, who also decides whether the era cuts stay.
-- Offered: keep frame 0's caption on screen over the era burst (1.0 s is short for seven words).
-- Then the placeholder voice (Kokoro, `tools/voice-over.py`) against the picture, the owner's final voice, sound effects, final render.
+- The whole piece: composition `Film` (1590 frames, 26.5 s: SHOT 1 60 + `Shots2to19` 1500 + SHOT 20 loop 30), local draft `out/film-draft.mp4`, loop check `out/film-loop-check.mp4`, sheet `q37`. The era cuts stay (owner); frame 0's caption holds over the era burst (1.8 s).
+- Next: the placeholder voice (Kokoro, `tools/voice-over.py`) against the picture, the owner's final voice, sound effects, final render.
 
 ## Traps
 - SHEET 2 (four eras) has wrong details that Codex copies: for the palace use `s4d` instead (heights in BRIEF 2026-12-15).
