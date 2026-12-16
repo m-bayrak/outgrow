@@ -243,3 +243,8 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
 - The final words are voiced (owner): `a12`, `a13` in `tools/voice-over.py` and `Voice.tsx`. `Final` is 246 frames: the strike, "She", "the question" and the full stop come 0.5 s later, so "changed" is spoken on the strike (24.1 s). Film 27.0 s.
 - Draft `out/film-voice-draft-2.mp4` (local). Lint clean, frames checked; timing from the waveforms, not by ear. Open: the owner listens.
+
+## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
+- The owner's voice from ElevenLabs, two takes; take 1 is faster and used. `tools/cut-voice.py` evens the level, cuts the take into 13 lines and tightens the pauses inside them; lines 1–3 are sped up 5–7 % (pitch kept). Audio stays local (git-ignored).
+- The cut follows the voice: SHOT 4 +0.7 s (`HOLD` in `Root.tsx`), SHOT 19 264 frames. "Dropped" falls on the impact (9.1 s), "changed" on the soul's strike (25.1 s). Silences between lines 0.12–1.0 s; −16.7 LUFS. The turn now lands at 9.1 s (STYLE asks for about 8 s).
+- Draft `out/film-voice-tom-1.mp4` (local, 28.0 s). Lint clean, joins checked by frames; timing from the waveforms, not by ear. Open: the owner listens; then sound effects.

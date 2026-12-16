@@ -1,4 +1,4 @@
-import { Composition, Series } from "remotion";
+import { Composition, Sequence, Series } from "remotion";
 import { Frame0Brief, Frame0Concept } from "./pebbles/Frame0";
 import { Frame0Layers, LOOP_FRAMES } from "./pebbles/Frame0Layers";
 import { EraBurst } from "./pebbles/EraBurst";
@@ -178,7 +178,7 @@ const Shots2to18: React.FC = () => (
   </Series>
 );
 
-// SHOT 2 → 19: adds the final words (246 frames, 22.4–26.5 s).
+// SHOT 2 → 19: adds the final words (264 frames).
 const Shots2to19: React.FC = () => (
   <Series>
     <Series.Sequence durationInFrames={912 + COURT_FRAMES + PALACE_FRAMES}>
@@ -192,13 +192,26 @@ const Shots2to19: React.FC = () => (
 
 // The whole piece: SHOT 1 (1.0 s) → 19, then SHOT 20, the half second before frame 0, so the restart is one movement.
 const BODY = 912 + COURT_FRAMES + PALACE_FRAMES + FINAL_FRAMES;
+// SHOT 4 runs HOLD frames longer than in the chained drafts: the spoken rules need the time.
+const TO_WINK = 198; // the end of SHOT 4 in Shots2to19
+const HOLD = 42;
 const Film: React.FC = () => (
   <Series>
     <Series.Sequence durationInFrames={60}>
       <Frame0Layers kind="png" />
     </Series.Sequence>
-    <Series.Sequence durationInFrames={BODY}>
+    <Series.Sequence durationInFrames={TO_WINK}>
       <Shots2to19 />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={HOLD}>
+      <Sequence from={-102} layout="none">
+        <RulesWink />
+      </Sequence>
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={BODY - TO_WINK}>
+      <Sequence from={-TO_WINK} layout="none">
+        <Shots2to19 />
+      </Sequence>
     </Series.Sequence>
     <Series.Sequence durationInFrames={LOOP_FRAMES}>
       <Frame0Layers kind="png" before />
@@ -233,8 +246,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
     <Composition id="Shots2to12" component={Shots2to12} {...{ ...still, durationInFrames: 534 }} />
-    <Composition id="FilmVoice" component={FilmVoice} {...{ ...still, durationInFrames: 60 + BODY + LOOP_FRAMES }} />
-    <Composition id="Film" component={Film} {...{ ...still, durationInFrames: 60 + BODY + LOOP_FRAMES }} />
+    <Composition id="FilmVoice" component={FilmVoice} {...{ ...still, durationInFrames: 60 + BODY + HOLD + LOOP_FRAMES }} />
+    <Composition id="Film" component={Film} {...{ ...still, durationInFrames: 60 + BODY + HOLD + LOOP_FRAMES }} />
     <Composition id="Shots2to19" component={Shots2to19} {...{ ...still, durationInFrames: 912 + COURT_FRAMES + PALACE_FRAMES + FINAL_FRAMES }} />
     <Composition id="Shots2to18" component={Shots2to18} {...{ ...still, durationInFrames: 912 + COURT_FRAMES + PALACE_FRAMES }} />
     <Composition id="Shots2to17" component={Shots2to17} {...{ ...still, durationInFrames: 912 + COURT_FRAMES }} />
@@ -255,6 +268,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Refuse" component={Refuse} {...{ ...still, durationInFrames: 42 }} />
     <Composition id="HerView" component={HerView} {...{ ...still, durationInFrames: 30 }} />
     <Composition id="XRay" component={XRay} {...{ ...still, durationInFrames: 48 }} />
-    <Composition id="RulesWink" component={RulesWink} {...{ ...still, durationInFrames: 102 }} />
+    <Composition id="RulesWink" component={RulesWink} {...{ ...still, durationInFrames: 144 }} />
   </>
 );

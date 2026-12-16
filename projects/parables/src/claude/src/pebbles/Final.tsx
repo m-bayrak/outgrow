@@ -1,4 +1,4 @@
-// SHOT 19 (22.4–26.5 s, 4.1 s at 60 fps; timed to the voice): the final words.
+// SHOT 19 (4.4 s at 60 fps, from 23.1 s of the film; timed to the voice): the final words.
 // "He fixed the game." — SHOT 16's pair of islands again, now as the king set it up: a black pebble in each.
 // "She changed the question." — the soul strikes the right island on "changed" (Pair.tsx's strike, shifted in time): its
 // pebble flashes and becomes the white outline; then the soul flies down and comes to rest as the full stop.
@@ -9,11 +9,11 @@ import { AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig } from "
 import { fontFamily } from "./draw";
 import { L, LINE_W, LINES, ORANGE, OUTLINE, PEB_IMG, PEB_W, R, RED, STRIKE, type Vec, WHITE, clamp, f1, orangeRuns, outCubic, path, shape, soulPos, sparks } from "./Pair";
 
-export const FINAL_FRAMES = 246;
-const SHE = 1.45; // s, "She"
-const HIT = 1.7; // the strike, "changed"
-const ASK = 1.95; // "the question"
-const STOP = 2.45; // the soul lands as the full stop
+export const FINAL_FRAMES = 264;
+const SHE = 1.37; // s, "She"
+const HIT = 2.0; // the strike, "changed"
+const ASK = 2.35; // "the question"
+const STOP = 2.9; // the soul lands as the full stop
 const S = 0.86; // the pair on the canvas
 const C0: Vec = { x: 540, y: 520 };
 const toCanvas = (p: Vec): Vec => ({ x: C0.x + (p.x - 540) * S, y: C0.y + (p.y - 1150) * S });
@@ -70,7 +70,7 @@ export const Final: React.FC<{ ground?: "red" | "black" }> = ({ ground = "red" }
   const land = t > STOP ? Math.exp(-(t - STOP) * 9) * Math.cos((t - STOP) * 26) : 0;
   // camera: a jolt on the cut, a shake on the strike, then a slow push that never stops
   const jolt = 1 + 0.03 * Math.exp(-t * 14);
-  const push = 1 + 0.022 * clamp(t / 4.1);
+  const push = 1 + 0.022 * clamp(t / 4.4);
   const sh = d > 0 ? 9 * Math.exp(-d / 0.06) : 0;
   const cam = `translate(${f1(sh * Math.sin(t * 190))}px, ${f1(sh * Math.cos(t * 150))}px) scale(${(jolt * push).toFixed(5)})`;
   const pair = `translate(${C0.x} ${C0.y}) scale(${S}) translate(-540 -1150)`;

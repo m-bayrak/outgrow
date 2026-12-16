@@ -22,9 +22,9 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- The whole piece: composition `Film` (1620 frames, 27.0 s: SHOT 1 60 + `Shots2to19` 1530 + SHOT 20 loop 30), local draft `out/film-draft.mp4`, loop check `out/film-loop-check.mp4`, sheet `q38`. The era cuts stay (owner); frame 0's caption holds over the era burst (1.8 s).
-- Placeholder voice on the picture: composition `FilmVoice`, cues in `src/pebbles/Voice.tsx` (film time), files `public/voice/a01–a13.wav` from `tools/voice-over.py` (git-ignored); local draft `out/film-voice-draft-2.mp4` waits for the owner.
-- Next: the owner's recording under the same file names, sound effects, final render.
+- The whole piece: composition `Film` (1680 frames, 28.0 s: SHOT 1 60 + `Shots2to19` 1548 with SHOT 4 held 42 frames longer (`HOLD`) + SHOT 20 loop 30). From 4.3 s on, film time = the time in the chained drafts + 1.0 + 0.7 s. The era cuts stay; frame 0's caption holds over the era burst.
+- Voice: the owner's ElevenLabs take 1 ("Tom - Dramatic Storyteller"), local only: `public/voice/raw/tom-1.mp3` (git-ignored; take 2 beside it is slower). `tools/cut-voice.py` cuts it into `public/voice/a01–a13.wav`; cues in `src/pebbles/Voice.tsx`; composition `FilmVoice`; draft `out/film-voice-tom-1.mp4` waits for the owner's ear.
+- Next: sound effects in code, full render, publish as a version. Ask the owner whether the ElevenLabs plan allows commercial use.
 
 ## Traps
 - SHEET 2 (four eras) has wrong details that Codex copies: for the palace use `s4d` instead (heights in BRIEF 2026-12-15).

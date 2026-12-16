@@ -113,3 +113,5 @@ Newest last. Add a row when a direction is settled with the owner.
 | 2026-12-16 | Voice line 2 is "Pick white: debt forgiven. Black: marry the king."; its caption stays as it was. | Nothing else says that she has to draw a pebble. |
 | 2026-12-16 | Voice line 4 is "She picked one. And dropped it." instead of "She dropped hers."; caption SHE DROPPED IT. | "Hers" pointed at nothing yet, and "dropped" alone sounded like an accident. "So hers was white." keeps its "hers". |
 | 2026-12-16 | The final words are spoken too (lines 12 and 13); SHOT 19 is 4.1 s, 22.4–26.5 s, and the film 27.0 s. | Owner. Spoken, "He fixed the game." needs 1.15 s plus a breath before "She changed"; "changed" falls on the soul's strike. |
+| 2026-12-16 | The final voice is an ElevenLabs take recorded in one piece and cut by us, not one file per line. | One take keeps tone and level even; short lines made alone sound like another person. |
+| 2026-12-16 | SHOT 4 is 0.7 s longer (2.4 s) and SHOT 19 is 4.4 s; the film is 28.0 s. | The recorded rules and final words are longer than the placeholder; without it the first four lines had no breath between them. |
