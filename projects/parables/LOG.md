@@ -272,3 +272,8 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-16 · claude · claude/parables-01-posts
 - Post texts for version 01, YouTube Shorts and LinkedIn: `posts/2026-12-16-pebbles.md` (a new folder for texts around a film). Drafts, not posted yet.
 - Open: one spelling of the series name; after posting, the results go to `PUBLISHING.md`.
+
+## 2026-12-16 · claude · claude/montage-process
+- Post texts merged (PR 36). Looked back at version 01 with the owner. Most time went into details retaken without changing the approach (six palms in SHOT 4, six bags in SHOT 3, SHOT 9 rebuilt twice after approval), the voice coming last (SHOT 4 and 19 retimed, lines rewritten, the turn at 9.1 s), and two approvals per shot. Fast: SHOT 5, 7 and 8 (one clear concept, small motion), SHOT 10 and 11 in one message.
+- New order for films of many shots, approved by the owner: `skills/outgrow-style/SKILL.md`, *Working with the owner*; short version in `AGENTS.md`. `scripts/check-branch.sh` checks a branch before it is pushed.
+- Open: the viewers' numbers for version 01, then `PUBLISHING.md`.

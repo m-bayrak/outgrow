@@ -23,6 +23,20 @@ The owner writes in Ukrainian and thinks visually. They supply references (image
 4. **Final.** 1080×1920, 60 fps, `--codec=h264 --crf=18`.
 5. Wait for an explicit go-ahead between stages. Never commit, push, open a PR or merge unless the owner says so in that message; branch per task, and in the studio repo follow its `AGENTS.md` (branch prefixes, `LOG.md`, publishing versions and studies).
 
+**A film of many shots, or with a voice, goes in another order** (learned on Parables 01, where the voice came last and moved the shots, and the whole film was first seen at the end):
+
+1. **Script, temporary voice, rough film.** The spoken text and captions, a placeholder voice, and every shot as a simple sketch at its real length. The owner watches the whole film in this form. Settle here the length, the turn (by about 8 s), doubtful ideas and the loop.
+2. **Clean model sheet** of the cast and props, before any shot. Include the hands in the poses the film needs.
+3. **Shots in batches of 3–4.** One message to the image generator asks, per shot, for the concept variants, and for the likely pick also a clean plate and the parts that will move as separate layers.
+4. **One approval per batch, in motion**, joined to the film so far. Show stills separately only for a shot that is hard or unclear.
+5. **The final voice before the final timing.** One take, cut by line; then fit the cuts to it, then the sound effects, then the full render.
+
+**Two tries, then change the approach.** If a detail (a hand, an outline) is still wrong after two takes, do not order a third: reuse an approved drawing, crop it out, hide it or simplify the action, and tell the owner which. Six takes of one palm on Parables 01 ended with the hand we already had.
+
+**Agree on the shape before coding it.** When a concept image reads well, measure and follow it; do not draw your own version first.
+
+Before showing generated people, check the hands yourself: left or right, where the arm attaches, number and length of fingers, the thumb, the ring's finger.
+
 When characters or props come from generated images, an approved cast/props sheet is first cleaned up: list its wrong details, have them edited, and use the one clean model sheet as the reference for every shot (image models copy the sheet's mistakes into every shot).
 
 When a reference is a still the owner made (a target frame), match it closely: derive positions from it (see "Landing on a target frame" in the recipes). When it is a video by someone else, take the motion idea, never its palette, branding or frames.
@@ -71,4 +85,6 @@ Known traps and their fixes are in [`references/lessons.md`](references/lessons.
 ## Delivering
 
 - Show stills as one contact sheet and drafts as a video file; say in one line what changed since the last look.
+- Start a narrated film's sound from Parables 01: `projects/parables/tools/cut-voice.py` (one take into lines), `projects/parables/src/claude/audio/` (effects that step back under the voice, mastered mix, seamless loop). You cannot hear the result: check levels and times by measurement, say so, and let the owner listen.
+- Before pushing a branch in the studio repo, run `scripts/check-branch.sh`.
 - In the studio repo, a published step is a new numbered video in `docs/media/<project>/` plus an entry in `project.json`; process stills become studies; prompts go in `prompts/`. `AGENTS.md` has the exact steps.

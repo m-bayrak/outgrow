@@ -93,6 +93,7 @@ Studies are the stills between versions. They hang on the same lineage tree as s
 - Touch only what your task needs. Do not reformat or move other agents' files.
 - `main` changes only through a pull request that the owner approves. Push, open PRs and merge only when the owner asks.
 - Small, focused commits with a clear message: what changed and why.
+- Before every push run `scripts/check-branch.sh [branch]`. It looks for local paths and e-mail addresses in the whole unpublished history, changed files in `docs/media/`, audio and oversized files, and a broken link to `main`. A branch's history becomes public with it, so fix what it finds before pushing, not after.
 - **Before you finish, append to `projects/<p>/LOG.md`**:
   ```
   ## YYYY-MM-DD · <agent> · <branch>
@@ -120,6 +121,8 @@ Each stage waits for the owner's approval before the next:
 2. **Stills** — 6–9 key frames, one per beat, as a contact sheet.
 3. **Draft** — half-resolution video for timing and motion.
 4. **Final** — full render, then publish it as a version.
+
+A film of many shots, or with a voice, changes the order: first the script, a temporary voice and a rough film of simple sketches, approved as a whole; then a clean model sheet; then shots in batches of 3–4 with one approval per batch, in motion. Details in [`skills/outgrow-style/SKILL.md`](./skills/outgrow-style/SKILL.md), *Working with the owner*. If a detail is still wrong after two takes, change the approach instead of asking for a third.
 
 When a piece has characters or props drawn from generated images: once the owner approves the sheet that plans them, edit its wrong details and make one clean model sheet before any shot is generated from it. Image models copy whatever the sheet shows, mistakes included, into every shot.
 
