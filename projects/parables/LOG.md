@@ -264,3 +264,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 
 ## 2026-12-16 · claude · claude/parables-01-pebbles
 - The owner confirmed the voice may be published and asked for the PR. It goes from `claude/parables-01-pebbles`: the same commits as `claude/parables-concept-frames-3ca41e` with one local path replaced in three old ones, so their hashes differ. Continue from the published branch, or from `main` once merged.
+
+## 2026-12-16 · claude · claude/parables-01-master
+- Version 01 merged (PR 34) and live on the site. The master is in the GitHub release `parables-01` and linked from `project.json`, so the site offers it as a download.
+- Open: the next parable.
