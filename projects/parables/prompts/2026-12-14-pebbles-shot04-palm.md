@@ -49,7 +49,7 @@ LAYER palm (take 3). SQUARE 1:1, 2048 x 2048. ONLY the king's RIGHT FOREARM in t
 Owner on `q13`: mirrored in code, take 3 became a right hand on the king's LEFT side (the sleeve came out to the right of his head), and it did not look like frame 0's hand at all. Take 4 is an edit of frame 0's hand layer itself, so the arm, sleeve, scale and attachment stay those of frame 0 and only the wrist turns. Sent to Codex as one message:
 
 ```text
-Edit one image layer for the Parables project in the repo /Users/owner/code/outgrow/.claude/worktrees/parables-concept-frames-3ca41e.
+Edit one image layer for the Parables project in the repo <repo>.
 
 Base image to EDIT (not to redraw from scratch): projects/parables/src/claude/public/f0/png/hand.png (its background is transparent; put the result on flat #00ff00). It is the king's RIGHT forearm and hand from frame 0: crimson sleeve entering from the upper left, back of the hand up, fingers hanging down after dropping a pebble, the lemon ring with two white bars.
 
@@ -67,7 +67,7 @@ Before saving, check against the base image: same arm and sleeve in the same pla
 Owner on `q14`: the hand is still turned too far open; the ring sits on the index finger. Sent to Codex as one message:
 
 ```text
-Edit projects/parables/src/claude/public/f4/raw/pebbles-f4-palm-4.png in the repo /Users/owner/code/outgrow/.claude/worktrees/parables-concept-frames-3ca41e. Use projects/parables/src/claude/public/f0/png/hand.png (frame 0, back of the hand up) as the other end of the movement.
+Edit projects/parables/src/claude/public/f4/raw/pebbles-f4-palm-4.png in the repo <repo>. Use projects/parables/src/claude/public/f0/png/hand.png (frame 0, back of the hand up) as the other end of the movement.
 
 Two changes only:
 1. Turn the hand LESS: the wrist rotates only about a third of the way from frame 0's pose toward palm-up (about 25-35 degrees), halfway between hand.png and pebbles-f4-palm-4.png. We see mostly the thumb side and the edge of the hand, with just a slanted glimpse into the palm; the palm is NOT spread open toward us. Fingers relaxed, gently curved, pointing down and to the right as in both images. It stays his RIGHT hand on the same arm, thumb on the side nearest the viewer, relaxed.
@@ -81,7 +81,7 @@ Keep everything else as in pebbles-f4-palm-4.png: the same sleeve, cuff, forearm
 Take 5 (`pebbles-f4-palm-5.png`, an edit of take 4) lost the index finger, left a ghost patch where it was, and turned barely less. Edits on edits pile up damage, so take 6 starts again from frame 0's clean hand, with one change only. Sent to Codex as one message:
 
 ```text
-Edit one image layer in the repo /Users/owner/code/outgrow/.claude/worktrees/parables-concept-frames-3ca41e.
+Edit one image layer in the repo <repo>.
 
 Base image to EDIT: projects/parables/src/claude/public/f0/png/hand.png (frame 0's hand; transparent background, put the result on flat #00ff00). It is the king's RIGHT forearm and hand: crimson sleeve from the upper left, back of the hand up, fingers hanging down and to the right, the lemon ring with two white bars on the finger next to the little finger.
 
