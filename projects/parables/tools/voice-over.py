@@ -15,7 +15,9 @@ lines = [
  ("a08", "So hers was white.", 0.6),
  ("a09", "Unless His Majesty fancied confessing.", 0.4),
  ("a10", "Debt forgiven.", 0.3),
- ("a11", "Wedding cancelled.", 0.0),
+ ("a11", "Wedding cancelled.", 0.6),
+ ("a12", "He fixed the game.", 0.3),
+ ("a13", "She changed the question.", 0.0),
 ]
 t, parts, sr, rows = 0.0, [], 24000, []
 for i, text, gap in lines:

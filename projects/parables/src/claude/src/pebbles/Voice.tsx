@@ -17,6 +17,8 @@ export const LINES: { id: string; at: number; text: string }[] = [
   { id: "a09", at: 16.3, text: "Unless His Majesty fancied confessing." },
   { id: "a10", at: 19.15, text: "Debt forgiven." },
   { id: "a11", at: 20.85, text: "Wedding cancelled." },
+  { id: "a12", at: 22.4, text: "He fixed the game." },
+  { id: "a13", at: 23.82, text: "She changed the question." }, // "changed" on the soul's strike, 24.1
 ];
 
 export const Voice: React.FC = () => {

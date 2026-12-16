@@ -239,3 +239,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Text (owner): line 2 gets "Pick", line 4 is "She picked one. And dropped it."; caption of SHOT 11 is now SHE DROPPED IT. (BRIEF, Decisions). `tools/voice-over.py` updated; "Debt forgiven." and "Wedding cancelled." are two files now, because the second waits for its cut.
 - Placeholder voice on the whole piece: composition `FilmVoice`, cues in `src/pebbles/Voice.tsx`. Every line fits without changing the cut; measured silences between lines 0.13–1.06 s. "Dropped" falls on the impact (8.4 s). Lines 2, 3 and 7 start 0.3–0.5 s ahead of their captions. Tightest: 0.13 s before and after "He'd promised one of each."
 - Draft `out/film-voice-draft.mp4` (local, 26.5 s). Timing checked from the waveforms, not by ear. Lint clean. Open: the owner listens; then the final recording, sound effects.
+
+## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
+- The final words are voiced (owner): `a12`, `a13` in `tools/voice-over.py` and `Voice.tsx`. `Final` is 246 frames: the strike, "She", "the question" and the full stop come 0.5 s later, so "changed" is spoken on the strike (24.1 s). Film 27.0 s.
+- Draft `out/film-voice-draft-2.mp4` (local). Lint clean, frames checked; timing from the waveforms, not by ear. Open: the owner listens.

@@ -22,8 +22,8 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- The whole piece: composition `Film` (1590 frames, 26.5 s: SHOT 1 60 + `Shots2to19` 1500 + SHOT 20 loop 30), local draft `out/film-draft.mp4`, loop check `out/film-loop-check.mp4`, sheet `q38`. The era cuts stay (owner); frame 0's caption holds over the era burst (1.8 s).
-- Placeholder voice on the picture: composition `FilmVoice`, cues in `src/pebbles/Voice.tsx` (film time), files `public/voice/a01–a11.wav` from `tools/voice-over.py` (git-ignored); local draft `out/film-voice-draft.mp4` waits for the owner.
+- The whole piece: composition `Film` (1620 frames, 27.0 s: SHOT 1 60 + `Shots2to19` 1530 + SHOT 20 loop 30), local draft `out/film-draft.mp4`, loop check `out/film-loop-check.mp4`, sheet `q38`. The era cuts stay (owner); frame 0's caption holds over the era burst (1.8 s).
+- Placeholder voice on the picture: composition `FilmVoice`, cues in `src/pebbles/Voice.tsx` (film time), files `public/voice/a01–a13.wav` from `tools/voice-over.py` (git-ignored); local draft `out/film-voice-draft-2.mp4` waits for the owner.
 - Next: the owner's recording under the same file names, sound effects, final render.
 
 ## Traps

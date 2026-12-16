@@ -178,7 +178,7 @@ const Shots2to18: React.FC = () => (
   </Series>
 );
 
-// SHOT 2 → 19: adds the final words (216 frames, 22.4–26.0 s).
+// SHOT 2 → 19: adds the final words (246 frames, 22.4–26.5 s).
 const Shots2to19: React.FC = () => (
   <Series>
     <Series.Sequence durationInFrames={912 + COURT_FRAMES + PALACE_FRAMES}>
