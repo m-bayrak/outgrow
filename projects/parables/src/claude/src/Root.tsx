@@ -1,6 +1,7 @@
-import { Composition, Sequence, Series } from "remotion";
+import { Audio, Composition, Sequence, Series, staticFile } from "remotion";
 import { Frame0Brief, Frame0Concept } from "./pebbles/Frame0";
 import { Frame0Layers, LOOP_FRAMES } from "./pebbles/Frame0Layers";
+import { FILM_FRAMES } from "./pebbles/film";
 import { EraBurst } from "./pebbles/EraBurst";
 import { RedBag } from "./pebbles/RedBag";
 import { RulesWink } from "./pebbles/RulesWink";
@@ -219,6 +220,17 @@ const Film: React.FC = () => (
   </Series>
 );
 
+// film.ts times the sound; it must count the same frames as the cut
+if (FILM_FRAMES !== 60 + BODY + HOLD + LOOP_FRAMES) throw new Error(`film.ts: ${FILM_FRAMES} frames, the cut has ${60 + BODY + HOLD + LOOP_FRAMES}`);
+
+/** The film with its mastered mix, voice + effects, from `node audio/render.mjs`. */
+const FilmSound: React.FC = () => (
+  <>
+    <Film />
+    <Audio src={staticFile("voice/film-mix.wav")} />
+  </>
+);
+
 const FilmVoice: React.FC = () => (
   <>
     <Film />
@@ -246,6 +258,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shots2345789" component={Shots2345789} {...{ ...still, durationInFrames: 390 }} />
     <Composition id="Shots2to11" component={Shots2to11} {...{ ...still, durationInFrames: 504 }} />
     <Composition id="Shots2to12" component={Shots2to12} {...{ ...still, durationInFrames: 534 }} />
+    <Composition id="FilmSound" component={FilmSound} {...{ ...still, durationInFrames: 60 + BODY + HOLD + LOOP_FRAMES }} />
     <Composition id="FilmVoice" component={FilmVoice} {...{ ...still, durationInFrames: 60 + BODY + HOLD + LOOP_FRAMES }} />
     <Composition id="Film" component={Film} {...{ ...still, durationInFrames: 60 + BODY + HOLD + LOOP_FRAMES }} />
     <Composition id="Shots2to19" component={Shots2to19} {...{ ...still, durationInFrames: 912 + COURT_FRAMES + PALACE_FRAMES + FINAL_FRAMES }} />

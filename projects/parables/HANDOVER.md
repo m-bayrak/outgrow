@@ -1,4 +1,4 @@
-# Handover · parables · 2026-12-15 · claude · claude/parables-concept-frames-3ca41e (whole piece assembled)
+# Handover · parables · 2026-12-16 · claude · claude/parables-concept-frames-3ca41e (voice and sound on the film)
 
 ## Now
 - Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). All shots approved, SHOT 14 set aside; the whole piece is composition `Film`.
@@ -23,8 +23,9 @@
 
 ## Next
 - The whole piece: composition `Film` (1680 frames, 28.0 s: SHOT 1 60 + `Shots2to19` 1548 with SHOT 4 held 42 frames longer (`HOLD`) + SHOT 20 loop 30). From 4.3 s on, film time = the time in the chained drafts + 1.0 + 0.7 s. The era cuts stay; frame 0's caption holds over the era burst.
-- Voice: the owner's ElevenLabs take 1 ("Tom - Dramatic Storyteller"), local only: `public/voice/raw/tom-1.mp3` (git-ignored; take 2 beside it is slower). `tools/cut-voice.py` cuts it into `public/voice/a01–a13.wav`; cues in `src/pebbles/Voice.tsx`; composition `FilmVoice`; draft `out/film-voice-tom-1.mp4` waits for the owner's ear.
-- Next: sound effects in code, full render, publish as a version. Ask the owner whether the ElevenLabs plan allows commercial use.
+- Voice: the owner's ElevenLabs take 1 ("Tom - Dramatic Storyteller"), local only: `public/voice/raw/tom-1.mp3` (git-ignored; take 2 beside it is slower). `tools/cut-voice.py` cuts it into `public/voice/a01–a13.wav`; cues in `src/pebbles/voiceLines.ts`; approved by the owner.
+- Sound: `audio/score.ts` (cues from `src/pebbles/film.ts`), `node audio/render.mjs` writes the effects and the mastered mix `public/voice/film-mix.wav` (both git-ignored), `--map` lists the cues. Rerun it after any timing change, then bundle. Composition `FilmSound`; draft `out/film-sound-draft.mp4` waits for the owner's ear.
+- Next: the owner on the sounds, then full render, publish as a version. Ask the owner whether the ElevenLabs plan allows commercial use.
 
 ## Traps
 - SHEET 2 (four eras) has wrong details that Codex copies: for the palace use `s4d` instead (heights in BRIEF 2026-12-15).

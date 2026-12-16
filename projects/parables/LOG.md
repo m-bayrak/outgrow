@@ -248,3 +248,8 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The owner's voice from ElevenLabs, two takes; take 1 is faster and used. `tools/cut-voice.py` evens the level, cuts the take into 13 lines and tightens the pauses inside them; lines 1–3 are sped up 5–7 % (pitch kept). Audio stays local (git-ignored).
 - The cut follows the voice: SHOT 4 +0.7 s (`HOLD` in `Root.tsx`), SHOT 19 264 frames. "Dropped" falls on the impact (9.1 s), "changed" on the soul's strike (25.1 s). Silences between lines 0.12–1.0 s; −16.7 LUFS. The turn now lands at 9.1 s (STYLE asks for about 8 s).
 - Draft `out/film-voice-tom-1.mp4` (local, 28.0 s). Lint clean, joins checked by frames; timing from the waveforms, not by ear. Open: the owner listens; then sound effects.
+
+## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
+- The owner approved the voice and keeps the loop. Sound effects for the whole film, synthesized in code: `src/claude/audio/` (`score.ts`, `render.mjs`; `dsp.ts` and `master.ts` from thought-experiments), times in `src/pebbles/film.ts` (Root.tsx checks its frame count against the cut), voice cues moved to `voiceLines.ts`. Composition `FilmSound`.
+- The effects step back 5 dB under the voice; none sounds from 8.6 s to the impact at 9.1 s. The mix is −14.0 LUFS, peak −2.2 dBFS in the draft. Cue times checked against frames; not judged by ear.
+- Draft `out/film-sound-draft.mp4` (local, 28.0 s). Open: the owner listens; then the full render and publishing.
