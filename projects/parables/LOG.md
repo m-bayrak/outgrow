@@ -210,3 +210,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - SHOT 19, the final words: `src/pebbles/Final.tsx` (216 frames, 22.4–26.0 s), wholly in code on SHOT 16's pair (its pieces are now exported from `Pair.tsx`). "He fixed the game.": a black pebble in each island. "She changed the question.": on "changed" (1.2 s) the soul strikes one pebble into a white outline, then lands as the full stop at 1.95 s; the whole text holds 1.6 s.
 - Compositions `Final` (red) and `FinalBlack`; sheet `references/images/pebbles-shot19-final-sheet.jpg`, study `q35`. Lint clean. Open: the owner picks the ground, then the `Shots2to19` draft.
 - The owner chose the red ground (BRIEF, Decisions). Composition `Shots2to19` (`Shots2to18` 1284 + `Final` 216 frames, 25.0 s); half-size draft `src/claude/out/shots2to19-draft.mp4` (local). Strip check: clean cut palace → red, strike, outline and full stop in order. Open: the owner's review, then the girl's walk.
+
+## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
+- The owner approved the `Shots2to19` draft.
+- Codex message for the girl's walk in SHOT 18 B: `prompts/2026-12-16-pebbles-shot18-walk-codex.md` (four phases of one step; A whole figures, B lower half; 2 variants each). Open: the owner sends the PNG paths.

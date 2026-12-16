@@ -1,12 +1,12 @@
-# Handover · parables · 2026-12-15 · claude · claude/parables-concept-frames-3ca41e (after SHOT 18)
+# Handover · parables · 2026-12-15 · claude · claude/parables-concept-frames-3ca41e (after SHOT 19)
 
 ## Now
-- Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). Latest approved draft: `Shots2to18` (SHOT 2 → 13, 15–18; 21.4 s; frame 0 / SHOT 1 is not in it). Now: SHOT 19, the final words, at 22.4 s.
+- Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). Latest approved draft: `Shots2to19` (SHOT 2 → 13, 15–19; 25.0 s; frame 0 / SHOT 1 is not in it).
 - Timeline vs the BRIEF beats table: +0.3 s (SHOT 3 is 0.8 s), +0.5 s (SHOT 12 insert), −1.2 s (SHOT 16 is 3.0 s). SHOT 6 dropped, SHOT 14 set aside; the owner doubts the era cuts in this form: decide on the whole piece.
 - Not pushed; nothing on `main`. Keep working on this branch.
 
 ## Approved (stills / study ids)
-- Style F (`s1f`), frame 0 (`f1b1`); SHOT 2 `q3`, 3 `q9`/`q10`, 4 `q16`, 5 `q17`, 7B `q18`, 8 `q20`, 9 `q28`, 10 `q22`, 11 `q23`, 12 `q25`, 13 `q30`, 15 `q31`, 16 `q32`, 17 `q33`, 18 `q34`.
+- Style F (`s1f`), frame 0 (`f1b1`); SHOT 2 `q3`, 3 `q9`/`q10`, 4 `q16`, 5 `q17`, 7B `q18`, 8 `q20`, 9 `q28`, 10 `q22`, 11 `q23`, 12 `q25`, 13 `q30`, 15 `q31`, 16 `q32`, 17 `q33`, 18 `q34`, 19 `q35`.
 - Figurative characters come from generated images, never hand-coded SVG; the red dimension is vector code. The ring is on the ring finger.
 - Codex concept messages ask for 2 variants of each option (owner).
 
@@ -22,8 +22,8 @@
 - Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
 
 ## Next
-- SHOT 19, the final words (`Final.tsx`, 216 frames, 22.4–26.0 s): stills `q35`, red ground (`Final`) chosen; draft `Shots2to19` (1284 + 216 = 1500 frames, 25.0 s) waits for the owner.
-- After that: the girl's walk in SHOT 18 B. The owner asked for a more realistic one, after the final words: one Codex sheet with 4–6 step phases of her skirt and legs only; head, torso, arms and braid stay from B2 and move in code (~12 poses per second).
+- SHOT 19, the final words (`Final.tsx`, 216 frames, 22.4–26.0 s): stills `q35`, red ground (`Final`) chosen; draft `Shots2to19` (1284 + 216 = 1500 frames, 25.0 s) approved.
+- Now: a more realistic walk for the girl in SHOT 18 B. Message `prompts/2026-12-16-pebbles-shot18-walk-codex.md` (four phases of one step) is with the owner; waiting for `pebbles-shot-18-walk-{a1,a2,b1,b2}.png`. Then use skirt and legs from the sheet in `Palace.tsx`; head, torso and braid stay from B2.
 - Then the whole piece: add frame 0, decide on the era cuts and the loop (SHOT 20).
 
 ## Traps
