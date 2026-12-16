@@ -47,10 +47,10 @@ Voice: Kokoro `bm_george`, speed 1.1 (placeholder; see *Voice-over*). Times meas
 | 0.0 | Both black. She noticed. | Frame 0 (above) |
 | 1.0–1.8 | — | Burst of eras |
 | 1.8 | — | Red dimension: the bag as a closed contour with two dark points |
-| 2.3 | White: debt forgiven. Black: marry the king. | Captions one at a time next to the action. The king winks at us, sees she is looking at his palm, freezes. The bag "sighs" as it fills. |
+| 2.3 | Pick white: debt forgiven. Black: marry the king. | Captions one at a time next to the action. The king winks at us, sees she is looking at his palm, freezes. The bag "sighs" as it fills. |
 | 5.3 | Refuse: Dad's jailed. | Guards by the father. She already reaches for the bag. |
 | 6–7 | — | Red dimension: the lines of attention slide from her fingers to the bag, led by the soul. Cuts speed up 6.2 → 6.8 → 7.2 s. |
-| **7.5** | She dropped hers. | **The turn.** One move: bag → closed fingers → path. A tiny pebble lands with a meteor-sized boom. |
+| **7.5** | She picked one. And dropped it. | **The turn.** One move: bag → closed fingers → path. A tiny pebble lands with a meteor-sized boom. |
 | 9.1 | "Show us the one left." | Office: she points at the envelope. Witnesses lean in. |
 | 11.2 | Black. | Game show: the drum gives up a black pebble. The king opens his mouth, sees the witnesses, closes it. |
 | 12.4 | He'd promised one of each. | Red dimension: the promised pair; the empty place becomes a white outline. |
@@ -110,3 +110,5 @@ Newest last. Add a row when a direction is settled with the owner.
 | 2026-12-16 | The era cuts stay (office, game show, courtroom). | On the whole piece they read: the burst at 1.0 s has introduced all four eras, and the girl's orange and the king's crimson and crown carry through. |
 | 2026-12-16 | Frame 0's caption holds over the era burst, 0–1.8 s; the cards are trimmed at the top to clear it. | Seven words and the film's hook need more than 1.0 s. |
 | 2026-12-16 | The film loops through SHOT 20: after the final words, the half second before frame 0 (the king lets the second pebble go again), no caption. 26.5 s in all. | The restart reads as one movement; the film still ends within 3 s of its final words. |
+| 2026-12-16 | Voice line 2 is "Pick white: debt forgiven. Black: marry the king."; its caption stays as it was. | Nothing else says that she has to draw a pebble. |
+| 2026-12-16 | Voice line 4 is "She picked one. And dropped it." instead of "She dropped hers."; caption SHE DROPPED IT. | "Hers" pointed at nothing yet, and "dropped" alone sounded like an accident. "So hers was white." keeps its "hers". |

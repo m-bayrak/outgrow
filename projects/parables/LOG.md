@@ -234,3 +234,8 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The owner keeps the era cuts and takes the longer caption (BRIEF, Decisions). `EraBurst`: frame 0's caption in its place over the burst; the cards' top edge lowered (y 258–300 → 334–366) and their landing scaled from the top, so no frame line crosses the text; hand, containers and pebbles did not move, the cut into SHOT 3 holds.
 - `out/film-draft.mp4` and `out/film-loop-check.mp4` rendered again, the overview sheet (`q37`) refreshed. Lint clean. Open: the placeholder voice against the picture.
 - Correction to the entry above: the refreshed overview had overwritten `docs/media/parables/studies/q37.jpg`, against the rule; `q37` is restored as it was and the new sheet is `pebbles-film-overview-sheet-2.jpg`, study `q38`.
+
+## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
+- Text (owner): line 2 gets "Pick", line 4 is "She picked one. And dropped it."; caption of SHOT 11 is now SHE DROPPED IT. (BRIEF, Decisions). `tools/voice-over.py` updated; "Debt forgiven." and "Wedding cancelled." are two files now, because the second waits for its cut.
+- Placeholder voice on the whole piece: composition `FilmVoice`, cues in `src/pebbles/Voice.tsx`. Every line fits without changing the cut; measured silences between lines 0.13–1.06 s. "Dropped" falls on the impact (8.4 s). Lines 2, 3 and 7 start 0.3–0.5 s ahead of their captions. Tightest: 0.13 s before and after "He'd promised one of each."
+- Draft `out/film-voice-draft.mp4` (local, 26.5 s). Timing checked from the waveforms, not by ear. Lint clean. Open: the owner listens; then the final recording, sound effects.

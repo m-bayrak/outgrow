@@ -4,7 +4,7 @@
 // her raised hand clears our frame. Frame 0's pebble falls from under her open hand toward the camera
 // and lands on the path with a meteor-sized, comic impact: a flash, a shockwave ring, dust, the
 // neighbouring pebbles jumping, the camera shaking. Then it lies there, one dark pebble among many.
-// Caption in code: SHE DROPPED HERS., DROPPED in orange.
+// Caption in code: SHE DROPPED IT., DROPPED in orange.
 
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
@@ -129,7 +129,7 @@ export const Turn: React.FC = () => {
           SHE <tspan fill={C.orange}>DROPPED</tspan>
         </text>
         <text x={64} y={56 + size * 0.78 + size * 1.05} fontFamily={fontFamily} fontWeight={800} fontSize={size} letterSpacing={-size * 0.025} fill={C.white}>
-          HERS.
+          IT.
         </text>
       </svg>
     </AbsoluteFill>

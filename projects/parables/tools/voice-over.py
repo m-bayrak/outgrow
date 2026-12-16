@@ -6,15 +6,16 @@ k = Kokoro(d + "kokoro-v1.0.onnx", d + "voices-v1.0.bin")
 out, speed = sys.argv[1], float(sys.argv[2])
 lines = [
  ("a01", "Both black. She noticed.", 0.6),
- ("a02", "White: debt forgiven. Black: marry the king.", 0.3),
+ ("a02", "Pick white: debt forgiven. Black: marry the king.", 0.3),
  ("a03", "Refuse: Dad's jailed.", 0.4),
- ("a04", "She dropped hers.", 0.5),
+ ("a04", "She picked one. And dropped it.", 0.5),
  ("a05", "\"Show us the one left.\"", 0.6),
  ("a06", "Black.", 0.5),
  ("a07", "He'd promised one of each.", 0.3),
  ("a08", "So hers was white.", 0.6),
  ("a09", "Unless His Majesty fancied confessing.", 0.4),
- ("a10", "Debt forgiven. Wedding cancelled.", 0.0),
+ ("a10", "Debt forgiven.", 0.3),
+ ("a11", "Wedding cancelled.", 0.0),
 ]
 t, parts, sr, rows = 0.0, [], 24000, []
 for i, text, gap in lines:
