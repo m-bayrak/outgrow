@@ -253,3 +253,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The owner approved the voice and keeps the loop. Sound effects for the whole film, synthesized in code: `src/claude/audio/` (`score.ts`, `render.mjs`; `dsp.ts` and `master.ts` from thought-experiments), times in `src/pebbles/film.ts` (Root.tsx checks its frame count against the cut), voice cues moved to `voiceLines.ts`. Composition `FilmSound`.
 - The effects step back 5 dB under the voice; none sounds from 8.6 s to the impact at 9.1 s. The mix is −14.0 LUFS, peak −2.2 dBFS in the draft. Cue times checked against frames; not judged by ear.
 - Draft `out/film-sound-draft.mp4` (local, 28.0 s). Open: the owner listens; then the full render and publishing.
+
+## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
+- The owner approved the sounds. Full render of `FilmSound`: `out/pebbles-master.mp4` (local), 1080 × 1920, 60 fps, 1680 frames, 28.0 s, 20 MB, −14.0 LUFS, peak −2.2 dBFS. No black frames, no freezes of 0.4 s or more; the last frame leads into frame 0.
+- Open: the owner's final review and the ElevenLabs licence; then publish as a version.
