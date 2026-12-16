@@ -26,7 +26,7 @@
 - Voice: the owner's ElevenLabs take 1 ("Tom - Dramatic Storyteller"), local only: `public/voice/raw/tom-1.mp3` (git-ignored; take 2 beside it is slower). `tools/cut-voice.py` cuts it into `public/voice/a01–a13.wav`; cues in `src/pebbles/voiceLines.ts`; approved by the owner.
 - Sound: `audio/score.ts` (cues from `src/pebbles/film.ts`), `node audio/render.mjs` writes the effects and the mastered mix `public/voice/film-mix.wav` (both git-ignored), `--map` lists the cues. Rerun it after any timing change, then bundle. Composition `FilmSound`; approved by the owner.
 - Version `01` "The Pebbles" is in `project.json` and `docs/media/parables/01-claude-pebbles.mp4`; the owner approved the film. 
-- Merged (PR 34) and live; master in the release `parables-01`. Next: the next parable, in a new session, from `main`.
+- Merged (PR 34) and live; master in the release `parables-01`. Post texts: `posts/2026-12-16-pebbles.md`. Next: the next parable, in a new session, from `main`.
 
 ## Traps
 - SHEET 2 (four eras) has wrong details that Codex copies: for the palace use `s4d` instead (heights in BRIEF 2026-12-15).
