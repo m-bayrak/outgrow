@@ -257,3 +257,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
 - The owner approved the sounds. Full render of `FilmSound`: `out/pebbles-master.mp4` (local), 1080 × 1920, 60 fps, 1680 frames, 28.0 s, 20 MB, −14.0 LUFS, peak −2.2 dBFS. No black frames, no freezes of 0.4 s or more; the last frame leads into frame 0.
 - Open: the owner's final review and the ElevenLabs licence; then publish as a version.
+
+## 2026-12-16 · claude · claude/parables-concept-frames-3ca41e
+- The owner approved the film. Version 01, "The Pebbles": `docs/media/parables/01-claude-pebbles.mp4` (7.9 MB) and `.jpg` (frame 0), entry in `project.json` (based on q38), README row. The narrator's text with delivery tags: `prompts/2026-12-16-pebbles-voice-elevenlabs.md`. Checked on the local site: it plays and loops.
+- Not pushed. Open: the owner confirms the ElevenLabs licence; then a PR and the master as a release, when asked.

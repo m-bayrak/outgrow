@@ -1,7 +1,7 @@
 # Handover · parables · 2026-12-16 · claude · claude/parables-concept-frames-3ca41e (voice and sound on the film)
 
 ## Now
-- Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). All shots approved, SHOT 14 set aside; the whole piece is composition `Film`.
+- Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). The film is finished and approved: version `01` (composition `FilmSound`), SHOT 14 set aside.
 - Timeline vs the BRIEF beats table: +0.3 s (SHOT 3 is 0.8 s), +0.5 s (SHOT 12 insert), −1.2 s (SHOT 16 is 3.0 s). SHOT 6 dropped, SHOT 14 set aside; the era cuts stay.
 - Not pushed; nothing on `main`. Keep working on this branch.
 
@@ -25,8 +25,8 @@
 - The whole piece: composition `Film` (1680 frames, 28.0 s: SHOT 1 60 + `Shots2to19` 1548 with SHOT 4 held 42 frames longer (`HOLD`) + SHOT 20 loop 30). From 4.3 s on, film time = the time in the chained drafts + 1.0 + 0.7 s. The era cuts stay; frame 0's caption holds over the era burst.
 - Voice: the owner's ElevenLabs take 1 ("Tom - Dramatic Storyteller"), local only: `public/voice/raw/tom-1.mp3` (git-ignored; take 2 beside it is slower). `tools/cut-voice.py` cuts it into `public/voice/a01–a13.wav`; cues in `src/pebbles/voiceLines.ts`; approved by the owner.
 - Sound: `audio/score.ts` (cues from `src/pebbles/film.ts`), `node audio/render.mjs` writes the effects and the mastered mix `public/voice/film-mix.wav` (both git-ignored), `--map` lists the cues. Rerun it after any timing change, then bundle. Composition `FilmSound`; approved by the owner.
-- Master: `out/pebbles-master.mp4` (local, 1080 × 1920, crf 18, 28.0 s) waits for the owner's final review.
-- Next: on the owner's yes, publish as a version. Ask the owner whether the ElevenLabs plan allows commercial use.
+- Version `01` "The Pebbles" is in `project.json` and `docs/media/parables/01-claude-pebbles.mp4`; the owner approved the film. Master local: `out/pebbles-master.mp4`.
+- Next: before anything is pushed, the owner confirms the ElevenLabs plan allows commercial use; then a PR when the owner asks, and the master to a GitHub Release `parables-01`.
 
 ## Traps
 - SHEET 2 (four eras) has wrong details that Codex copies: for the palace use `s4d` instead (heights in BRIEF 2026-12-15).

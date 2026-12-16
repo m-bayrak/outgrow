@@ -117,3 +117,4 @@ Newest last. Add a row when a direction is settled with the owner.
 | 2026-12-16 | SHOT 4 is 0.7 s longer (2.4 s) and SHOT 19 is 4.4 s; the film is 28.0 s. | The recorded rules and final words are longer than the placeholder; without it the first four lines had no breath between them. |
 | 2026-12-16 | The loop stays: half a second of the palace after the final words. The falling whistle runs across its seam. | Owner. The king starts the trick again; the sound hides the restart too. |
 | 2026-12-16 | The king's and the father's wordless sounds ("hm?", "woo-hoo", a chuckle) sit only where the narrator is silent. | Under the voice they blur the words. |
+| 2026-12-16 | The site cover of version 01 is frame 0, not the final words. | It shows the trouble and asks the question without giving the answer away (`PUBLISHING.md`). |

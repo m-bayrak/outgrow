@@ -804,7 +804,32 @@
         "height": 1920,
         "fps": 60
       },
-      "versions": [],
+      "versions": [
+        {
+          "id": "01",
+          "title": "The Pebbles",
+          "author": "claude",
+          "date": "2026-12-16",
+          "parent": null,
+          "basedOn": "q38",
+          "duration": 28,
+          "video": "media/parables/01-claude-pebbles.mp4",
+          "poster": "media/parables/01-claude-pebbles.jpg",
+          "source": "projects/parables/src/claude",
+          "commit": "0808699",
+          "summary": "The first parable. A king puts two black pebbles in the bag where he promised one of each; the girl sees it, drops the one she drew among the cobbles and asks to see the one left. A montage in two worlds: illustrated scenes in a floating frame, retold in four eras (palace, office, game show, court), and her thinking as white contour lines and one orange soul on deep red. Hook \"BOTH BLACK. / HOW DOES SHE WIN?\", final words \"He fixed the game. / She changed the question.\" Narrated, with sound effects synthesized in code; the last half second leads back into frame 0.",
+          "prompts": [
+            {
+              "file": "projects/parables/prompts/2026-12-16-pebbles-voice-elevenlabs.md",
+              "title": "The pebbles — the narrator's text with delivery tags",
+              "date": "2026-12-16",
+              "author": "claude",
+              "tool": "ElevenLabs Eleven v3 (run by the owner)",
+              "text": "A\n\n[dry, deadpan] Both black. [knowing] She noticed.\n[long pause]\n[matter-of-fact] Pick white: debt forgiven. [wry] Black: marry the king.\n[long pause]\n[cold] Refuse: Dad's jailed.\n[long pause]\n[calm] She picked one. [mischievously] And DROPPED it.\n[long pause]\n[innocently, politely] Show us the one left.\n[long pause]\n[flat] Black.\n[long pause]\n[thoughtful] He'd promised one of EACH.\n[long pause]\n[quietly triumphant] So hers was WHITE.\n[long pause]\n[sarcastic, very polite] Unless His Majesty fancied... confessing.\n[long pause]\n[relieved] Debt forgiven.\n[long pause]\n[amused] Wedding cancelled.\n[long pause]\n[serious] He fixed the game.\n[long pause]\n[warm, confident] She CHANGED the question.\n\nB\n\n[whispers] Both black. [intrigued] She noticed.\n[long pause]\n[quietly] Pick white: debt forgiven. [ominously] Black: marry the king.\n[long pause]\n[whispers] Refuse: Dad's jailed.\n[long pause]\n[tense] She picked one. [playfully] And DROPPED it.\n[long pause]\n[sweetly] Show us the one left.\n[long pause]\n[whispers] Black.\n[long pause]\n[curious] He'd promised one of EACH.\n[long pause]\n[excited, hushed] So hers was WHITE.\n[long pause]\n[mischievously] Unless His Majesty fancied confessing.\n[long pause]\n[relieved] Debt forgiven.\n[long pause]\n[chuckles] Wedding cancelled.\n[long pause]\n[quietly] He fixed the game.\n[long pause]\n[confident] She CHANGED the question.\n\nC\n\n[dramatic] Both BLACK. [surprised] She noticed!\n[long pause]\n[grandly] Pick white: debt forgiven. [mock horror] Black: marry the KING.\n[long pause]\n[sternly] Refuse: Dad's JAILED.\n[long pause]\n[suspenseful] She picked one. [gasps] And DROPPED it.\n[long pause]\n[innocently] Show us the one left.\n[long pause]\n[dramatic] BLACK.\n[long pause]\n[puzzled] He'd promised one of EACH.\n[long pause]\n[delighted] So hers was WHITE!\n[long pause]\n[sarcastic] Unless His MAJESTY fancied confessing.\n[long pause]\n[joyful] Debt forgiven!\n[long pause]\n[laughs] Wedding cancelled!\n[long pause]\n[serious] He fixed the game.\n[long pause]\n[proudly] She CHANGED the question."
+            }
+          ]
+        }
+      ],
       "studies": [
         {
           "id": "s1a",
