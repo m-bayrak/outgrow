@@ -85,6 +85,6 @@ Known traps and their fixes are in [`references/lessons.md`](references/lessons.
 ## Delivering
 
 - Show stills as one contact sheet and drafts as a video file; say in one line what changed since the last look.
-- Start a narrated film's sound from Parables 01: `projects/parables/tools/cut-voice.py` (one take into lines), `projects/parables/src/claude/audio/` (effects that step back under the voice, mastered mix, seamless loop). You cannot hear the result: check levels and times by measurement, say so, and let the owner listen.
+- Start a narrated film's sound from Parables 01: `projects/parables/tools/cut-voice.py` (one take into lines), `projects/parables/src/claude/audio/` (the mix: effects that step back under the voice, mastering, seamless loop). Do not reuse its whistles, slides, pops, gulp and mumbled voices: they came out cartoonish, and the sound must be ASMR (`STYLE.md`, *Format*). You cannot hear the result: check levels and times by measurement, say so, and let the owner listen.
 - Before pushing a branch in the studio repo, run `scripts/check-branch.sh`.
 - In the studio repo, a published step is a new numbered video in `docs/media/<project>/` plus an entry in `project.json`; process stills become studies; prompts go in `prompts/`. `AGENTS.md` has the exact steps.

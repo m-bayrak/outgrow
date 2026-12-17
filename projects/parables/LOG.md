@@ -277,3 +277,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Post texts merged (PR 36). Looked back at version 01 with the owner. Most time went into details retaken without changing the approach (six palms in SHOT 4, six bags in SHOT 3, SHOT 9 rebuilt twice after approval), the voice coming last (SHOT 4 and 19 retimed, lines rewritten, the turn at 9.1 s), and two approvals per shot. Fast: SHOT 5, 7 and 8 (one clear concept, small motion), SHOT 10 and 11 in one message.
 - New order for films of many shots, approved by the owner: `skills/outgrow-style/SKILL.md`, *Working with the owner*; short version in `AGENTS.md`. `scripts/check-branch.sh` checks a branch before it is pushed.
 - Open: the viewers' numbers for version 01, then `PUBLISHING.md`.
+
+## 2026-12-16 · claude · claude/asmr-sound-rule
+- Owner on version 01: some sounds are cartoonish; the next films need ASMR. Rule added to `STYLE.md` (*Format*), its copy in the skill, `SKILL.md` (*Delivering*) and the BRIEF. Version 01 stays as published.
+- Open: the owner picks the next parable.

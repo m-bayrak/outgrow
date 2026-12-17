@@ -64,7 +64,7 @@ Voice: Kokoro `bm_george`, speed 1.1 (placeholder; see *Voice-over*). Times meas
 
 - Placeholder: local Kokoro (Apache 2.0) via `kokoro-onnx`, installed outside the repo in `~/tools/kokoro` (`.venv` with Python 3.12, `kokoro-v1.0.onnx`, `voices-v1.0.bin`). [`tools/voice-over.py`](./tools/voice-over.py) renders each line, a joined `narration.wav` with the gaps and `timing.json`: `~/tools/kokoro/.venv/bin/python -I projects/parables/tools/voice-over.py <out-dir> 1.1`.
 - **Final voice:** the owner records it in a third-party service with accents, **after the motion draft is approved** (text and pace fixed), before the final render: one WAV per line, dry, pace close to Kokoro (±10 % is fine). Check that the service plan allows commercial use.
-- Sound effects and comic non-word voices synthesized in code as in the 02 versions (`skills/outgrow-style/assets/reference-audio/`).
+- Sound effects synthesized in code, ASMR and not cartoon from the second parable on (no comic non-word voices), as in the 02 versions (`skills/outgrow-style/assets/reference-audio/`).
 
 ## Next
 
@@ -118,3 +118,4 @@ Newest last. Add a row when a direction is settled with the owner.
 | 2026-12-16 | The loop stays: half a second of the palace after the final words. The falling whistle runs across its seam. | Owner. The king starts the trick again; the sound hides the restart too. |
 | 2026-12-16 | The king's and the father's wordless sounds ("hm?", "woo-hoo", a chuckle) sit only where the narrator is silent. | Under the voice they blur the words. |
 | 2026-12-16 | The site cover of version 01 is frame 0, not the final words. | It shows the trouble and asks the question without giving the answer away (`PUBLISHING.md`). |
+| 2026-12-16 | From the next parable on the sound is ASMR only: close, real materials; no cartoon whistles, slides, pops, gulps or wordless voices. | Owner, after version 01: some of its sounds were cartoonish. |
