@@ -286,3 +286,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Version 01 is posted on Instagram and YouTube: the strongest result so far on both. Conclusions and the plan for the next parable are in `PUBLISHING.md`, *The Pebbles on Instagram and YouTube* (no figures, the repository is public).
 - The owner settled the series name: "The Thread Within", `@the.thread.within`. The uploaded copy has "threads" in its watermark; the owner is fixing it.
 - Open: the next parable, changing only the ending. If the shorter ending works, update the 2–3 s hold in `STYLE.md` and its copy in the skill.
+
+## 2026-12-18 · claude · claude/skill-libraries
+- Open libraries for geometry and motion, researched for the owner: `skills/outgrow-style/references/libraries.md`, linked from `SKILL.md`. Nothing installed.
+- Open: try `@remotion/paths`, `@remotion/noise` or `d3-contour` on the first shot of the next parable that needs one, and record the result there.
