@@ -290,3 +290,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-18 · claude · claude/skill-libraries
 - Open libraries for geometry and motion, researched for the owner: `skills/outgrow-style/references/libraries.md`, linked from `SKILL.md`. Nothing installed.
 - Open: try `@remotion/paths`, `@remotion/noise` or `d3-contour` on the first shot of the next parable that needs one, and record the result there.
+
+## 2026-12-18 - codex - codex/parables-social-posts
+- Saved six-platform copy, hashtags, comments and title alternatives in publishing/2026-12-18-social-posts.md; retained the initial YouTube preparation in publishing/2026-12-16-youtube-shorts.md. Saved publishing angles in ideas/2026-12-18-social-publishing.md. X copy shortened to fit 280 characters.
+- Prepared a clean task branch from current origin/main for the owner-requested commit and push. Series name follows the confirmed The Thread Within. Earlier drafts are not a record of exact published posts. No film or media changes.
