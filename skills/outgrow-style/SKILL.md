@@ -56,6 +56,8 @@ Start from the reference implementation in [`assets/reference-src/`](assets/refe
 | Timing that never goes dead | Pacing |
 | Synthesized sound effects tied to the timeline (when a brief asks) | Sound — code in [`assets/reference-audio/`](assets/reference-audio/) |
 
+Before hand-writing geometry (contours from a field, path morphs, noise, physics, shape cutting), check [`references/libraries.md`](references/libraries.md): which open libraries suit us, for what, and which to leave out. None is required.
+
 These structural rules come from how the published shorts performed, and they shape the story beats before any code is written:
 
 - **Frame 0 is already action.** Do not open on lines sliding in or a scene assembling itself; start mid-movement on a built scene. If the story needs the drawing-in, show it later or as a fast flashback, never as the first two seconds.
