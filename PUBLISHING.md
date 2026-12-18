@@ -31,7 +31,7 @@ Re-check Straight Nail at 72 hours (2026-12-12). That is the fair number to comp
 
 ### Fixes for the next posts
 
-- **One spelling of the series name.** Outgrow used "The Thread Within", Straight Nail "The Threads Within". Pick one and use it everywhere, the site included.
+- **One spelling of the series name: "The Thread Within", handle `@the.thread.within`** (the owner, 2026-12-18). Use it everywhere: post texts, the site, and the watermark in the video. Straight Nail's post said "The Threads Within", and the uploaded copy of The Pebbles carries the same slip in its watermark; check the handle before every export.
 - **Three to five precise hashtags** instead of 12–16, e.g. `#MotionDesign #CreativeCoding #Animation` plus one or two for the topic (`#Leadership`, `#MentalHealth`). Drop broad ones such as `#motivations`, `#storytimes`, `#wisdomquotes`.
 - **Keep the process (Claude, Codex, TypeScript) out of the story post.** Put it in the first comment or in a separate "how it's made" post.
 
@@ -51,7 +51,7 @@ Re-check Straight Nail at 72 hours (2026-12-12). That is the fair number to comp
 - The last frame with the final words works as a headline and reads without sound, but it gives away the ending and does not show the story.
 - Test option: a mid-story frame that shows the conflict (the soul striking the rings, the nail under the hammer), with the words left for the end of the video.
 - Change only one thing between posts (cover **or** first line), otherwise the comparison says nothing.
-- Possible series cover: one fixed composition for "The Threads Within", so the pieces look like one rubric on the profile.
+- Possible series cover: one fixed composition for "The Thread Within", so the pieces look like one rubric on the profile.
 - The site's posters come from the second passed to `scripts/encode-web.sh`. To match LinkedIn, new versions can use the last frame.
 
 ### Timing and cadence
@@ -73,6 +73,30 @@ The owner's analytics stay out of this public file; only the conclusions are her
 - **Concrete trouble holds the middle; abstract change does not.** Those who stayed watched most of Straight Nail and Ship of Theseus (an object in trouble), but Outgrow and *A thought is a visitor* lost most of their remaining viewers between about 5 and 15 s.
 - **Plato's Cave (fifth short) confirmed both.** Built as a montage with sound, it still kept the fewest viewers at the start: frame 0 was an abstract black shape with the title alone, the question arriving only at 1–1.75 s. Those who stayed left, on average, right where the turn came (about 12 s), after 8 s of diagram shots. It also changed several things at once (montage, hook, length, title hashtags), so the cause cannot be pinned on one. See `STYLE.md` *Opening and ending* and *Montage*.
 - **Compare like with like.** Read the "stayed to watch" share and the average percentage viewed over the same window for every short (the first 19 hours worked), and change one thing between films where possible.
+- **The Pebbles (sixth short) is the first clear success.** See *The Pebbles* below.
+
+## The Pebbles on Instagram and YouTube (December 2026)
+
+Read about a day and a half after posting. The owner's analytics stay out of this public file; only the conclusions are here. It was by far the strongest Reel so far and, on YouTube, well above the channel's usual range in views, share who stayed to watch and average percentage viewed.
+
+- **The opening works; keep it.** Frame 0 had characters, an unfair situation and the question on screen, with the voice from the first moment. Few viewers swiped away on either platform.
+- **The story holds the middle.** Retention fell only slowly from the first seconds to the resolution, and replays pushed YouTube's average view past the film's full length.
+- **Viewers leave once the story is resolved.** On Instagram the drop starts at about 21 s, with "Debt forgiven"; on YouTube it is steepest in the last 2–3 s. After the last word the film holds almost still for about 1.5 s before the loop.
+- **Watched and liked, but rarely shared, discussed or followed.** Reach came almost entirely from people who do not follow the account, and very few of them stayed.
+- **The cause is not isolated.** Characters, colour, voice, topic and opening all changed at once, and one film can be luck. The next parable tests the formula.
+
+For the next parable:
+
+1. Keep the formula: a short parable, a clear unfair conflict, the question in frame 0, an unexpected move. Keep the pace of the opening and the middle.
+2. Change only the ending. One shot of consequences instead of two, the final line right on the resolution, then about 0.3–0.5 s and the loop. This is a test: it is shorter than the 2–3 s hold in `STYLE.md`.
+3. Keep the question to viewers off the screen: it would lengthen the part where they leave. Pin it as a comment straight after posting, easy to answer ("What would you have done?").
+4. Say in the description that this is a series with more parables to come, so a new viewer knows what they would follow.
+5. Compare at the same ages, 15 and 42 hours after posting.
+
+Reading the numbers:
+
+- **Instagram's average watch time appears to be per viewer, replays included**, not per view (total watch time divided by it gives roughly the reach). Do not read it as "almost everyone finished".
+- **Check which film a YouTube assistant report is about** before acting on it; the advice for one short does not carry over to the next.
 
 ## X
 
