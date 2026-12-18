@@ -281,3 +281,8 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-16 · claude · claude/asmr-sound-rule
 - Owner on version 01: some sounds are cartoonish; the next films need ASMR. Rule added to `STYLE.md` (*Format*), its copy in the skill, `SKILL.md` (*Delivering*) and the BRIEF. Version 01 stays as published.
 - Open: the owner picks the next parable.
+
+## 2026-12-18 · claude · claude/pebbles-results
+- Version 01 is posted on Instagram and YouTube: the strongest result so far on both. Conclusions and the plan for the next parable are in `PUBLISHING.md`, *The Pebbles on Instagram and YouTube* (no figures, the repository is public).
+- The owner settled the series name: "The Thread Within", `@the.thread.within`. The uploaded copy has "threads" in its watermark; the owner is fixing it.
+- Open: the next parable, changing only the ending. If the shorter ending works, update the 2–3 s hold in `STYLE.md` and its copy in the skill.
