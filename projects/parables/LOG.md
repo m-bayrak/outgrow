@@ -356,3 +356,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Shot 11 in motion (owner chose: two poses, lanterns, spoon): lanterns and spoon cut out of s11 into layers over a painted-out plate (`prep-pot-b1.py`); the lanterns swing from the shout, the spoon trembles; a hard swap at 0.3 s waits for `pot-shot-11-before.png` (request `prompts/2026-12-22-pot-shot-11-before-codex.md`, flag HAS_BEFORE in `Batch1.tsx`).
 - Shot 11: the rising pose `pot-shot-11-before.png` in (Codex, same room), hard swap to the shout at 0.3 s.
 - Shot 11: the rising pose held 0.5 s (was 0.3), the shout 1.3 s (owner).
+- Request to Codex for ideas for a 0.5 s insert inside shot 11: `prompts/2026-12-22-pot-shot-11-insert-ideas-codex.md`.
