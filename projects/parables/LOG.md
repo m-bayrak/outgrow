@@ -337,3 +337,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Shot 3 now uses Codex's drawn arm, pair 1 (`pot-shot-03-offer-1.png`, `pot-shot-03-back-1.png`): the coin offered, a hard swap at 0.72 s to the fist at his chest (pair 2's fist has the ring on the middle finger). The laid-on palm is gone. From now on Codex requests ask for one image per shot (owner).
 - Owner: Codex requests ask one image per shot, then a fix or another angle per image; variants only for one hard picture (`skills/outgrow-style/SKILL.md`, step 3 of the many-shot order).
 - Owner approved batch 1 (0–7.0 s) as it stands. Batch 2 request, one image per shot (5 lamp, 6 nod, 8A dinner, 8B rope; 7 the turn in code): `prompts/2026-12-21-pot-batch-2-codex.md`.
+- Batch 2 from Codex reviewed: 6 (nod), 8A (dinner), 8B (rope) taken; shot 5 put the lamp on the palace shore, retake asked (same prompt file).

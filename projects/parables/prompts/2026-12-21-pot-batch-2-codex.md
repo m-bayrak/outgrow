@@ -40,3 +40,13 @@ Check before you save: the pot, lid, table, lamp and cat look as on the props sh
 
 Save all four in projects/parables/references/images/ and tell me the full paths.
 ```
+
+## Retake of shot 5
+
+Shots 6, 8A and 8B were taken as they came. Shot 5 put the lamp on the palace shore (canopy, columns, steps), while shot 4 shows it across the lake on the far shore. Sent to Codex as one message:
+
+```text
+Redo one image of "The pot above the fire" in the repo <repo>: projects/parables/references/images/pot-shot-05-lamp.png. Keep its manner, the floating frame, the lantern, the snow on its roof, the flame and the grey cat warming its paws exactly as they are. Change only the place: the lamp stands on the FAR shore of the frozen lake, as in pot-shot-04-plate.png (the tiny lamp and cat on the horizon there): a low snowy bank with dark reeds, the frozen lake with flat ice floes in front, the night sky with a few cream stars. NO palace: no canopy, no columns, no steps, no arches. The icicle hangs from the lantern's handle and reads as ICE: white-blue, tapering to a sharp point, with a drip at the tip, not a glass rod. No text.
+
+Save as projects/parables/references/images/pot-shot-05-lamp-2.png and tell me the full path. Do not overwrite the original.
+```
