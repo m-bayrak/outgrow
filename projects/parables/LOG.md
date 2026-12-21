@@ -312,3 +312,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Open: the owner watches the turn and the whole rough film; then the model sheet of the new props.
 - Claude's advice on calls to follow, around a film and inside later films, added to `ideas/2026-12-18-reasons-to-follow.md`. The owner wants a short voiced call in the middle of version 02 (texts "SUBSCRIBE · New story every week" for YouTube and as the universal cut, "FOLLOW · New story every week" for Instagram); its place and form are being proposed.
 - The owner chose the call after 400 YEARS ("Meanwhile, subscribe." / "Meanwhile, follow."), two renders by platform: BRIEF decision and a row in the shot plan. The owner works on the script text next.
+- Request for Codex to review the script of version 02 (clarity, ambiguity, ideas): `prompts/2026-12-21-pot-script-review-codex.md`.
