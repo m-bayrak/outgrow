@@ -342,3 +342,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Shot 8B remade full bleed by Codex (`pot-shot-08b-rope-2.png`, 941 x 1672, scaled up in the prep); lifted 100 px in code with the floor continued, so the fire clears our frame.
 - Shot 8A comes alive (owner's ideas 1+2 chosen; 2, the frozen face, not yet drawn): `pot-shot-08a-dinner-before.png` (Codex, lid closed, the king eager) for 0.5 s, then the lid is up (a jolt, a push towards the plate, a sparkle on the empty plate).
 - Owner: two states of the dinner are enough (no frozen face); the eager face of the before state is off model, Codex asked to redo only the face: `prompts/2026-12-21-pot-shot-08a-before-face-codex.md`.
+- Shot 8A before state now `pot-shot-08a-dinner-before-2.png` (the eager face on model).
