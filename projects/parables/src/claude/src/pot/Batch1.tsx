@@ -154,7 +154,7 @@ const Framed: React.FC<{ src: string; s?: number; ox?: number; oy?: number; base
   </div>
 );
 
-// SHOT 5: the lamp on the far shore; the camera pushes in; the caption CHARGE: BEING WARM lands on "warm"
+// SHOT 5: the lamp on the far shore; the camera pushes in; the caption CHARGE: BEING WARM from its first frame
 // the warmth: the flame flickers, the glow breathes, ripples of heat drift from the glass to the cat's paws
 const GLASS: [number, number] = [667, 928];
 const PAWS: [number, number] = [608, 1003];
@@ -317,7 +317,7 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
           <Caption text="*ONE COIN.*" y={228} size={104} />
         </>
       )}
-      {t >= AT.lamp + 1.5 && t < AT.nod && (
+      {t >= AT.lamp && t < AT.nod && (
         <>
           <Caption text="CHARGE:" y={120} size={104} />
           <Caption text="*BEING WARM*" y={228} size={104} />

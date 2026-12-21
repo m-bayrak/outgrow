@@ -351,3 +351,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Shot 5 warmth (owner): the lamp's flame flickers, its glow breathes, ripples of heat drift from the glass to the cat's paws.
 - Owner's notes on 0–13.3 s done. Batch 3 request (shots 9–12, full bleed, one image each; 9 and 12 as edits of the 8B room): `prompts/2026-12-21-pot-batch-3-codex.md`.
 - Shot 5: the stamp replaced by the standard caption above the picture, CHARGE: / BEING WARM (owner).
+- Shot 5: the caption from the shot's first frame (owner).
