@@ -288,6 +288,7 @@ const Glasses: React.FC<{ t: number }> = ({ t }) => {
 // SHOT 11: the king rises (s11-before), and on "too far" a hard swap to the shout with a jolt; the lanterns
 // swing from the shout and the spoon trembles with rage. Lanterns and spoon are cut out of s11 (prep-pot-b1.py).
 const SHOUT = 0.5;
+const LAKE = 1.3; // the insert: the king in the father's icy lake, his own logic turned on him (0.5 s)
 const HAS_BEFORE = true;
 const Swing: React.FC<{ src: string; px: number; py: number; deg: number }> = ({ src, px, py, deg }) => (
   <div style={{ position: "absolute", inset: 0, transform: `rotate(${deg}deg)`, transformOrigin: `${px}px ${py}px` }}>
@@ -304,7 +305,11 @@ const TooFar: React.FC<{ t: number }> = ({ t }) => {
   const rage = shout ? 2.2 * Math.sin(u * 47) + 1.2 * Math.sin(u * 71 + 1) : 0;
   return (
     <div style={{ position: "absolute", inset: 0, transform: `translate(${dx}px, ${dy}px) scale(${1.03 + 0.06 * ease(span(t, 0, 1.8))})`, transformOrigin: "700px 640px" }}>
-      {!shout && HAS_BEFORE ? (
+      {t >= LAKE ? (
+        <div style={{ position: "absolute", inset: 0, transform: `translate(${3 * Math.sin(t * 90)}px, 0) scale(${1 + 0.04 * span(t, LAKE, 1.8)})`, transformOrigin: "700px 640px" }}>
+          <Plate src="s11-lake.png" />
+        </div>
+      ) : !shout && HAS_BEFORE ? (
         <Plate src="s11-before.png" />
       ) : (
         <>

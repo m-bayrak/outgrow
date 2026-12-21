@@ -357,3 +357,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Shot 11: the rising pose `pot-shot-11-before.png` in (Codex, same room), hard swap to the shout at 0.3 s.
 - Shot 11: the rising pose held 0.5 s (was 0.3), the shout 1.3 s (owner).
 - Request to Codex for ideas for a 0.5 s insert inside shot 11: `prompts/2026-12-22-pot-shot-11-insert-ideas-codex.md`.
+- Shot 11 insert (owner chose Codex's idea 1 of 8): the king in the father's icy lake, `pot-shot-11-insert-lake.png`, matched to the shout pose; shot 11 is now rise 0.5 s, shout 0.8 s, lake 0.5 s, then the punch line. Ideas request: `prompts/2026-12-22-pot-shot-11-insert-ideas-codex.md`; previews `pot-shot-11-insert-idea-1..3.png` stay in the main checkout (not used).
