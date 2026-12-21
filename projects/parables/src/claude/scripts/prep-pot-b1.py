@@ -5,6 +5,7 @@
 s1.png, night.png, s3.png, s4.png  the full-bleed plates, as they are
 canopy.png the night canopy, to lay over the moon
 dawn.png   the dawn plate; its blurred canopy top (above the night plate's canopy) painted with its own sky
+fingers.png  the king's fingers of shot 1, over the coin
 coin.png   the coin, keyed off its green ground
 palm.png, fist.png  the king's open right palm with the coin and his fist, keyed off the clean poses sheet
 """
@@ -61,6 +62,13 @@ def keyed(a, bg, lo, hi):
     rgba = np.dstack([a, al * 255])[y0:y1, x0:x1]
     return rgba, (int(x0), int(y0), int(x1), int(y1))
 
+
+# the king's thumb and index finger, laid over the coin so it sits between them
+s1 = load("pot-shot-01-plate.png")
+Y1, X1 = np.mgrid[0:1920, 0:1080]
+skin = (s1[..., 0] > 150) & (s1[..., 1] > 90) & (s1[..., 0] - s1[..., 2] > 50) & (X1 > 380) & (X1 < 760) & (Y1 > 600) & (Y1 < 1000)
+skin = nd.binary_opening(skin, iterations=1)
+save(np.dstack([s1, nd.gaussian_filter(skin.astype(float), 0.8) * 255]), "fingers.png")
 
 coin = load("pot-shot-01-coin.png")
 c, box = keyed(coin, np.array([0, 255, 0.0]), 90, 160)

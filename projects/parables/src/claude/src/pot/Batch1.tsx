@@ -31,7 +31,7 @@ const Snow: React.FC<{ t: number; n?: number }> = ({ t, n = 70 }) => (
 );
 
 // SHOT 1: the coin between the king's thumb and index finger
-const COIN = { x: 588, y: 742, d: 240 };
+const COIN = { x: 548, y: 802, d: 220 };
 const PUSH = (t: number) => 1 + 0.07 * ease(span(t, 0, 2.9));
 const PromiseShot: React.FC<{ t: number }> = ({ t }) => {
   const swell = easeOut(span(t, 2.55, 2.9));
@@ -56,6 +56,7 @@ const PromiseShot: React.FC<{ t: number }> = ({ t }) => {
         {/* a glint runs across the face */}
         <div style={{ position: "absolute", inset: 0, background: `linear-gradient(115deg, transparent ${lerp(-30, 110, glint)}%, rgba(255,255,255,0.75) ${lerp(-22, 118, glint)}%, transparent ${lerp(-14, 126, glint)}%)` }} />
       </div>
+      <Img src={pic("fingers.png")} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920 }} />
     </div>
   );
 };
