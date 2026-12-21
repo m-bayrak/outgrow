@@ -20,7 +20,7 @@ import { Palace, PALACE_FRAMES } from "./pebbles/Palace";
 import { Voice } from "./pebbles/Voice";
 import { Pair } from "./pebbles/Pair";
 import { PotTurn } from "./pot/Turn";
-import { PotFilm } from "./pot/RoughFilm";
+import { PotAnimatic } from "./pot/Animatic";
 import { POT_FRAMES } from "./pot/film";
 
 // SHOT 2 (0.8 s) cut into SHOT 3 (0.5 s): the draft for timing the cut.
@@ -246,8 +246,8 @@ const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 export const RemotionRoot: React.FC = () => (
   <>
     <Folder name="Pot">
-      <Composition id="PotFilm" component={PotFilm} {...{ ...still, durationInFrames: POT_FRAMES }} />
-      <Composition id="PotFilmClean" component={PotFilm} defaultProps={{ slate: false }} {...{ ...still, durationInFrames: POT_FRAMES }} />
+      <Composition id="PotAnimatic" component={PotAnimatic} defaultProps={{ cut: "subscribe" as const }} {...{ ...still, durationInFrames: POT_FRAMES }} />
+      <Composition id="PotAnimaticFollow" component={PotAnimatic} defaultProps={{ cut: "follow" as const }} {...{ ...still, durationInFrames: POT_FRAMES }} />
       <Composition id="PotTurn" component={PotTurn} {...{ ...still, durationInFrames: 150 }} />
     </Folder>
     <Composition id="Frame0Concept" component={Frame0Concept} {...still} />

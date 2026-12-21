@@ -1,40 +1,45 @@
-// The clock of the rough film "The pot above the fire": shot lengths in frames (60 fps) and the voice cues.
-// Placeholder voice: Kokoro at speed 1.2, public/voice/bNN.wav (git-ignored), made by
-//   ~/tools/kokoro/.venv/bin/python -I ../../tools/voice-over.py ../../tools/lines-02.json public/voice 1.2
+// The clock of "The pot above the fire", script version 4 (ideas/2026-12-21-pot-script-v4.md):
+// shot lengths in frames (60 fps) and the voice cues. Placeholder voice: Kokoro bm_george at 1.1, one narrator,
+// public/voice/cNN.wav (git-ignored), made from src/claude/ by
+//   ~/tools/kokoro/.venv/bin/python -I ../../tools/voice-over.py ../../tools/lines-02.json public/voice 1.1
 
-export const F = {
-  frame0: 120, // 0.0  the man in the lake, the coin snatched; HIS CRIME? BEING WARM.
-  sundial: 114, // 2.0  from straight above: the shadow sweeps round him
-  finger: 102, // 3.9  the king's finger points at the tiny lamp
-  lamp: 60, // 5.6  the lamp up close, an icicle on its handle
-  nod: 48, // 6.6  from low: the girl, forty courtiers nodding
-  turn: 96, // 7.4  the red dimension turns the lake by 90°
-  climb: 132, // 9.0  from the tiny fire up the king to the pot; COOKING TIME: 400 YEARS
-  rice: 48, // 11.2 macro: one grain, a speck of dust, the lens slides in
-  glasses: 84, // 12.0 she puts the glasses on the pot
-  king: 96, // 13.4 the king points at the gap; the cat moves closer
-  punch: 126, // 15.0 the screenshot frame: OH. DISTANCE MATTERS?
-  freeze: 24, // 17.1 the courtiers freeze halfway through the nod
-  coin: 150, // 17.5 the coin falls into the palm, the last words, the bounce that loops into frame 0
-};
-export type Shot = keyof typeof F;
-export const AT = {} as Record<Shot, number>;
+export type Cut = "subscribe" | "follow";
+
+export const SHOTS = [
+  { key: "promise", f: 252, pic: "The king on the shore lifts a gold coin; the camera drops to the father alone in the icy lake; the coin grows into the moon", cap: "ONE NIGHT. *ONE COIN.*" },
+  { key: "dawn", f: 60, pic: "The moon crosses the sky; dawn; the father still stands, frost in his beard" },
+  { key: "refusal", f: 78, pic: "The king holds out the coin, stops, calmly puts it back" },
+  { key: "watched", f: 108, pic: "A dotted line from the father's eyes to a tiny lamp across the lake" },
+  { key: "lamp", f: 108, pic: "The lamp up close, an icicle on its handle; a seal stamps over it", cap: "CHARGE: *BEING WARM*", capAt: 1.5 },
+  { key: "nod", f: 36, pic: "From low: the daughter still in front; the court nods for the king" },
+  { key: "turn", f: 96, pic: "THE TURN" },
+  { key: "dinner", f: 138, pic: "The king at the table, napkin, spoon; she lifts the lid: an empty plate. Then up a long rope from a tiny fire to the pot", cap: "COOKING TIME: *400 YEARS*", capAt: 1.5 },
+  { key: "call", f: 96, pic: "A palace notice by the pot; the cat settles by the fire", cap: "CALL" },
+  { key: "glasses", f: 60, pic: "She puts small round glasses on the pot: it watches the fire as the father watched the lamp" },
+  { key: "tooFar", f: 108, pic: "The king stands up and jabs his spoon at the gap" },
+  { key: "punch", f: 126, pic: "Screenshot frame: pot in glasses, small fire, the words in the gap; she raises one finger, no smile", cap: "OH. DISTANCE *MATTERS?*", capAt: 0.1 },
+  { key: "spoon", f: 54, pic: "The king looks at his spoon, lowers it, takes out the coin; the court freezes mid-nod" },
+  { key: "coin", f: 78, pic: "The coin falls into the same wet palm, a clink; it rests, then bounces into the loop" },
+] as const;
+
+export const AT: Record<string, number> = {};
 let n = 0;
-for (const k of Object.keys(F) as Shot[]) {
-  AT[k] = n / 60;
-  n += F[k];
+for (const s of SHOTS) {
+  AT[s.key] = n / 60;
+  n += s.f;
 }
 export const POT_FRAMES = n;
 
-export const LINES: { id: string; at: number; text: string }[] = [
-  { id: "b01", at: 0.0, text: "This man was accused of being warm." },
-  { id: "b02", at: 2.3, text: "All night in ice, for one coin." },
-  { id: "b03", at: 4.0, text: "You saw a lamp. It warmed you." }, // the king
-  { id: "b04", at: 5.75, text: "The lamp had no idea." }, // runs into the nod
-  { id: "b05", at: 7.5, text: "His daughter found this extremely useful." }, // over the turn, into the climb
-  { id: "b06", at: 9.95, text: "She made the king lunch." },
-  { id: "b07", at: 11.3, text: "The rice remained unconvinced." }, // over the rice and the glasses
-  { id: "b08", at: 13.5, text: "It's too far from the fire!" }, // the king
-  { id: "b09", at: 15.25, text: "Oh. Distance matters?" }, // the girl; still for 0.6 s after
-  { id: "b10", at: 17.6, text: "The king made the rule. She served it." }, // "She served it." from 18.9
+// `at` in film seconds. c07 / c07f are the call of the two cuts.
+export const LINES: { id: string; at: number; text: string; cut?: Cut }[] = [
+  { id: "c01", at: 0.05, text: "The king promised one gold coin for one night in freezing water." },
+  { id: "c02", at: AT.dawn + 0.1, text: "He did." },
+  { id: "c03", at: AT.refusal + 0.1, text: "The king didn't." },
+  { id: "c04", at: AT.watched + 0.1, text: "He'd watched a distant lamp." },
+  { id: "c05", at: AT.lamp + 0.05, text: "So the lamp kept him warm." }, // the seal lands on "warm"
+  { id: "c06", at: AT.turn + 0.1, text: "His daughter invited the king to dinner." }, // runs into the dinner
+  { id: "c07", at: AT.call + 0.1, text: "Meanwhile, subscribe.", cut: "subscribe" },
+  { id: "c07f", at: AT.call + 0.1, text: "Meanwhile, follow.", cut: "follow" },
+  { id: "c08", at: AT.tooFar + 0.05, text: "The fire's too far away!" },
+  { id: "c09", at: AT.punch + 0.1, text: "Oh. Distance matters?" }, // then 0.6 s still
 ];

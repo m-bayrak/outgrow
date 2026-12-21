@@ -2,7 +2,7 @@
 
 ## Now
 - Version `01` "The Pebbles" is published; its results and lessons are in `PUBLISHING.md`.
-- Next film: **The pot above the fire**, version `02`. The turn (`PotTurn`), placeholder voice and the whole rough film (`PotFilm`, 20.0 s, 13 sketches) were made; the owner keeps only the red-dimension transitions from them (the earthly shots come from generated images, as in 01). The owner is now working on the script text; a voiced call after 400 YEARS is approved (BRIEF, 2026-12-21).
+- Next film: **The pot above the fire**, version `02`. Script version 4 (`ideas/2026-12-21-pot-script-v4.md`) is agreed; its timing animatic with a one-narrator placeholder voice (`PotAnimatic`, `PotAnimaticFollow`, 23.3 s) waits for the owner. The earthly shots come from generated images, as in 01; only the red turn is coded.
 - The owner likes the story. The cast of The Pebbles (king, father, girl) is Claude's proposal; the owner was told the work goes on with it unless they object.
 
 ## Approved
@@ -21,18 +21,18 @@
 - `ideas/2026-12-18-reasons-to-follow.md`: what ties the films into a series (proposed: numbered absurd objects, the cat, the hidden next object).
 - `skills/outgrow-style/SKILL.md` (*A film of many shots*) and `references/libraries.md`.
 - `src/claude/src/pebbles/Pair.tsx` (contours, soul strike), `RedBag.tsx` (line recipes), `film.ts` and `voiceLines.ts` (how time and voice are kept).
-- `src/claude/src/pot/`: `film.ts` (shot lengths, voice cues), `Shots.tsx` (sketches), `Turn.tsx` (the turn), `RoughFilm.tsx`, `sketch.tsx` (shapes).
+- `src/claude/src/pot/`: `film.ts` (shots, lengths, voice cues of version 4), `Animatic.tsx` (cards under the voice, both cuts), `Turn.tsx` (the turn), `sketch.tsx` (shapes).
 - `tools/voice-over.py` + `tools/lines-02.json`: Kokoro placeholder voice; `tools/cut-voice.py`: cuts one final take into lines.
 
 ## How
 - In `src/claude/`: `npx remotion bundle src/index.ts --out-dir=build`, `pnpm lint`; still `npx remotion still build <Comp> out/x.png --frame=N`; draft `npx remotion render build <Comp> out/x.mp4 --scale=0.5 --codec=h264 --crf=20`.
-- Placeholder voice (from `src/claude/`): `~/tools/kokoro/.venv/bin/python -I ../../tools/voice-over.py ../../tools/lines-02.json public/voice 1.2`.
-- Rough film: `npx remotion render build PotFilm out/film/pot-rough-half.mp4 --scale=0.5 --codec=h264 --crf=20`.
+- Placeholder voice (from `src/claude/`): `~/tools/kokoro/.venv/bin/python -I ../../tools/voice-over.py ../../tools/lines-02.json public/voice 1.1`.
+- Animatic: `npx remotion render build PotAnimatic out/v4/pot-v4-animatic-subscribe-half.mp4 --scale=0.5 --codec=h264 --crf=20` (and `PotAnimaticFollow`).
 
 ## Next
-1. The owner's notes on the turn and the rough film; fix them in `Shots.tsx` / `film.ts`.
-2. After approval: a model sheet of the new props (lake, lamp, pot, glasses, cat), then shots in batches of 3–4.
-3. Open choice: the hidden object of the next parable in the climb (only once the next parable is decided).
+1. The owner's notes on the animatic (length: 23.3 s, the first line 4.0 s).
+2. Then a model sheet of the new props (lake, lamp, pot, glasses, table and napkin, notice, cat) from the s4d cast, cleaned before any shot; then shots in batches of 3–4.
+3. Open: the hidden object of the next parable in the climb, once the next parable is chosen.
 
 ## Traps
 - Codex copies every wrong detail of a sheet: clean it first. Two takes of a detail, then change the approach.
