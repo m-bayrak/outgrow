@@ -288,7 +288,7 @@ const Glasses: React.FC<{ t: number }> = ({ t }) => {
 // SHOT 11: the king rises (s11-before), and on "too far" a hard swap to the shout with a jolt; the lanterns
 // swing from the shout and the spoon trembles with rage. Lanterns and spoon are cut out of s11 (prep-pot-b1.py).
 const SHOUT = 0.5;
-const LAKE = 1.2; // the insert: the king in the father's icy lake, his own logic turned on him (0.6 s)
+const LAKE = 1.15; // the insert: the king in the father's icy lake, his own logic turned on him (0.65 s)
 const HAS_BEFORE = true;
 const Swing: React.FC<{ src: string; px: number; py: number; deg: number }> = ({ src, px, py, deg }) => (
   <div style={{ position: "absolute", inset: 0, transform: `rotate(${deg}deg)`, transformOrigin: `${px}px ${py}px` }}>
