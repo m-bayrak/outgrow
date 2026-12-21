@@ -186,9 +186,52 @@ const Seal: React.FC<{ t: number }> = ({ t }) => {
     </div>
   );
 };
+// the warmth: the flame flickers, the glow breathes, ripples of heat drift from the glass to the cat's paws
+const GLASS: [number, number] = [667, 928];
+const PAWS: [number, number] = [608, 1003];
+const Warmth: React.FC<{ t: number }> = ({ t }) => {
+  const fl = 1 + 0.12 * Math.sin(t * 19) + 0.07 * Math.sin(t * 31 + 1);
+  const breathe = 0.5 + 0.5 * Math.sin(t * 6);
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+      <defs>
+        <radialGradient id="warm">
+          <stop offset="0%" stopColor="#ffd27a" stopOpacity={0.55} />
+          <stop offset="100%" stopColor="#ffd27a" stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      <circle cx={GLASS[0]} cy={GLASS[1]} r={95 + 14 * breathe} fill="url(#warm)" />
+      <path
+        d={`M ${GLASS[0] - 11} ${GLASS[1] + 16} Q ${GLASS[0] - 13} ${GLASS[1] - 2} ${GLASS[0] + 2 * Math.sin(t * 11)} ${GLASS[1] - 26 * fl} Q ${GLASS[0] + 13} ${GLASS[1] - 2} ${GLASS[0] + 11} ${GLASS[1] + 16} Z`}
+        fill="#ffb02e"
+        opacity={0.85}
+      />
+      {Array.from({ length: 4 }, (_, i) => {
+        const p = (t * 0.9 + i / 4) % 1; // each ripple drifts from the glass to the paws
+        const x = lerp(GLASS[0] - 30, PAWS[0] + 10, p);
+        const y = lerp(GLASS[1] + 6, PAWS[1] - 14, p);
+        const a = Math.sin(Math.PI * p);
+        return (
+          <path
+            key={i}
+            d={`M ${x} ${y - 16} q -6 5 0 10 q 6 5 0 10 q -6 5 0 10`}
+            fill="none"
+            stroke="#ffd27a"
+            strokeWidth={2.6}
+            strokeLinecap="round"
+            opacity={0.8 * a}
+          />
+        );
+      })}
+    </svg>
+  );
+};
 const Lamp: React.FC<{ t: number }> = ({ t }) => (
   <>
-    <Framed src="s5.png" s={1 + 0.7 * ease(span(t, 0, 1.8))} ox={660} oy={930} />
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${1.16 * (1 + 0.7 * ease(span(t, 0, 1.8)))})`, transformOrigin: "660px 930px" }}>
+      <Plate src="s5.png" />
+      <Warmth t={t} />
+    </div>
     <Seal t={t - 1.5} />
   </>
 );
