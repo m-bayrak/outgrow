@@ -59,21 +59,21 @@ const WPTS = 36;
 const wave = (x: number, i: number, t: number) => 6 * Math.sin(x * 0.017 + i * 1.3 + t * 3) + 3 * Math.sin(x * 0.05 - t * 2 + i);
 
 const FlameOutline: React.FC<{ x: number; y: number; s: number; t: number; o: number }> = ({ x, y, s, t, o }) => {
-  const f = (k: number) => 1 + 0.16 * Math.sin(t * (15 + k * 5) + k) + 0.08 * Math.sin(t * (27 + k * 3) + 2 * k);
-  const tongue = (h: number, w: number, k: number) => {
-    const hh = h * f(k);
-    const sw = 7 * Math.sin(t * (9 + k) + k);
-    return `M ${-w} 0 Q ${-w} ${-hh * 0.45} ${sw} ${-hh} Q ${w} ${-hh * 0.45} ${w} 0`;
+  const f = (k: number) => 1 + 0.14 * Math.sin(t * (15 + k * 5) + k) + 0.07 * Math.sin(t * (27 + k * 3) + 2 * k);
+  // a flame: round belly, pointed tip that sways
+  const flame = (h: number, w: number, k: number) => {
+    const H = h * f(k);
+    const sw = 10 * Math.sin(t * (8 + k) + k);
+    return `M ${-0.6 * w} 0 C ${-1.15 * w} ${-0.28 * H}, ${-0.45 * w} ${-0.6 * H}, ${sw} ${-H} C ${0.45 * w} ${-0.6 * H}, ${1.15 * w} ${-0.28 * H}, ${0.6 * w} 0 Z`;
   };
-  const logs = "M -80 8 L 80 -10 M -80 -10 L 80 8";
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} opacity={o}>
-      <ellipse cx={0} cy={4} rx={130} ry={18} fill={K.orange} opacity={0.25} />
-      <path d={tongue(190, 60, 0)} fill={K.orange} fillOpacity={0.35} stroke={K.white} strokeWidth={5 / s} strokeLinecap="round" strokeLinejoin="round" />
-      <path d={tongue(120, 30, 3)} transform="translate(-34 0)" fill="none" stroke={K.white} strokeWidth={3.5 / s} strokeLinecap="round" />
-      <path d={tongue(130, 34, 1)} transform="translate(30 0)" fill="none" stroke={K.white} strokeWidth={3.5 / s} strokeLinecap="round" />
-      <path d={tongue(80, 18, 2)} fill={K.white} fillOpacity={0.85} stroke="none" />
-      <path d={logs} stroke={K.white} strokeWidth={9 / s} strokeLinecap="round" />
+      <ellipse cx={0} cy={6} rx={140} ry={20} fill={K.orange} opacity={0.3} />
+      <path d={flame(120, 34, 3)} transform="translate(-52 4)" fill={K.orange} fillOpacity={0.25} stroke={K.white} strokeWidth={3.5 / s} strokeLinejoin="round" />
+      <path d={flame(110, 32, 4)} transform="translate(54 4)" fill={K.orange} fillOpacity={0.25} stroke={K.white} strokeWidth={3.5 / s} strokeLinejoin="round" />
+      <path d={flame(200, 62, 0)} fill={K.orange} fillOpacity={0.4} stroke={K.white} strokeWidth={5 / s} strokeLinejoin="round" />
+      <path d={flame(90, 26, 2)} fill={K.white} fillOpacity={0.9} />
+      <path d="M -95 14 L 95 -8 M -95 -8 L 95 14" stroke={K.white} strokeWidth={10 / s} strokeLinecap="round" />
     </g>
   );
 };
@@ -136,6 +136,7 @@ export const TurnScene2: React.FC<{ t: number }> = ({ t }) => {
   const soul = lerpP([980, 300], lerpP(e0, e1, lerp(0.4, 1, ride)), dive);
 
   const lineW = lerp(3, 4.5, gather);
+  const drop = 170 * ease(span(t, 0.62, 1.3)); // after the turn the pair sits lower, centred in the frame
   const below = `polygon(0px ${scanY}px, 1080px ${scanY}px, 1080px 1920px, 0px 1920px)`;
   const above = `polygon(0px 0px, 1080px 0px, 1080px ${scanY}px, 0px ${scanY}px)`;
 
@@ -157,6 +158,7 @@ export const TurnScene2: React.FC<{ t: number }> = ({ t }) => {
         </div>
       )}
       <svg width={1080} height={1920} style={{ position: "absolute", clipPath: scan < 1 ? above : undefined }}>
+        <g transform={`translate(0 ${drop})`}>
         {water.map((w, i) => (
           <path key={i} d={poly(w)} fill="none" stroke={K.white} strokeWidth={2.5} opacity={lerp(0.55 - i * 0.025, 0.4, heat)} strokeLinecap="round" />
         ))}
@@ -196,6 +198,7 @@ export const TurnScene2: React.FC<{ t: number }> = ({ t }) => {
           <path d={tick(e1)} stroke={K.white} strokeWidth={6} strokeLinecap="round" />
         </g>
         {t > 0.42 && <Soul x={soul[0]} y={soul[1]} r={lerp(20, 32, span(t, 0.6, 0.9))} o={1 - m} />}
+        </g>
       </svg>
       {/* the scan line itself */}
       {scan < 1 && <div style={{ position: "absolute", left: 0, top: scanY - 3, width: 1080, height: 6, background: K.orange, boxShadow: `0 0 24px ${K.orange}` }} />}
