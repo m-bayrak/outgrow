@@ -2,7 +2,7 @@
 
 ## Now
 - Version `01` "The Pebbles" is published; its results and lessons are in `PUBLISHING.md`.
-- Next film: **The pot above the fire**, version `02`. Script version 4 (`ideas/2026-12-21-pot-script-v4.md`) is agreed; its timing animatic with a one-narrator placeholder voice (`PotAnimatic`, `PotAnimaticFollow`, 23.3 s) waits for the owner. The earthly shots come from generated images, as in 01; only the red turn is coded.
+- Next film: **The pot above the fire**, version `02`. Script version 4 (`ideas/2026-12-21-pot-script-v4.md`) is agreed; its timing animatic with a one-narrator placeholder voice (`PotAnimatic`, `PotAnimaticFollow`, 22.0 s) waits for the owner. The earthly shots come from generated images, as in 01; only the red turn is coded.
 - The owner likes the story. The cast of The Pebbles (king, father, girl) is Claude's proposal; the owner was told the work goes on with it unless they object.
 
 ## Approved
@@ -30,7 +30,7 @@
 - Animatic: `npx remotion render build PotAnimatic out/v4/pot-v4-animatic-subscribe-half.mp4 --scale=0.5 --codec=h264 --crf=20` (and `PotAnimaticFollow`).
 
 ## Next
-1. The owner's notes on the animatic (length: 23.3 s, the first line 4.0 s).
+1. The owner's notes on the animatic (22.0 s; the owner decides on cuts once the real shots exist).
 2. Then a model sheet of the new props (lake, lamp, pot, glasses, table and napkin, notice, cat) from the s4d cast, cleaned before any shot; then shots in batches of 3–4.
 3. Open: the hidden object of the next parable in the climb, once the next parable is chosen.
 

@@ -6,7 +6,7 @@
 export type Cut = "subscribe" | "follow";
 
 export const SHOTS = [
-  { key: "promise", f: 252, pic: "The king on the shore lifts a gold coin; the camera drops to the father alone in the icy lake; the coin grows into the moon", cap: "ONE NIGHT. *ONE COIN.*" },
+  { key: "promise", f: 174, pic: "The king on the shore lifts a gold coin; the camera drops to the father alone in the icy lake; the coin grows into the moon", cap: "ONE NIGHT. *ONE COIN.*" },
   { key: "dawn", f: 60, pic: "The moon crosses the sky; dawn; the father still stands, frost in his beard" },
   { key: "refusal", f: 78, pic: "The king holds out the coin, stops, calmly puts it back" },
   { key: "watched", f: 108, pic: "A dotted line from the father's eyes to a tiny lamp across the lake" },
@@ -32,7 +32,7 @@ export const POT_FRAMES = n;
 
 // `at` in film seconds. c07 / c07f are the call of the two cuts.
 export const LINES: { id: string; at: number; text: string; cut?: Cut }[] = [
-  { id: "c01", at: 0.05, text: "The king promised one gold coin for one night in freezing water." },
+  { id: "c01", at: 0.05, text: "The king promised gold for one night in ice." },
   { id: "c02", at: AT.dawn + 0.1, text: "He did." },
   { id: "c03", at: AT.refusal + 0.1, text: "The king didn't." },
   { id: "c04", at: AT.watched + 0.1, text: "He'd watched a distant lamp." },
