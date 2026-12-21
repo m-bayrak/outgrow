@@ -7,7 +7,7 @@ used_for: []
 
 # The pot above the fire — batch 1, plates and layers
 
-From the picks 1B, 2A, 2B, 3B, 4A (Codex's proposal, Claude agrees): every picture extended to the full canvas, so the floating frame becomes a choice made in code, plus the parts that move as separate states. The moon is drawn in code, so the coin can grow into it wherever it stands. Sent to the same Codex chat as one message, with the repo path written out (shown here as `<repo>`).
+From the picks 1B, 2A, 2B, 3B, 4A (Codex's proposal, Claude agrees): every picture extended to the full canvas, so the floating frame becomes a choice made in code, plus the parts that move as separate states. The king's hand in both shot 3 concepts is wrong (the owner): the back of the hand shows while the coin lies on its palm. It is not drawn again; the plate loses the hand, and the open palm and the closed fist of the clean poses sheet (bottom left) are laid in code. The moon is drawn in code, so the coin can grow into it wherever it stands. Sent to the same Codex chat as one message, with the repo path written out (shown here as `<repo>`).
 
 ## Prompt
 
@@ -24,14 +24,12 @@ SHOT 2, from pot-shot-02-a-night.png and pot-shot-02-b-dawn.png:
 - pot-shot-02-night-plate.png and pot-shot-02-dawn-plate.png: both full bleed, WITHOUT the moon (sky continues where it was). The father, the steps, the column and the ice stay exactly in the same place in both; the two must line up when laid one over the other.
 
 SHOT 3, from pot-shot-03-b-refusal-close.png:
-- pot-shot-03-open.png: full bleed; the king's right hand OPEN, palm up, the coin lying flat in the middle of the palm, held out towards the father's hand; the heavy yellow ring on the RING FINGER, the fourth finger counting from the thumb, plainly visible. Five fingers, the thumb on the correct side.
-- pot-shot-03-closed.png: the same picture with the king's hand closed into a fist over the coin, the coin hidden, the ring on the same finger; his smug smile a little wider.
-- Everything except the king's hand and smile is identical in the two: the king's face, crown, robe, the steps, the father's reaching hand, the water.
+- pot-shot-03-plate.png: full bleed, with the king's right HAND, his forearm and the coin REMOVED completely: his crimson robe and the sky continue where they were. The king's face, crown, smile, robe and left side, the steps, the father's reaching hand and the water stay exactly as they are. Nothing is added in place of the hand: the hand is put back later in code from the poses sheet.
 
 SHOT 4, from pot-shot-04-a-lamp-long.png:
 - pot-shot-04-plate.png: full bleed, unchanged otherwise (the tiny lamp and the cat stay).
 
-Check before you save: no frame, border or white line anywhere; nothing that was inside the frame moved; the coin is flat lemon yellow with the three-pointed crown; the king's ring is on the ring finger in both shot 3 images; the night and dawn plates line up; no text.
+Check before you save: no frame, border or white line anywhere; nothing that was inside the frame moved; the coin is flat lemon yellow with the three-pointed crown; the king's hand and the coin are gone from the shot 3 plate; the night and dawn plates line up; no text.
 
 Save all files in projects/parables/references/images/ and tell me the full paths. Do not overwrite the source images.
 ```

@@ -328,3 +328,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The owner takes the poses sheet as it is; the coin-lift hand is settled in the first batch of shots.
 - Batch 1 request for Codex, shots 1–4 (0–7 s): `prompts/2026-12-21-pot-batch-1-codex.md`.
 - Batch 1 concepts from Codex reviewed (picks 1B, 2A, 2B, 3B, 4A); plates and layers request with full-bleed extensions: `prompts/2026-12-21-pot-batch-1-plates-codex.md` (waits for the owner).
+- Owner: the king's hand is wrong in 3A and 3B. The plates request now removes it from 3B; the poses sheet's open palm and fist are laid in code (BRIEF).
