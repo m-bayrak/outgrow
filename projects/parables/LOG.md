@@ -323,3 +323,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The owner's clean props sheet (ChatGPT) added as the canon: `references/images/pot-props-sheet-clean-b.png`, row in REFERENCES.
 - Cast poses sheet request for Codex: `prompts/2026-12-21-pot-poses-sheet-codex.md`.
 - Review of the poses sheets: sheet 2 as the base; clean-sheet request `prompts/2026-12-21-pot-poses-sheet-clean-codex.md` (heights, glasses down, one finger, ring finger, crowned coin).
+- The owner: in the open palm with the coin the ring sits on the little finger; the clean-sheet request now moves it and checks every king hand.
