@@ -5,7 +5,7 @@ import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame } from 
 import { Floating } from "../pebbles/RulesWink";
 import { AT, LINES } from "./film";
 import { Caption, K, clamp, ease, easeOut, lerp, span } from "./sketch";
-import { TurnScene } from "./Turn";
+import { TurnScene2 } from "./Turn2";
 import { fontFamily } from "../pebbles/draw";
 
 export const B1_FRAMES = Math.round(AT.lamp * 60);
@@ -299,7 +299,7 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
   );
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      {t >= AT.turn && t < AT.dinner ? <TurnScene t={t - AT.turn} /> : framed ? <Floating t={t} scene={scene} /> : scene}
+      {t >= AT.turn && t < AT.dinner ? <TurnScene2 t={t - AT.turn} /> : framed ? <Floating t={t} scene={scene} /> : scene}
       {t < AT.dawn && (
         <>
           <Caption text="ONE NIGHT." y={120} size={104} />
