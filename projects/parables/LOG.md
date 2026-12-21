@@ -327,3 +327,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Clean poses sheet from Codex reviewed (`pot-poses-sheet-clean.png`): heights, ring finger, one finger on the glasses fixed. The coin-lift hand is still wrong after three takes: the promise shot uses the open palm with the coin instead (BRIEF).
 - The owner takes the poses sheet as it is; the coin-lift hand is settled in the first batch of shots.
 - Batch 1 request for Codex, shots 1–4 (0–7 s): `prompts/2026-12-21-pot-batch-1-codex.md`.
+- Batch 1 concepts from Codex reviewed (picks 1B, 2A, 2B, 3B, 4A); plates and layers request with full-bleed extensions: `prompts/2026-12-21-pot-batch-1-plates-codex.md` (waits for the owner).
