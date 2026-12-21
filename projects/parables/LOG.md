@@ -322,3 +322,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Review of the props sheets from Codex (branch codex/pot-props): sheet 1 as the base, fixes listed in `prompts/2026-12-21-pot-props-sheet-clean-codex.md` (waits for the owner).
 - The owner's clean props sheet (ChatGPT) added as the canon: `references/images/pot-props-sheet-clean-b.png`, row in REFERENCES.
 - Cast poses sheet request for Codex: `prompts/2026-12-21-pot-poses-sheet-codex.md`.
+- Review of the poses sheets: sheet 2 as the base; clean-sheet request `prompts/2026-12-21-pot-poses-sheet-clean-codex.md` (heights, glasses down, one finger, ring finger, crowned coin).
