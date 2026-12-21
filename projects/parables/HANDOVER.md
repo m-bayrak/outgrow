@@ -2,7 +2,7 @@
 
 ## Now
 - Version `01` "The Pebbles" is published; its results and lessons are in `PUBLISHING.md`.
-- Next film: **The pot above the fire**, version `02`. The turn (`PotTurn`), placeholder voice and the whole rough film (`PotFilm`, 20.0 s, 13 sketches) are made and wait for the owner's approval as a whole.
+- Next film: **The pot above the fire**, version `02`. The turn (`PotTurn`), placeholder voice and the whole rough film (`PotFilm`, 20.0 s, 13 sketches) were made; the owner keeps only the red-dimension transitions from them (the earthly shots come from generated images, as in 01). The owner is now working on the script text; a voiced call after 400 YEARS is approved (BRIEF, 2026-12-21).
 - The owner likes the story. The cast of The Pebbles (king, father, girl) is Claude's proposal; the owner was told the work goes on with it unless they object.
 
 ## Approved
