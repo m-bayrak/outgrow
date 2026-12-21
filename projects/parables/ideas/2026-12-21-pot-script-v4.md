@@ -27,9 +27,10 @@ status: proposed
 | 17.0–18.0 | The king looks at his spoon, lowers it, takes out the coin; the court freezes halfway through a nod | — | — |
 | 18.0–19.5 | The coin falls into the same wet palm, a clink; it rests long enough to read as paid, then bounces and is in the air when the film loops to the king lifting it | — | — |
 
+**Ending.** No final line: the film ends on the coin and its clink (the owner's choice, 2026-12-21).
+
 **Two cuts.** YouTube and the universal cut as above. Instagram: the voice "Meanwhile, follow." and the notice FOLLOW · A new story every week (the owner's choice, 2026-12-21).
 
 **Open.**
-- The ending without a final line (Codex) or with "The king paid. Justice was served." on the falling coin.
 - "Closer than the lamp." (Codex) is kept in reserve for the punch line.
 - In reserve: the sundial from above, the rice macro, "The lamp had no idea."
