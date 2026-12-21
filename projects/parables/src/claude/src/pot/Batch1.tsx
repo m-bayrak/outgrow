@@ -4,9 +4,13 @@ import React from "react";
 import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { Floating } from "../pebbles/RulesWink";
 import { AT, LINES } from "./film";
-import { Caption, clamp, ease, easeOut, lerp, span } from "./sketch";
+import { Caption, K, clamp, ease, easeOut, lerp, span } from "./sketch";
+import { TurnScene } from "./Turn";
+import { fontFamily } from "../pebbles/draw";
 
 export const B1_FRAMES = Math.round(AT.lamp * 60);
+/** The film so far: batches 1 and 2, 0-13.3 s. */
+export const DRAFT_FRAMES = Math.round(AT.call * 60);
 const pic = (f: string) => staticFile(`pot/${f}`);
 
 const Plate: React.FC<{ src: string; o?: number }> = ({ src, o = 1 }) => (
@@ -144,12 +148,71 @@ const Watched: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
+// Batch 2. Its pictures have their own floating frame drawn in: scaled out of ours by 1.16.
+const Framed: React.FC<{ src: string; s?: number; ox?: number; oy?: number; base?: number }> = ({ src, s = 1, ox = 540, oy = 1080, base = 1.16 }) => (
+  <div style={{ position: "absolute", inset: 0, transform: `scale(${base * s})`, transformOrigin: `${ox}px ${oy}px` }}>
+    <Plate src={src} />
+  </div>
+);
+
+// SHOT 5: the lamp on the far shore; the camera pushes in, a seal stamps on "warm"
+const Seal: React.FC<{ t: number }> = ({ t }) => {
+  if (t < 0) return null;
+  const land = easeOut(span(t, 0, 0.12));
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 80,
+        top: 500,
+        width: 600,
+        padding: "22px 0",
+        border: `9px solid ${K.crimson}`,
+        borderRadius: 14,
+        color: K.crimson,
+        fontFamily,
+        fontWeight: 800,
+        fontSize: 64,
+        lineHeight: 1.05,
+        textAlign: "center",
+        transform: `rotate(-8deg) scale(${lerp(1.7, 1, land)})`,
+        opacity: land,
+        background: "rgba(246,234,210,0.9)",
+      }}
+    >
+      CHARGE:
+      <br />
+      BEING WARM
+    </div>
+  );
+};
+const Lamp: React.FC<{ t: number }> = ({ t }) => (
+  <>
+    <Framed src="s5.png" s={1 + 0.7 * ease(span(t, 0, 1.8))} ox={660} oy={930} />
+    <Seal t={t - 1.5} />
+  </>
+);
+
+// SHOT 6: the court nods; a short push on the girl
+const Nod: React.FC<{ t: number }> = ({ t }) => <Framed src="s6.png" s={1 + 0.06 * span(t, 0, 0.6)} ox={340} oy={900} />;
+
+// SHOT 8: the empty plate, then the pot far above the tiny fire
+const Dinner: React.FC<{ t: number }> = ({ t }) =>
+  t < 1.2 ? (
+    <Framed src="s8a.png" s={1 + 0.05 * span(t, 0, 1.2)} ox={660} oy={1300} />
+  ) : (
+    <Framed src="s8b.png" base={1.1} s={1 + 0.03 * span(t, 1.2, 2.3)} ox={540} oy={1140} />
+  );
+
 const Shots: React.FC<{ f: number }> = ({ f }) => {
   const t = f / 60;
   if (t < AT.dawn) return <PromiseShot t={t} />;
   if (t < AT.refusal) return <Dawn t={t - AT.dawn} />;
   if (t < AT.watched) return <Refusal t={t - AT.refusal} />;
-  return <Watched t={t - AT.watched} />;
+  if (t < AT.lamp) return <Watched t={t - AT.watched} />;
+  if (t < AT.nod) return <Lamp t={t - AT.lamp} />;
+  if (t < AT.turn) return <Nod t={t - AT.nod} />;
+  return <Dinner t={t - AT.dinner} />;
 };
 
 export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
@@ -158,19 +221,25 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
   const scene = (
     <AbsoluteFill style={{ background: "#0b2a2e" }}>
       <Shots f={f} />
-      <Snow t={t} />
+      {t < AT.nod && <Snow t={t} />}
     </AbsoluteFill>
   );
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      {framed ? <Floating t={t} scene={scene} /> : scene}
+      {t >= AT.turn && t < AT.dinner ? <TurnScene t={t - AT.turn} /> : framed ? <Floating t={t} scene={scene} /> : scene}
       {t < AT.dawn && (
         <>
           <Caption text="ONE NIGHT." y={120} size={104} />
           <Caption text="*ONE COIN.*" y={228} size={104} />
         </>
       )}
-      {LINES.filter((l) => l.at < AT.lamp).map((l) => (
+      {t >= AT.dinner + 1.5 && (
+        <>
+          <Caption text="COOKING TIME:" y={120} size={104} />
+          <Caption text="*400 YEARS*" y={228} size={104} />
+        </>
+      )}
+      {LINES.filter((l) => l.at < AT.call && !l.cut).map((l) => (
         <Sequence key={l.id} from={Math.round(l.at * 60)} layout="none">
           <Audio src={staticFile(`voice/${l.id}.wav`)} />
         </Sequence>
