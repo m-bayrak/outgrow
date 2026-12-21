@@ -4,9 +4,8 @@ import React from "react";
 import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { Floating } from "../pebbles/RulesWink";
 import { AT, LINES } from "./film";
-import { Caption, K, clamp, ease, easeOut, lerp, span } from "./sketch";
+import { Caption, clamp, ease, easeOut, lerp, span } from "./sketch";
 import { TurnScene2 } from "./Turn2";
-import { fontFamily } from "../pebbles/draw";
 
 export const B1_FRAMES = Math.round(AT.lamp * 60);
 /** The film so far: batches 1 and 2, 0-13.3 s. */
@@ -155,37 +154,7 @@ const Framed: React.FC<{ src: string; s?: number; ox?: number; oy?: number; base
   </div>
 );
 
-// SHOT 5: the lamp on the far shore; the camera pushes in, a seal stamps on "warm"
-const Seal: React.FC<{ t: number }> = ({ t }) => {
-  if (t < 0) return null;
-  const land = easeOut(span(t, 0, 0.12));
-  return (
-    <div
-      style={{
-        position: "absolute",
-        left: 80,
-        top: 500,
-        width: 600,
-        padding: "22px 0",
-        border: `9px solid ${K.crimson}`,
-        borderRadius: 14,
-        color: K.crimson,
-        fontFamily,
-        fontWeight: 800,
-        fontSize: 64,
-        lineHeight: 1.05,
-        textAlign: "center",
-        transform: `rotate(-8deg) scale(${lerp(1.7, 1, land)})`,
-        opacity: land,
-        background: "rgba(246,234,210,0.9)",
-      }}
-    >
-      CHARGE:
-      <br />
-      BEING WARM
-    </div>
-  );
-};
+// SHOT 5: the lamp on the far shore; the camera pushes in; the caption CHARGE: BEING WARM lands on "warm"
 // the warmth: the flame flickers, the glow breathes, ripples of heat drift from the glass to the cat's paws
 const GLASS: [number, number] = [667, 928];
 const PAWS: [number, number] = [608, 1003];
@@ -232,7 +201,6 @@ const Lamp: React.FC<{ t: number }> = ({ t }) => (
       <Plate src="s5.png" />
       <Warmth t={t} />
     </div>
-    <Seal t={t - 1.5} />
   </>
 );
 
@@ -347,6 +315,12 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
         <>
           <Caption text="ONE NIGHT." y={120} size={104} />
           <Caption text="*ONE COIN.*" y={228} size={104} />
+        </>
+      )}
+      {t >= AT.lamp + 1.5 && t < AT.nod && (
+        <>
+          <Caption text="CHARGE:" y={120} size={104} />
+          <Caption text="*BEING WARM*" y={228} size={104} />
         </>
       )}
       {t >= AT.dinner + 1.5 && (

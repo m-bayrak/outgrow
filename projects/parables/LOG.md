@@ -350,3 +350,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The turn in motion: a fuller flame (belly, pointed swaying tip, side tongues, logs); after the turn the pot and the fire drop 170 px to sit centred. Draft `PotDraft` 0–13.3 s re-rendered.
 - Shot 5 warmth (owner): the lamp's flame flickers, its glow breathes, ripples of heat drift from the glass to the cat's paws.
 - Owner's notes on 0–13.3 s done. Batch 3 request (shots 9–12, full bleed, one image each; 9 and 12 as edits of the 8B room): `prompts/2026-12-21-pot-batch-3-codex.md`.
+- Shot 5: the stamp replaced by the standard caption above the picture, CHARGE: / BEING WARM (owner).
