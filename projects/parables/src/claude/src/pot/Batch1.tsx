@@ -107,30 +107,14 @@ const Dawn: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-// SHOT 3: the king holds the coin out over the father's empty hand, then calmly takes it back
-const PALM = { w: 259 * 2.1, h: 170 * 2.1 };
+// SHOT 3: the king holds the coin out over the father's empty hand, then takes it back (two drawn states)
 const Refusal: React.FC<{ t: number }> = ({ t }) => {
-  const out = easeOut(span(t, 0, 0.3));
-  const back = ease(span(t, 0.72, 1.12));
-  const tx = lerp(70, 0, out) + 90 * back;
-  const ty = lerp(-90, 0, out) - 120 * back;
-  const s = lerp(0.9, 1, out) - 0.14 * back;
+  const swap = t >= 0.72 ? 1 : 0; // a hard swap: a crossfade shows two arms
+  const jolt = Math.exp(-Math.max(0, t - 0.72) * 14) * (t > 0.72 ? 1 : 0);
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `scale(${1.02 + 0.03 * span(t, 0, 1.3)})`, transformOrigin: "540px 1250px" }}>
-      <Plate src="s3.png" />
-      <Img
-        src={pic("palm.png")}
-        style={{
-          position: "absolute",
-          left: 60,
-          top: 930,
-          width: PALM.w,
-          height: PALM.h,
-          transformOrigin: "85% 95%",
-          transform: `translate(${tx}px, ${ty}px) rotate(${26 - 6 * back}deg) scale(${s})`,
-          opacity: 1 - span(t, 1.05, 1.2),
-        }}
-      />
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${1.02 + 0.04 * span(t, 0, 1.3) + 0.015 * jolt})`, transformOrigin: "540px 1250px" }}>
+      <Plate src="s3-offer.png" />
+      <Plate src="s3-back.png" o={swap} />
     </div>
   );
 };
