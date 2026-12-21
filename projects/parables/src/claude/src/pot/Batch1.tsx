@@ -196,10 +196,34 @@ const Lamp: React.FC<{ t: number }> = ({ t }) => (
 // SHOT 6: the court nods; a short push on the girl
 const Nod: React.FC<{ t: number }> = ({ t }) => <Framed src="s6.png" s={1 + 0.06 * span(t, 0, 0.6)} ox={340} oy={900} />;
 
+// SHOT 8A: the lid still closed, the king eager; at 0.5 s it flies up: an empty plate, a glint runs across it
+const PLATE = { x: 500, y: 1352, w: 260, h: 44 };
+const Lid: React.FC<{ t: number }> = ({ t }) => {
+  const open = t >= 0.5;
+  const u = t - 0.5;
+  const jolt = open ? 0.02 * Math.exp(-u * 12) : 0;
+  const glint = span(u, 0.1, 0.5);
+  const push = open ? 1.02 + 0.07 * easeOut(span(u, 0, 0.7)) : 1 + 0.02 * span(t, 0, 0.5);
+  return (
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${1.16 * (push + jolt)})`, transformOrigin: `${PLATE.x}px ${PLATE.y - 120}px` }}>
+      <Plate src={open ? "s8a.png" : "s8a-before.png"} />
+      {open && (
+        // a sparkle pops on the rim of the empty plate ("ding")
+        <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+          <g transform={`translate(${PLATE.x + 95} ${PLATE.y - 14}) scale(${Math.sin(Math.PI * glint) * 1.7}) rotate(${glint * 40})`}>
+            <circle r={26} fill="#fff6d8" opacity={0.35} />
+            <path d="M0 -46 L9 -9 L46 0 L9 9 L0 46 L-9 9 L-46 0 L-9 -9 Z" fill="#fffaf0" />
+          </g>
+        </svg>
+      )}
+    </div>
+  );
+};
+
 // SHOT 8: the empty plate, then the pot far above the tiny fire
 const Dinner: React.FC<{ t: number }> = ({ t }) =>
   t < 1.2 ? (
-    <Framed src="s8a.png" s={1 + 0.05 * span(t, 0, 1.2)} ox={660} oy={1300} />
+    <Lid t={t} />
   ) : (
     // full bleed; lifted 100 px so the fire clears our frame's bottom, the floor continued below
     <div style={{ position: "absolute", inset: 0, transform: `scale(${1 + 0.03 * span(t, 1.2, 2.3)})`, transformOrigin: "540px 1100px" }}>
