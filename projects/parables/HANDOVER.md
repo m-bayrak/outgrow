@@ -30,9 +30,9 @@
 - Animatic: `npx remotion render build PotAnimatic out/v4/pot-v4-animatic-subscribe-half.mp4 --scale=0.5 --codec=h264 --crf=20` (and `PotAnimaticFollow`).
 
 ## Next
-1. The owner's notes on the animatic (22.0 s; the owner decides on cuts once the real shots exist).
-2. Then a model sheet of the new props (lake, lamp, pot, glasses, table and napkin, notice, cat) from the s4d cast, cleaned before any shot; then shots in batches of 3–4.
-3. Open: the hidden object of the next parable in the climb, once the next parable is chosen.
+1. Shots in batches of 3–4 from the canon sheets (`pot-props-sheet-clean-b.png`, `pot-poses-sheet-clean.png`, cast `s4d`), first batch 0–7 s (promise, moon and dawn, refusal, the watched lamp): the zone where viewers leave.
+2. The king's coin-lift hand: open palm or regenerated in the shot request (BRIEF 2026-12-21).
+3. Open: the hidden object of the next parable in the climb.
 
 ## Traps
 - Codex copies every wrong detail of a sheet: clean it first. Two takes of a detail, then change the approach.
