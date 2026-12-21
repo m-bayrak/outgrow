@@ -314,3 +314,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The owner chose the call after 400 YEARS ("Meanwhile, subscribe." / "Meanwhile, follow."), two renders by platform: BRIEF decision and a row in the shot plan. The owner works on the script text next.
 - Request for Codex to review the script of version 02 (clarity, ambiguity, ideas): `prompts/2026-12-21-pot-script-review-codex.md`.
 - Script version 4 after two Codex reviews (promise first, "He did. The king didn't.", the coin becomes the moon, the father watched the lamp, dinner, the call, no final line): `ideas/2026-12-21-pot-script-v4.md`. Call: voice "Subscribe while you wait." in both cuts; notice SUBSCRIBE / FOLLOW · A new story every week.
+- The call is voiced "Meanwhile, subscribe." (Instagram: "Meanwhile, follow.").
