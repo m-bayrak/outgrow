@@ -352,3 +352,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner's notes on 0–13.3 s done. Batch 3 request (shots 9–12, full bleed, one image each; 9 and 12 as edits of the 8B room): `prompts/2026-12-21-pot-batch-3-codex.md`.
 - Shot 5: the stamp replaced by the standard caption above the picture, CHARGE: / BEING WARM (owner).
 - Shot 5: the caption from the shot's first frame (owner).
+- Batch 3 in (shots 9–12, 13.3–19.8 s): `references/images/pot-shot-09-call.png`, `-10-glasses`, `-11-too-far`, `-12-punch` (Codex, full bleed, 941×1672, hands checked). The 8B room is reused for 9 and 12 (same fire and sparks); SUBSCRIBE / A NEW STORY EVERY WEEK and OH. DISTANCE / MATTERS? as captions above the picture; a glint on the glasses; a shake on the king's shout. Draft `PotDraft` now 0–19.8 s.

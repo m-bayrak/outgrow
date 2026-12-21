@@ -8,8 +8,8 @@ import { Caption, clamp, ease, easeOut, lerp, span } from "./sketch";
 import { TurnScene2 } from "./Turn2";
 
 export const B1_FRAMES = Math.round(AT.lamp * 60);
-/** The film so far: batches 1 and 2, 0-13.3 s. */
-export const DRAFT_FRAMES = Math.round(AT.call * 60);
+/** The film so far: batches 1-3, 0-19.8 s. */
+export const DRAFT_FRAMES = Math.round(AT.spoon * 60);
 const pic = (f: string) => staticFile(`pot/${f}`);
 
 const Plate: React.FC<{ src: string; o?: number }> = ({ src, o = 1 }) => (
@@ -237,24 +237,70 @@ const Sparks: React.FC<{ t: number }> = ({ t }) => (
     })}
   </g>
 );
-const Rope: React.FC<{ u: number }> = ({ u }) => {
+const Room: React.FC<{ u: number; src?: string; at?: number; children?: React.ReactNode }> = ({ u, src = "s8b.png", at = AT.dinner + 1.2, children }) => {
   // the shot is short: the whole distance at once, no camera move but a slight push
   const sc = 1 + 0.03 * span(u, 0, 1.1);
   const fy = 1100;
-  const t = AT.dinner + 1.2 + u;
+  const t = at + u;
   return (
     <div style={{ position: "absolute", inset: 0, transform: `scale(${sc})`, transformOrigin: `540px ${fy}px` }}>
       <div style={{ position: "absolute", left: -200, top: 1730, width: 1480, height: 1400, background: "#eab16e" }} />
       <div style={{ position: "absolute", inset: 0, transform: "translateY(-100px)" }}>
-        <Plate src="s8b.png" />
+        <Plate src={src} />
         <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
           <Sparks t={t} />
           <Flames t={t} />
         </svg>
+        {children}
       </div>
     </div>
   );
 };
+
+// Batch 3, full bleed. SHOT 9: the call; "SUBSCRIBE" written on the notice, the cat asleep by the fire
+const Call: React.FC<{ t: number }> = ({ t }) => (
+  <Room u={t} src="s9.png" at={AT.call}>
+    <div style={{ position: "absolute", left: 128, top: 960, width: 124, textAlign: "center", fontFamily: "serif", fontWeight: 700, fontSize: 19, lineHeight: 1.25, color: "#5a1a14", opacity: span(t, 0.15, 0.4) }}>
+      ROYAL
+      <br />
+      NOTICE
+      <br />
+      <span style={{ fontSize: 15 }}>subscribe</span>
+    </div>
+  </Room>
+);
+
+// SHOT 10: the glasses go on the pot; a glint runs across the lenses when they are on
+const Glasses: React.FC<{ t: number }> = ({ t }) => {
+  const g = span(t, 0.45, 0.8);
+  return (
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${1 + 0.05 * ease(span(t, 0, 1))})`, transformOrigin: "650px 600px" }}>
+      <Plate src="s10.png" />
+      <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+        <g transform={`translate(${lerp(700, 830, g)} 560) scale(${Math.sin(Math.PI * g) * 1.4})`}>
+          <path d="M0 -30 L6 -6 L30 0 L6 6 L0 30 L-6 6 L-30 0 L-6 -6 Z" fill="#fffaf0" />
+        </g>
+      </svg>
+    </div>
+  );
+};
+
+// SHOT 11: the king shouts; a shake on "far", a push towards the spoon
+const TooFar: React.FC<{ t: number }> = ({ t }) => {
+  const shake = Math.exp(-Math.max(0, t - 0.15) * 6) * (t > 0.15 ? 1 : 0);
+  const dx = 9 * shake * Math.sin(t * 70);
+  const dy = 6 * shake * Math.cos(t * 83);
+  return (
+    <div style={{ position: "absolute", inset: 0, transform: `translate(${dx}px, ${dy}px) scale(${1.03 + 0.06 * ease(span(t, 0, 1.8))})`, transformOrigin: "700px 640px" }}>
+      <Plate src="s11.png" />
+    </div>
+  );
+};
+
+// SHOT 12: the punch line in the gap between the pot and the fire
+const Punch: React.FC<{ t: number }> = ({ t }) => (
+  <Room u={t} src="s12.png" at={AT.punch} />
+);
 
 // SHOT 8A: the lid still closed, the king eager; at 0.5 s it flies up: an empty plate, a glint runs across it
 const PLATE = { x: 500, y: 1352, w: 260, h: 44 };
@@ -285,7 +331,7 @@ const Dinner: React.FC<{ t: number }> = ({ t }) =>
   t < 1.2 ? (
     <Lid t={t} />
   ) : (
-    <Rope u={t - 1.2} />
+    <Room u={t - 1.2} />
   );
 
 const Shots: React.FC<{ f: number }> = ({ f }) => {
@@ -296,7 +342,11 @@ const Shots: React.FC<{ f: number }> = ({ f }) => {
   if (t < AT.lamp) return <Watched t={t - AT.watched} />;
   if (t < AT.nod) return <Lamp t={t - AT.lamp} />;
   if (t < AT.turn) return <Nod t={t - AT.nod} />;
-  return <Dinner t={t - AT.dinner} />;
+  if (t < AT.call) return <Dinner t={t - AT.dinner} />;
+  if (t < AT.glasses) return <Call t={t - AT.call} />;
+  if (t < AT.tooFar) return <Glasses t={t - AT.glasses} />;
+  if (t < AT.punch) return <TooFar t={t - AT.tooFar} />;
+  return <Punch t={t - AT.punch} />;
 };
 
 export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
@@ -323,13 +373,25 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
           <Caption text="*BEING WARM*" y={228} size={104} />
         </>
       )}
-      {t >= AT.dinner + 1.5 && (
+      {t >= AT.call && t < AT.glasses && (
+        <>
+          <Caption text="SUBSCRIBE" y={120} size={104} />
+          <Caption text="*A NEW STORY EVERY WEEK*" y={240} size={58} />
+        </>
+      )}
+      {t >= AT.punch + 0.1 && t < AT.spoon && (
+        <>
+          <Caption text="OH. DISTANCE" y={120} size={104} />
+          <Caption text="*MATTERS?*" y={228} size={104} />
+        </>
+      )}
+      {t >= AT.dinner + 1.5 && t < AT.call && (
         <>
           <Caption text="COOKING TIME:" y={120} size={104} />
           <Caption text="*400 YEARS*" y={228} size={104} />
         </>
       )}
-      {LINES.filter((l) => l.at < AT.call && !l.cut).map((l) => (
+      {LINES.filter((l) => l.at < AT.spoon && l.cut !== "follow").map((l) => (
         <Sequence key={l.id} from={Math.round(l.at * 60)} layout="none">
           <Audio src={staticFile(`voice/${l.id}.wav`)} />
         </Sequence>
