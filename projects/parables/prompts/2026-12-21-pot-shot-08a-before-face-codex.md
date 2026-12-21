@@ -18,3 +18,15 @@ His face must match the king in projects/parables/references/images/pot-shot-08a
 
 No text. Save as projects/parables/references/images/pot-shot-08a-dinner-before-2.png and tell me the full path. Do not overwrite the original.
 ```
+
+## The napkin
+
+The face came out on model (`pot-shot-08a-dinner-before-2.png`), but the owner found the napkin's geometry broken: it starts beside the chin instead of under it, its top edge is cut, and the neck ends in a square cut. Sent to Codex as one message:
+
+```text
+Edit one image of "The pot above the fire" in the repo <repo>: projects/parables/references/images/pot-shot-08a-dinner-before-2.png. Fix ONLY the king's napkin and neck; everything else stays exactly as it is (his face, crown, spoon and hand, body, the girl, the closed lid, the table, the room, the frame).
+
+The napkin must be drawn exactly like the one in projects/parables/references/images/pot-shot-08a-dinner.png: a big cream napkin tucked in under his CHIN, centred under his face, its two folded points hanging down over his chest, the folds clean and symmetrical. The face sits directly on the napkin: no square cut neck, no gap, nothing of the napkin beside the chin.
+
+No text. Save as projects/parables/references/images/pot-shot-08a-dinner-before-3.png and tell me the full path. Do not overwrite the original.
+```
