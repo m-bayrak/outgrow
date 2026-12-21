@@ -339,3 +339,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner approved batch 1 (0–7.0 s) as it stands. Batch 2 request, one image per shot (5 lamp, 6 nod, 8A dinner, 8B rope; 7 the turn in code): `prompts/2026-12-21-pot-batch-2-codex.md`.
 - Batch 2 from Codex reviewed: 6 (nod), 8A (dinner), 8B (rope) taken; shot 5 put the lamp on the palace shore, retake asked (same prompt file).
 - Batch 2 in motion: composition `PotDraft` (0–13.3 s, framed) adds the lamp on the far shore (`pot-shot-05-lamp-2.png`, push-in, the seal CHARGE: BEING WARM), the nod, the coded turn, the dinner and the pot above the tiny fire with COOKING TIME: 400 YEARS. Batch 2 pictures have their own frame drawn in, scaled out of ours (1.16, the rope 1.1).
+- Shot 8B remade full bleed by Codex (`pot-shot-08b-rope-2.png`, 941 x 1672, scaled up in the prep); lifted 100 px in code with the floor continued, so the fire clears our frame.

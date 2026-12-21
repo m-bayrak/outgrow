@@ -4,7 +4,7 @@
 
 s1.png, night.png, s3.png, s4.png  the full-bleed plates, as they are
 s3-offer.png, s3-back.png  shot 3 with the king's arm drawn in: the coin offered, then taken back
-s5, s6, s8a, s8b.png  batch 2 (lamp, nod, dinner, rope): their own frames drawn in, scaled out of ours in code
+s5, s6, s8a.png  batch 2 (lamp, nod, dinner): their own frames drawn in, scaled out of ours in code; s8b.png the rope, full bleed
 s1b.png    the father looking up (shot 1b); it has its own frame drawn in, scaled out of ours in code
 canopy.png the night canopy, to lay over the moon
 dawn.png   the dawn plate; its blurred canopy top (above the night plate's canopy) painted with its own sky
@@ -32,7 +32,7 @@ def opened(p):
 load = lambda p: np.asarray(opened(p)).astype(float)
 save = lambda a, p: Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(D + p)
 
-for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08b-rope.png", "s8b.png")]:
+for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08b-rope-2.png", "s8b.png")]:
     opened(src).save(D + dst)
 
 # dawn: its canopy top is a blurred smear. Put the night plate's crisp canopy over it (the two line up),

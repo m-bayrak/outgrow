@@ -201,7 +201,13 @@ const Dinner: React.FC<{ t: number }> = ({ t }) =>
   t < 1.2 ? (
     <Framed src="s8a.png" s={1 + 0.05 * span(t, 0, 1.2)} ox={660} oy={1300} />
   ) : (
-    <Framed src="s8b.png" base={1.1} s={1 + 0.03 * span(t, 1.2, 2.3)} ox={540} oy={1140} />
+    // full bleed; lifted 100 px so the fire clears our frame's bottom, the floor continued below
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${1 + 0.03 * span(t, 1.2, 2.3)})`, transformOrigin: "540px 1100px" }}>
+      <div style={{ position: "absolute", left: 0, top: 1730, width: 1080, height: 400, background: "#eab16e" }} />
+      <div style={{ position: "absolute", inset: 0, transform: "translateY(-100px)" }}>
+        <Plate src="s8b.png" />
+      </div>
+    </div>
   );
 
 const Shots: React.FC<{ f: number }> = ({ f }) => {
