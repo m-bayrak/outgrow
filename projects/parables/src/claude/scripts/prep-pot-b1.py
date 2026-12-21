@@ -21,11 +21,19 @@ from scipy import ndimage as nd
 
 R, D = "../../references/images/", "public/pot/"
 os.makedirs(D, exist_ok=True)
-load = lambda p: np.asarray(Image.open(R + p).convert("RGB")).astype(float)
+def opened(p):
+    """a picture at 1080 x 1920: cheaper generations come at 941 x 1672 and are scaled up (Lanczos, 1.15x)"""
+    im = Image.open(R + p).convert("RGB")
+    if abs(im.size[0] / im.size[1] - 9 / 16) < 0.01 and im.size != (1080, 1920):
+        im = im.resize((1080, 1920), Image.LANCZOS)
+    return im
+
+
+load = lambda p: np.asarray(opened(p)).astype(float)
 save = lambda a, p: Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(D + p)
 
 for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08b-rope.png", "s8b.png")]:
-    Image.open(R + src).convert("RGB").save(D + dst)
+    opened(src).save(D + dst)
 
 # dawn: its canopy top is a blurred smear. Put the night plate's crisp canopy over it (the two line up),
 # and above the canopy take each row's colour from the clean sky on the right
