@@ -320,3 +320,5 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - First line shortened to "The king promised gold for one night in ice." (owner); the animatic is 22.0 s, the turn at 9.4 s. Further cuts wait for the real shots.
 - Props sheet request for Codex (lamp, frozen lamp, pot, pot in glasses, tiny fire, dinner table, coin, spoon, glasses, napkin, notice, seal, cat): `prompts/2026-12-21-pot-props-sheet-codex.md`. The cast poses come in a second sheet.
 - Review of the props sheets from Codex (branch codex/pot-props): sheet 1 as the base, fixes listed in `prompts/2026-12-21-pot-props-sheet-clean-codex.md` (waits for the owner).
+- The owner's clean props sheet (ChatGPT) added as the canon: `references/images/pot-props-sheet-clean-b.png`, row in REFERENCES.
+- Cast poses sheet request for Codex: `prompts/2026-12-21-pot-poses-sheet-codex.md`.
