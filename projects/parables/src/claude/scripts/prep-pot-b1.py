@@ -1,0 +1,77 @@
+"""Layers for batch 1 of "The pot above the fire" (shots 1-4) into public/pot (git-ignored). Run from src/claude:
+
+  uv run -q --with pillow --with numpy --with scipy python scripts/prep-pot-b1.py
+
+s1.png, night.png, s3.png, s4.png  the full-bleed plates, as they are
+canopy.png the night canopy, to lay over the moon
+dawn.png   the dawn plate; its blurred canopy top (above the night plate's canopy) painted with its own sky
+coin.png   the coin, keyed off its green ground
+palm.png, fist.png  the king's open right palm with the coin and his fist, keyed off the clean poses sheet
+"""
+
+import os
+
+import numpy as np
+from PIL import Image
+from scipy import ndimage as nd
+
+R, D = "../../references/images/", "public/pot/"
+os.makedirs(D, exist_ok=True)
+load = lambda p: np.asarray(Image.open(R + p).convert("RGB")).astype(float)
+save = lambda a, p: Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(D + p)
+
+for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png")]:
+    Image.open(R + src).convert("RGB").save(D + dst)
+
+# dawn: its canopy top is a blurred smear. Put the night plate's crisp canopy over it (the two line up),
+# and above the canopy take each row's colour from the clean sky on the right
+night = load("pot-shot-02-night-plate.png")
+dawn = load("pot-shot-02-dawn-plate.png")
+H, W = dawn.shape[:2]
+Y, X = np.mgrid[0:H, 0:W]
+zone = (X < 760) & (Y < 760)
+cano = zone & (night[..., 0] > night[..., 1] + 60) & (night[..., 0] > 110)
+cano = nd.binary_closing(cano, iterations=2)
+top = np.where(cano.any(1))[0].min()
+sky = np.repeat(dawn[:, 900:1060].mean(1, keepdims=True), W, 1)
+out = dawn.copy()
+above = zone & ~cano & (Y < np.where(cano.any(0), np.argmax(cano, 0), 0)[None, :].repeat(H, 0))
+above |= (X < 760) & (Y < top)
+f = (np.clip((760 - X) / 120, 0, 1) * above)[..., None]
+out = out * (1 - f) + sky * f
+out[cano] = night[cano]
+a = nd.gaussian_filter(cano.astype(float), 1)[..., None]
+out = out * (1 - a) + night * a * cano[..., None] + out * a * (~cano)[..., None]
+save(out, "dawn.png")
+# the night canopy alone, laid over the moon
+save(np.dstack([night, nd.gaussian_filter(cano.astype(float), 0.7) * 255]), "canopy.png")
+print("canopy top", top)
+
+
+def keyed(a, bg, lo, hi):
+    """alpha from the distance to the ground colour, one object kept, cropped to it"""
+    d = np.sqrt(((a - bg) ** 2).sum(-1))
+    al = np.clip((d - lo) / (hi - lo), 0, 1)
+    lab, n = nd.label(al > 0.5)
+    big = np.argmax(nd.sum(al > 0.5, lab, range(1, n + 1))) + 1
+    keep = nd.binary_fill_holes(nd.binary_dilation(lab == big, iterations=3))
+    al = np.maximum(al * keep, nd.binary_erosion(keep, iterations=4))
+    ys, xs = np.where(al > 0.02)
+    y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+    rgba = np.dstack([a, al * 255])[y0:y1, x0:x1]
+    return rgba, (int(x0), int(y0), int(x1), int(y1))
+
+
+coin = load("pot-shot-01-coin.png")
+c, box = keyed(coin, np.array([0, 255, 0.0]), 90, 160)
+# despill: no green fringe
+c[..., 1] = np.minimum(c[..., 1], (c[..., 0] + c[..., 2]) / 2 + 60)
+save(c, "coin.png")
+print("coin", box)
+
+sheet = load("pot-poses-sheet-clean.png")
+bg = sheet[20:60, 20:60].reshape(-1, 3).mean(0)
+for name, (x0, y0, x1, y1) in {"palm": (0, 585, 275, 775), "fist": (15, 785, 225, 990)}.items():
+    h, b = keyed(sheet[y0:y1, x0:x1], bg, 14, 34)
+    save(h, name + ".png")
+    print(name, h.shape[1], h.shape[0], b)

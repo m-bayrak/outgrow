@@ -1,0 +1,181 @@
+// "The pot above the fire", batch 1: shots 1-4 (0-7.0 s) built from the generated plates (public/pot, made by
+// scripts/prep-pot-b1.py). Two looks from the same plates: full bleed, and inside version 01's floating frame.
+import React from "react";
+import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { Floating } from "../pebbles/RulesWink";
+import { AT, LINES } from "./film";
+import { Caption, clamp, ease, easeOut, lerp, span } from "./sketch";
+
+export const B1_FRAMES = Math.round(AT.lamp * 60);
+const pic = (f: string) => staticFile(`pot/${f}`);
+
+const Plate: React.FC<{ src: string; o?: number }> = ({ src, o = 1 }) => (
+  <Img src={pic(src)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, opacity: o }} />
+);
+
+/** Seeded snow over the whole film: a pure function of film time. */
+const hash = (i: number) => {
+  const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;
+  return x - Math.floor(x);
+};
+const Snow: React.FC<{ t: number; n?: number }> = ({ t, n = 70 }) => (
+  <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+    {Array.from({ length: n }, (_, i) => {
+      const r = 2 + hash(i) * 4.5;
+      const v = 40 + r * 18;
+      const y = ((hash(i + 50) * 2100 + t * v) % 2100) - 90;
+      const x = hash(i + 100) * 1080 + Math.sin(t * (0.6 + hash(i + 7)) + i) * 24;
+      return <circle key={i} cx={x} cy={y} r={r} fill="#f6ead2" opacity={0.35 + hash(i + 3) * 0.45} />;
+    })}
+  </svg>
+);
+
+// SHOT 1: the coin between the king's thumb and index finger
+const COIN = { x: 588, y: 742, d: 240 };
+const PUSH = (t: number) => 1 + 0.07 * ease(span(t, 0, 2.9));
+const PromiseShot: React.FC<{ t: number }> = ({ t }) => {
+  const swell = easeOut(span(t, 2.55, 2.9));
+  const glint = span(t, 0.35, 0.95);
+  return (
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${PUSH(t)})`, transformOrigin: `${COIN.x}px ${COIN.y}px` }}>
+      <Plate src="s1.png" />
+      <div
+        style={{
+          position: "absolute",
+          left: COIN.x - COIN.d,
+          top: COIN.y - COIN.d,
+          width: COIN.d * 2,
+          height: COIN.d * 2,
+          borderRadius: "50%",
+          background: "radial-gradient(circle, rgba(255,214,90,0.55) 0%, rgba(255,214,90,0.18) 35%, rgba(255,214,90,0) 70%)",
+          opacity: 0.55 + 0.25 * Math.sin(t * 5) ** 2 + 0.5 * swell,
+        }}
+      />
+      <div style={{ position: "absolute", left: COIN.x - COIN.d / 2, top: COIN.y - COIN.d / 2, width: COIN.d, height: COIN.d, transform: `scale(${1 + 0.12 * swell})`, borderRadius: "50%", overflow: "hidden" }}>
+        <Img src={pic("coin.png")} style={{ width: "100%", height: "100%" }} />
+        {/* a glint runs across the face */}
+        <div style={{ position: "absolute", inset: 0, background: `linear-gradient(115deg, transparent ${lerp(-30, 110, glint)}%, rgba(255,255,255,0.75) ${lerp(-22, 118, glint)}%, transparent ${lerp(-14, 126, glint)}%)` }} />
+      </div>
+    </div>
+  );
+};
+
+// SHOT 2: the coin becomes the moon, it crosses the sky, the night turns to dawn
+const Dawn: React.FC<{ t: number }> = ({ t }) => {
+  const d0 = COIN.d * PUSH(2.9) * 1.12;
+  const k = ease(span(t, 0, 1.0));
+  const x = lerp(COIN.x, 820, k);
+  const y = lerp(COIN.y, 1090, k * k);
+  const d = lerp(d0, 150, k);
+  const day = ease(span(t, 0.3, 0.8));
+  const crown = 1 - span(t, 0, 0.22);
+  return (
+    <>
+      <Plate src="night.png" />
+      <Plate src="dawn.png" o={day} />
+      <div
+        style={{
+          position: "absolute",
+          left: x - d / 2,
+          top: y - d / 2,
+          width: d,
+          height: d,
+          borderRadius: "50%",
+          background: "#f6ead2",
+          boxShadow: `0 0 ${60 * (1 - day)}px rgba(246,234,210,${0.6 * (1 - day)})`,
+          opacity: 1 - 0.55 * day,
+        }}
+      />
+      <Img src={pic("coin.png")} style={{ position: "absolute", left: x - d / 2, top: y - d / 2, width: d, height: d, opacity: crown }} />
+      <Img src={pic("canopy.png")} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920 }} />
+    </>
+  );
+};
+
+// SHOT 3: the king holds the coin out over the father's empty hand, then calmly takes it back
+const PALM = { w: 259 * 2.1, h: 170 * 2.1 };
+const Refusal: React.FC<{ t: number }> = ({ t }) => {
+  const out = easeOut(span(t, 0, 0.3));
+  const back = ease(span(t, 0.72, 1.12));
+  const tx = lerp(70, 0, out) + 90 * back;
+  const ty = lerp(-90, 0, out) - 120 * back;
+  const s = lerp(0.9, 1, out) - 0.14 * back;
+  return (
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${1.02 + 0.03 * span(t, 0, 1.3)})`, transformOrigin: "540px 1250px" }}>
+      <Plate src="s3.png" />
+      <Img
+        src={pic("palm.png")}
+        style={{
+          position: "absolute",
+          left: 60,
+          top: 930,
+          width: PALM.w,
+          height: PALM.h,
+          transformOrigin: "85% 95%",
+          transform: `translate(${tx}px, ${ty}px) rotate(${26 - 6 * back}deg) scale(${s})`,
+          opacity: 1 - span(t, 1.05, 1.2),
+        }}
+      />
+    </div>
+  );
+};
+
+// SHOT 4: a dotted line from the father's eye to the tiny lamp across the lake
+const EYE: [number, number] = [446, 1004];
+const LAMP: [number, number] = [828, 742];
+const Watched: React.FC<{ t: number }> = ({ t }) => {
+  const draw = span(t, 0.25, 1.15);
+  const len = Math.hypot(LAMP[0] - EYE[0], LAMP[1] - EYE[1]);
+  const gap = 26;
+  const n = Math.floor(len / gap);
+  const pulse = 0.5 + 0.5 * Math.sin(t * 7);
+  return (
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${1 + 0.05 * ease(span(t, 0, 1.8))})`, transformOrigin: `${LAMP[0]}px ${LAMP[1]}px` }}>
+      <Plate src="s4.png" />
+      <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+        <circle cx={LAMP[0]} cy={LAMP[1]} r={40 + 10 * pulse} fill="#ffd27a" opacity={0.18 + 0.12 * pulse * draw} />
+        {Array.from({ length: n }, (_, i) => {
+          const u = (i + 1) / n;
+          if (u > draw) return null;
+          const pop = clamp((draw - u) * 12);
+          return <circle key={i} cx={lerp(EYE[0], LAMP[0], u)} cy={lerp(EYE[1], LAMP[1], u)} r={7 * pop} fill="#f6ead2" />;
+        })}
+      </svg>
+    </div>
+  );
+};
+
+const Shots: React.FC<{ f: number }> = ({ f }) => {
+  const t = f / 60;
+  if (t < AT.dawn) return <PromiseShot t={t} />;
+  if (t < AT.refusal) return <Dawn t={t - AT.dawn} />;
+  if (t < AT.watched) return <Refusal t={t - AT.refusal} />;
+  return <Watched t={t - AT.watched} />;
+};
+
+export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
+  const f = useCurrentFrame();
+  const t = f / 60;
+  const scene = (
+    <AbsoluteFill style={{ background: "#0b2a2e" }}>
+      <Shots f={f} />
+      <Snow t={t} />
+    </AbsoluteFill>
+  );
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      {framed ? <Floating t={t} scene={scene} /> : scene}
+      {t < AT.dawn && (
+        <>
+          <Caption text="ONE NIGHT." y={120} size={104} />
+          <Caption text="*ONE COIN.*" y={228} size={104} />
+        </>
+      )}
+      {LINES.filter((l) => l.at < AT.lamp).map((l) => (
+        <Sequence key={l.id} from={Math.round(l.at * 60)} layout="none">
+          <Audio src={staticFile(`voice/${l.id}.wav`)} />
+        </Sequence>
+      ))}
+    </AbsoluteFill>
+  );
+};
