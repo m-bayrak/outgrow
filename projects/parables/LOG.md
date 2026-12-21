@@ -290,3 +290,16 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-18 · claude · claude/skill-libraries
 - Open libraries for geometry and motion, researched for the owner: `skills/outgrow-style/references/libraries.md`, linked from `SKILL.md`. Nothing installed.
 - Open: try `@remotion/paths`, `@remotion/noise` or `d3-contour` on the first shot of the next parable that needs one, and record the result there.
+
+## 2026-12-18 · claude · claude/parables-02-conclusions
+- The owner's conclusions after version 01, with notes checked against the film: `ideas/2026-12-18-conclusions-after-pebbles.md`.
+- Open: the owner picks the next parable and one new device for it.
+- Ideas for the next parable from Gemini and Codex (request: `prompts/2026-12-18-pot-ideation.md`), four rounds (humour, visual inserts, what makes people share), sifted into a shot plan: `ideas/2026-12-18-pot-above-the-fire.md`. Proposed, not approved.
+- A last round, on what makes viewers follow: `ideas/2026-12-18-reasons-to-follow.md`.
+- `HANDOVER.md` rewritten for the rough-film stage.
+- Open: temporary voice and rough film, the turn first.
+
+## 2026-12-21 · claude · claude/parables-02-conclusions
+- Channel art. YouTube banner from Codex's art with the series words added in code: `references/images/channel-banner-a-red.png`, `-b-black.png`, and `-c-red-subscribe.png` (large orange SUBSCRIBE). Checked for TV, desktop and the phone safe area: `channel-art-check-sheet.png`, `-c.png`. Avatars `channel-avatar-a-red.png`, `-b-black.png`. Red recommended; the avatar's spark tail may read as a beak.
+- Instagram pinned post: Codex drew the king and the girl (`prompts/2026-12-21-pinned-post-codex.md`); variant A1 chosen, FOLLOW written on the scroll with the king's hands laid back over it, captions added: `references/images/instagram-pinned-follow-a1.png`, grid check `instagram-pinned-follow-check.png`. Later ideas for the profile in `ideas/2026-12-18-reasons-to-follow.md`.
+- Open: the owner uploads the banner, avatar and pinned post; then the rough film of the next parable.

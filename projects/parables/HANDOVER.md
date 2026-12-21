@@ -1,41 +1,35 @@
-# Handover · parables · 2026-12-16 · claude · claude/parables-concept-frames-3ca41e (voice and sound on the film)
+# Handover · parables · 2026-12-18 · claude · claude/parables-02-conclusions
 
 ## Now
-- Shot by shot, staged in code from Codex plates (or drawn in code in the red dimension). The film is finished and approved: version `01` (composition `FilmSound`), SHOT 14 set aside.
-- Timeline vs the BRIEF beats table: +0.3 s (SHOT 3 is 0.8 s), +0.5 s (SHOT 12 insert), −1.2 s (SHOT 16 is 3.0 s). SHOT 6 dropped, SHOT 14 set aside; the era cuts stay.
-- Published branch: `claude/parables-01-pebbles`. Do not push `claude/parables-concept-frames-3ca41e` (local paths in its history).
+- Version `01` "The Pebbles" is published; its results and lessons are in `PUBLISHING.md`.
+- Next film: **The pot above the fire**, version `02`. Ideas are closed, the shot plan is written. Stage: temporary voice and a rough film of simple sketches, watched as a whole by the owner.
+- The owner likes the story. The cast of The Pebbles (king, father, girl) is Claude's proposal; the owner was told the work goes on with it unless they object.
 
-## Approved (stills / study ids)
-- Style F (`s1f`), frame 0 (`f1b1`); SHOT 2 `q3`, 3 `q9`/`q10`, 4 `q16`, 5 `q17`, 7B `q18`, 8 `q20`, 9 `q28`, 10 `q22`, 11 `q23`, 12 `q25`, 13 `q30`, 15 `q31`, 16 `q32`, 17 `q33`, 18 `q34`, 18 B walk `q36`, 19 `q35`.
-- Figurative characters come from generated images, never hand-coded SVG; the red dimension is vector code. The ring is on the ring finger.
-- Codex concept messages ask for 2 variants of each option (owner).
+## Approved
+- From version 01: style F, the clean model sheet `s4d` as the canon for cast and heights (king 100, girl 125, father 140), red dimension in code, figures from generated images.
+- Sound is ASMR only, no cartoon effects (BRIEF, 2026-12-16). Series name "The Thread Within", `@the.thread.within`.
 
 ## Files
-- `BRIEF.md` (beats, Decisions), `LOG.md`; `prompts/2026-12-11-pebbles-concept-frames.md`: SHARED STYLE + every shot spec.
-- Message pattern: local Codex `prompts/2026-12-15-pebbles-shot15-game-show-codex.md`; cloud Codex `prompts/2026-12-14-pebbles-shot13-office-codex.md`, *Cloud version*.
-- `src/claude/src/Root.tsx`: one composition per shot plus the chained drafts (`Shots2to18` = `Shots2to17` 1080 + `Palace` 204 frames).
-- `src/claude/src/pebbles/`: `Office.tsx` (layers cut from plates: `scripts/prep-office13.py`), `Show.tsx` (two aligned plates, face swap), `Court.tsx` (head, robe and eyes as layers: `scripts/prep-court17.py`), `Palace.tsx` (`scripts/prep-palace18.py`), `Pair.tsx` (contours by marching squares, soul strike), `RedBag.tsx` (line recipes), `RulesWink.tsx` (`Floating`, `Sweat`), `Frame0Layers.tsx` (`FRAME`, `ABOVE`, pebble).
-- `src/claude/scripts/prep-plate.py`: extends a Codex plate past its own frame. `public/f*/` is git-ignored: rerun the prep scripts after a fresh checkout (sources named at the top of each shot's .tsx).
+- `ideas/2026-12-18-pot-above-the-fire.md`: shot plan, geometry of the turn, screenshot frame, post texts, risks. The main file.
+- `ideas/2026-12-18-conclusions-after-pebbles.md`: the owner's conclusions (one fact, one shot; one new device per episode).
+- `ideas/2026-12-18-reasons-to-follow.md`: what ties the films into a series (proposed: numbered absurd objects, the cat, the hidden next object).
+- `skills/outgrow-style/SKILL.md` (*A film of many shots*) and `references/libraries.md`.
+- `src/claude/src/pebbles/Pair.tsx` (contours, soul strike), `RedBag.tsx` (line recipes), `film.ts` and `voiceLines.ts` (how time and voice are kept).
+- `tools/voice-over.py`: Kokoro placeholder voice; `tools/cut-voice.py`: cuts one final take into lines.
 
 ## How
-- In `src/claude/`: `npx remotion bundle src/index.ts --out-dir=build`, `pnpm lint`; stills `npx remotion still build <Comp> out/x.png --frame=N`; draft `npx remotion render build <Comp> out/x.mp4 --scale=0.5 --codec=h264 --crf=20`; check cuts with an ffmpeg tile strip.
-- Studies: `project.json` → `node scripts/encode-studies.mjs` → `node scripts/build-site-data.mjs` (it also checks prompt files).
+- In `src/claude/`: `npx remotion bundle src/index.ts --out-dir=build`, `pnpm lint`; still `npx remotion still build <Comp> out/x.png --frame=N`; draft `npx remotion render build <Comp> out/x.mp4 --scale=0.5 --codec=h264 --crf=20`.
+- Placeholder voice: `~/tools/kokoro/.venv/bin/python -I projects/parables/tools/voice-over.py <out-dir> 1.1` (its lines are those of version 01: replace them).
 
 ## Next
-- The whole piece: composition `Film` (1680 frames, 28.0 s: SHOT 1 60 + `Shots2to19` 1548 with SHOT 4 held 42 frames longer (`HOLD`) + SHOT 20 loop 30). From 4.3 s on, film time = the time in the chained drafts + 1.0 + 0.7 s. The era cuts stay; frame 0's caption holds over the era burst.
-- Voice: the owner's ElevenLabs take 1 ("Tom - Dramatic Storyteller"), local only: `public/voice/raw/tom-1.mp3` (git-ignored; take 2 beside it is slower). `tools/cut-voice.py` cuts it into `public/voice/a01–a13.wav`; cues in `src/pebbles/voiceLines.ts`; approved by the owner.
-- Sound: `audio/score.ts` (cues from `src/pebbles/film.ts`), `node audio/render.mjs` writes the effects and the mastered mix `public/voice/film-mix.wav` (both git-ignored), `--map` lists the cues. Rerun it after any timing change, then bundle. Composition `FilmSound`; approved by the owner.
-- Version `01` "The Pebbles" is in `project.json` and `docs/media/parables/01-claude-pebbles.mp4`; the owner approved the film. 
-- Merged (PR 34) and live; master in the release `parables-01`. Post texts: `posts/2026-12-16-pebbles.md`. Next: the next parable, in a new session, from `main`.
+1. The turn (7.2–8.8 s) alone, as a rough animation: does it read in 1.5 s without sound?
+2. Placeholder voice for all lines; fit the times to it.
+3. The whole rough film, then the owner's approval. Only then a model sheet of the new props (lake, lamp, pot, glasses, cat) and shots in batches of 3–4.
 
 ## Traps
-- SHEET 2 (four eras) has wrong details that Codex copies: for the palace use `s4d` instead (heights in BRIEF 2026-12-15).
-- Codex plates start their frame at ~25% of the height: scale the plate so its frame fills ours; extending smears the top (SHOT 15).
-- Codex rarely keeps an edit aligned; when it does (C1), swap only the changed region, hard cut, no crossfade; never scale a feathered layer alone (doubled edges).
-- Two plates of one gag must start in the same state (SHOT 17 A showed the king already sunk: his head was replaced).
-- Cutting a layer from a plate: include its whole edge (a fingertip left behind showed in SHOT 13 B); place effects (steam) from measured points.
-- Literal numbers in a prompt ("envelope at 55%") can wreck the composition; first takes were often better.
-- Cloud Codex works from `main`: paste the style in, the owner attaches references, it pushes to `codex/...`; take files with `git checkout origin/<branch> -- <paths>`. Local Codex may add its own prompt file: fix it to the site format.
-- Hands: palm to viewer, fingers right, thumb up = LEFT hand; edit an existing hand rather than ask for a new pose.
-- Raster zoom past ~1.3 is soft; a still hold reads dead (keep a push or something breathing).
-- Feedback to the owner in text first; images by PNG path; no `/Users/...` in saved prompts.
+- Codex copies every wrong detail of a sheet: clean it first. Two takes of a detail, then change the approach.
+- Codex plates start their frame at about 25 % of the height: scale the plate, do not extend it.
+- `public/f*/` and `public/voice/` are git-ignored: rerun the prep scripts after a fresh checkout.
+- A raster zoom past about 1.3 is soft; a still hold reads dead (keep something breathing).
+- Do not push `claude/parables-concept-frames-3ca41e` (local paths in its history). No local user paths in saved prompts.
+- To the owner: text in Ukrainian first, images by PNG path, Codex tasks as one ready message.
