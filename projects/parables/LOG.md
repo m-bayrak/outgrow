@@ -344,3 +344,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner: two states of the dinner are enough (no frozen face); the eager face of the before state is off model, Codex asked to redo only the face: `prompts/2026-12-21-pot-shot-08a-before-face-codex.md`.
 - Shot 8A before state now `pot-shot-08a-dinner-before-2.png` (the eager face on model).
 - Shot 8A before state now `pot-shot-08a-dinner-before-3.png` (the napkin under the chin).
+- Shot 8B comes alive (owner): the camera starts on the fire, climbs the wall to the pot and pulls back to the whole distance; the fire's flames flicker in code, sparks rise and die far below the pot. Deterministic.

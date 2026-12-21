@@ -196,6 +196,56 @@ const Lamp: React.FC<{ t: number }> = ({ t }) => (
 // SHOT 6: the court nods; a short push on the girl
 const Nod: React.FC<{ t: number }> = ({ t }) => <Framed src="s6.png" s={1 + 0.06 * span(t, 0, 0.6)} ox={340} oy={900} />;
 
+// SHOT 8B: the camera climbs from the tiny fire to the pot and pulls back; the fire flickers, sparks die long before the pot
+const FIRE = { x: 539, y: 1790 }; // in plate px (the plate is lifted 100 px)
+const Flames: React.FC<{ t: number }> = ({ t }) => {
+  const f = (k: number) => 1 + 0.18 * Math.sin(t * (17 + k * 5) + k) + 0.1 * Math.sin(t * (29 + k * 3) + 2 * k);
+  const tongue = (h: number, w: number, k: number, c: string) => {
+    const hh = h * f(k);
+    const sway = 6 * Math.sin(t * (9 + k) + k);
+    return <path d={`M ${-w} 0 Q ${-w} ${-hh * 0.45} ${sway} ${-hh} Q ${w} ${-hh * 0.45} ${w} 0 Z`} fill={c} />;
+  };
+  return (
+    <g transform={`translate(${FIRE.x} ${FIRE.y + 30})`}>
+      <ellipse cx={0} cy={4} rx={110 * (0.9 + 0.1 * f(4))} ry={20} fill="#ffb347" opacity={0.28} />
+      {tongue(78, 22, 0, "#ff6a00")}
+      {tongue(56, 15, 1, "#ffb02e")}
+      {tongue(30, 8, 2, "#fff1a8")}
+    </g>
+  );
+};
+const Sparks: React.FC<{ t: number }> = ({ t }) => (
+  <g>
+    {Array.from({ length: 14 }, (_, i) => {
+      const life = 0.9 + hash(i + 300) * 0.8;
+      const p = (t / life + hash(i + 200)) % 1;
+      const top = 260 + hash(i + 400) * 420; // never higher than ~700 px above the fire
+      const y = FIRE.y - p * top;
+      const x = FIRE.x + (hash(i + 500) - 0.5) * 40 + Math.sin(t * 4 + i) * 14 * p;
+      return <circle key={i} cx={x} cy={y} r={6 * (1 - p) + 2} fill="#ffb02e" opacity={(1 - p) * 0.9} />;
+    })}
+  </g>
+);
+const Rope: React.FC<{ u: number }> = ({ u }) => {
+  const climb = ease(span(u, 0.05, 0.6));
+  const pull = ease(span(u, 0.5, 1.05));
+  const fy = lerp(FIRE.y - 100, 520, climb); // the camera's focus, on screen
+  const sc = lerp(1.45, 1, pull);
+  const t = AT.dinner + 1.2 + u;
+  return (
+    <div style={{ position: "absolute", inset: 0, transform: `translateY(${(lerp(1480, 1000, climb) - fy) * (1 - pull)}px) scale(${sc})`, transformOrigin: `540px ${fy}px` }}>
+      <div style={{ position: "absolute", left: -200, top: 1730, width: 1480, height: 1400, background: "#eab16e" }} />
+      <div style={{ position: "absolute", inset: 0, transform: "translateY(-100px)" }}>
+        <Plate src="s8b.png" />
+        <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+          <Sparks t={t} />
+          <Flames t={t} />
+        </svg>
+      </div>
+    </div>
+  );
+};
+
 // SHOT 8A: the lid still closed, the king eager; at 0.5 s it flies up: an empty plate, a glint runs across it
 const PLATE = { x: 500, y: 1352, w: 260, h: 44 };
 const Lid: React.FC<{ t: number }> = ({ t }) => {
@@ -225,13 +275,7 @@ const Dinner: React.FC<{ t: number }> = ({ t }) =>
   t < 1.2 ? (
     <Lid t={t} />
   ) : (
-    // full bleed; lifted 100 px so the fire clears our frame's bottom, the floor continued below
-    <div style={{ position: "absolute", inset: 0, transform: `scale(${1 + 0.03 * span(t, 1.2, 2.3)})`, transformOrigin: "540px 1100px" }}>
-      <div style={{ position: "absolute", left: 0, top: 1730, width: 1080, height: 400, background: "#eab16e" }} />
-      <div style={{ position: "absolute", inset: 0, transform: "translateY(-100px)" }}>
-        <Plate src="s8b.png" />
-      </div>
-    </div>
+    <Rope u={t - 1.2} />
   );
 
 const Shots: React.FC<{ f: number }> = ({ f }) => {
