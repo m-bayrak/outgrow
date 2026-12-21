@@ -1,8 +1,8 @@
-# Handover · parables · 2026-12-18 · claude · claude/parables-02-conclusions
+# Handover · parables · 2026-12-21 · claude · claude/parables-02-rough
 
 ## Now
 - Version `01` "The Pebbles" is published; its results and lessons are in `PUBLISHING.md`.
-- Next film: **The pot above the fire**, version `02`. Ideas are closed, the shot plan is written. Stage: temporary voice and a rough film of simple sketches, watched as a whole by the owner.
+- Next film: **The pot above the fire**, version `02`. The turn (`PotTurn`), placeholder voice and the whole rough film (`PotFilm`, 20.0 s, 13 sketches) are made and wait for the owner's approval as a whole.
 - The owner likes the story. The cast of The Pebbles (king, father, girl) is Claude's proposal; the owner was told the work goes on with it unless they object.
 
 ## Approved
@@ -21,16 +21,18 @@
 - `ideas/2026-12-18-reasons-to-follow.md`: what ties the films into a series (proposed: numbered absurd objects, the cat, the hidden next object).
 - `skills/outgrow-style/SKILL.md` (*A film of many shots*) and `references/libraries.md`.
 - `src/claude/src/pebbles/Pair.tsx` (contours, soul strike), `RedBag.tsx` (line recipes), `film.ts` and `voiceLines.ts` (how time and voice are kept).
-- `tools/voice-over.py`: Kokoro placeholder voice; `tools/cut-voice.py`: cuts one final take into lines.
+- `src/claude/src/pot/`: `film.ts` (shot lengths, voice cues), `Shots.tsx` (sketches), `Turn.tsx` (the turn), `RoughFilm.tsx`, `sketch.tsx` (shapes).
+- `tools/voice-over.py` + `tools/lines-02.json`: Kokoro placeholder voice; `tools/cut-voice.py`: cuts one final take into lines.
 
 ## How
 - In `src/claude/`: `npx remotion bundle src/index.ts --out-dir=build`, `pnpm lint`; still `npx remotion still build <Comp> out/x.png --frame=N`; draft `npx remotion render build <Comp> out/x.mp4 --scale=0.5 --codec=h264 --crf=20`.
-- Placeholder voice: `~/tools/kokoro/.venv/bin/python -I projects/parables/tools/voice-over.py <out-dir> 1.1` (its lines are those of version 01: replace them).
+- Placeholder voice (from `src/claude/`): `~/tools/kokoro/.venv/bin/python -I ../../tools/voice-over.py ../../tools/lines-02.json public/voice 1.2`.
+- Rough film: `npx remotion render build PotFilm out/film/pot-rough-half.mp4 --scale=0.5 --codec=h264 --crf=20`.
 
 ## Next
-1. The turn (7.2–8.8 s) alone, as a rough animation: does it read in 1.5 s without sound?
-2. Placeholder voice for all lines; fit the times to it.
-3. The whole rough film, then the owner's approval. Only then a model sheet of the new props (lake, lamp, pot, glasses, cat) and shots in batches of 3–4.
+1. The owner's notes on the turn and the rough film; fix them in `Shots.tsx` / `film.ts`.
+2. After approval: a model sheet of the new props (lake, lamp, pot, glasses, cat), then shots in batches of 3–4.
+3. Open choice: the hidden object of the next parable in the climb (only once the next parable is decided).
 
 ## Traps
 - Codex copies every wrong detail of a sheet: clean it first. Two takes of a detail, then change the approach.

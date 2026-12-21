@@ -1,0 +1,62 @@
+[
+ {
+  "id": "b01",
+  "text": "This man was accused of being warm.",
+  "voice": "bm_george",
+  "gap": 0.3
+ },
+ {
+  "id": "b02",
+  "text": "All night in ice, for one coin.",
+  "voice": "bm_george",
+  "gap": 0.3
+ },
+ {
+  "id": "b03",
+  "text": "You saw a lamp. It warmed you.",
+  "voice": "bm_daniel",
+  "gap": 0.3
+ },
+ {
+  "id": "b04",
+  "text": "The lamp had no idea.",
+  "voice": "bm_george",
+  "gap": 0.8
+ },
+ {
+  "id": "b05",
+  "text": "His daughter found this extremely useful.",
+  "voice": "bm_george",
+  "gap": 0.3
+ },
+ {
+  "id": "b06",
+  "text": "She made the king lunch.",
+  "voice": "bm_george",
+  "gap": 0.3
+ },
+ {
+  "id": "b07",
+  "text": "The rice remained unconvinced.",
+  "voice": "bm_george",
+  "gap": 0.8
+ },
+ {
+  "id": "b08",
+  "text": "It's too far from the fire!",
+  "voice": "bm_daniel",
+  "gap": 0.3
+ },
+ {
+  "id": "b09",
+  "text": "Oh. Distance matters?",
+  "voice": "bf_emma",
+  "gap": 0.9
+ },
+ {
+  "id": "b10",
+  "text": "The king made the rule. She served it.",
+  "voice": "bm_george",
+  "gap": 0.0
+ }
+]

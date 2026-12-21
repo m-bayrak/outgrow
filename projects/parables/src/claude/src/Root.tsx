@@ -1,4 +1,4 @@
-import { Audio, Composition, Sequence, Series, staticFile } from "remotion";
+import { Audio, Composition, Folder, Sequence, Series, staticFile } from "remotion";
 import { Frame0Brief, Frame0Concept } from "./pebbles/Frame0";
 import { Frame0Layers, LOOP_FRAMES } from "./pebbles/Frame0Layers";
 import { FILM_FRAMES } from "./pebbles/film";
@@ -19,6 +19,9 @@ import { Court, COURT_FRAMES } from "./pebbles/Court";
 import { Palace, PALACE_FRAMES } from "./pebbles/Palace";
 import { Voice } from "./pebbles/Voice";
 import { Pair } from "./pebbles/Pair";
+import { PotTurn } from "./pot/Turn";
+import { PotFilm } from "./pot/RoughFilm";
+import { POT_FRAMES } from "./pot/film";
 
 // SHOT 2 (0.8 s) cut into SHOT 3 (0.5 s): the draft for timing the cut.
 const Shots23: React.FC = () => (
@@ -242,6 +245,11 @@ const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
   <>
+    <Folder name="Pot">
+      <Composition id="PotFilm" component={PotFilm} {...{ ...still, durationInFrames: POT_FRAMES }} />
+      <Composition id="PotFilmClean" component={PotFilm} defaultProps={{ slate: false }} {...{ ...still, durationInFrames: POT_FRAMES }} />
+      <Composition id="PotTurn" component={PotTurn} {...{ ...still, durationInFrames: 150 }} />
+    </Folder>
     <Composition id="Frame0Concept" component={Frame0Concept} {...still} />
     <Composition id="Frame0Brief" component={Frame0Brief} {...still} />
     <Composition id="Frame0Png" component={Frame0Layers} defaultProps={{ kind: "png" as const }} {...{ ...still, durationInFrames: 120 }} />
