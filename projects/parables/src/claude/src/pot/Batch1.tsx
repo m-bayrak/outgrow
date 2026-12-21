@@ -287,7 +287,7 @@ const Glasses: React.FC<{ t: number }> = ({ t }) => {
 
 // SHOT 11: the king rises (s11-before), and on "too far" a hard swap to the shout with a jolt; the lanterns
 // swing from the shout and the spoon trembles with rage. Lanterns and spoon are cut out of s11 (prep-pot-b1.py).
-const SHOUT = 0.3;
+const SHOUT = 0.5;
 const HAS_BEFORE = true;
 const Swing: React.FC<{ src: string; px: number; py: number; deg: number }> = ({ src, px, py, deg }) => (
   <div style={{ position: "absolute", inset: 0, transform: `rotate(${deg}deg)`, transformOrigin: `${px}px ${py}px` }}>
