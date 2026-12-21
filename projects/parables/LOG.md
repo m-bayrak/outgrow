@@ -310,3 +310,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - The whole rough film as sketches under that voice: `src/pot/film.ts` (shot lengths and voice cues), `Shots.tsx` (13 sketches), `RoughFilm.tsx`; compositions `PotFilm` (with slates) and `PotFilmClean`. 20.0 s; turn at 7.4–9.0; last word ends 19.63, the coin lands on "served" (19.15) and bounces back into frame 0's snatch.
 - Not committed: the drafts in `src/claude/out/` (turn sheet and half-res video, film sheet and half-res video).
 - Open: the owner watches the turn and the whole rough film; then the model sheet of the new props.
+- Claude's advice on calls to follow, around a film and inside later films, added to `ideas/2026-12-18-reasons-to-follow.md`. The owner wants a short voiced call in the middle of version 02 (texts "SUBSCRIBE · New story every week" for YouTube and as the universal cut, "FOLLOW · New story every week" for Instagram); its place and form are being proposed.
