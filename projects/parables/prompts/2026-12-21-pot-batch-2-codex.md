@@ -50,3 +50,17 @@ Redo one image of "The pot above the fire" in the repo <repo>: projects/parables
 
 Save as projects/parables/references/images/pot-shot-05-lamp-2.png and tell me the full path. Do not overwrite the original.
 ```
+
+## Retake of shot 8B
+
+In the draft the pot and the fire of 8B sit against its own drawn frame: scaled out of ours, the fire is cut at the bottom and the pot touches the top. Remade full bleed, with both well inside the area our frame shows. Sent to Codex as one message:
+
+```text
+Redo one image of "The pot above the fire" in the repo <repo>: projects/parables/references/images/pot-shot-08b-rope.png. Keep its manner, colours, the cream columns and arches, the teal wall, the clay pot with its teal band and the tiny fire exactly as they are drawn. Change:
+- FULL BLEED: no floating frame, no white line, no black border; the picture fills the whole 1080 x 1920 canvas.
+- The pot hangs on a long thin rope from the ceiling, its bottom at about 24% of the height (about 460 px from the top). The tiny fire of a few sticks sits on the floor at about 88% of the height (about 1690 px), directly under the pot, its small warm glow on the floor. Both well inside the canvas, nothing cropped.
+- Between them a long empty run of teal wall: the absurd distance is the picture.
+Nobody in the picture. No text.
+
+Save as projects/parables/references/images/pot-shot-08b-rope-2.png and tell me the full path. Do not overwrite the original.
+```
