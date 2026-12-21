@@ -324,3 +324,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Cast poses sheet request for Codex: `prompts/2026-12-21-pot-poses-sheet-codex.md`.
 - Review of the poses sheets: sheet 2 as the base; clean-sheet request `prompts/2026-12-21-pot-poses-sheet-clean-codex.md` (heights, glasses down, one finger, ring finger, crowned coin).
 - The owner: in the open palm with the coin the ring sits on the little finger; the clean-sheet request now moves it and checks every king hand.
+- Clean poses sheet from Codex reviewed (`pot-poses-sheet-clean.png`): heights, ring finger, one finger on the glasses fixed. The coin-lift hand is still wrong after three takes: the promise shot uses the open palm with the coin instead (BRIEF).
