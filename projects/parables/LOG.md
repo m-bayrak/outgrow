@@ -345,3 +345,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Shot 8A before state now `pot-shot-08a-dinner-before-2.png` (the eager face on model).
 - Shot 8A before state now `pot-shot-08a-dinner-before-3.png` (the napkin under the chin).
 - Shot 8B comes alive (owner): the camera starts on the fire, climbs the wall to the pot and pulls back to the whole distance; the fire's flames flicker in code, sparks rise and die far below the pot. Deterministic.
+- Shot 8B: the camera climb and pull-back removed (owner: the shot is too short); the whole distance at once, a slight push, the flames and sparks stay.

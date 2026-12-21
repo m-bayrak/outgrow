@@ -196,7 +196,7 @@ const Lamp: React.FC<{ t: number }> = ({ t }) => (
 // SHOT 6: the court nods; a short push on the girl
 const Nod: React.FC<{ t: number }> = ({ t }) => <Framed src="s6.png" s={1 + 0.06 * span(t, 0, 0.6)} ox={340} oy={900} />;
 
-// SHOT 8B: the camera climbs from the tiny fire to the pot and pulls back; the fire flickers, sparks die long before the pot
+// SHOT 8B: the pot far above the tiny fire; the fire flickers, sparks die long before the pot
 const FIRE = { x: 539, y: 1790 }; // in plate px (the plate is lifted 100 px)
 const Flames: React.FC<{ t: number }> = ({ t }) => {
   const f = (k: number) => 1 + 0.18 * Math.sin(t * (17 + k * 5) + k) + 0.1 * Math.sin(t * (29 + k * 3) + 2 * k);
@@ -227,13 +227,12 @@ const Sparks: React.FC<{ t: number }> = ({ t }) => (
   </g>
 );
 const Rope: React.FC<{ u: number }> = ({ u }) => {
-  const climb = ease(span(u, 0.05, 0.6));
-  const pull = ease(span(u, 0.5, 1.05));
-  const fy = lerp(FIRE.y - 100, 520, climb); // the camera's focus, on screen
-  const sc = lerp(1.45, 1, pull);
+  // the shot is short: the whole distance at once, no camera move but a slight push
+  const sc = 1 + 0.03 * span(u, 0, 1.1);
+  const fy = 1100;
   const t = AT.dinner + 1.2 + u;
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `translateY(${(lerp(1480, 1000, climb) - fy) * (1 - pull)}px) scale(${sc})`, transformOrigin: `540px ${fy}px` }}>
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${sc})`, transformOrigin: `540px ${fy}px` }}>
       <div style={{ position: "absolute", left: -200, top: 1730, width: 1480, height: 1400, background: "#eab16e" }} />
       <div style={{ position: "absolute", inset: 0, transform: "translateY(-100px)" }}>
         <Plate src="s8b.png" />
