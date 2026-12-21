@@ -32,12 +32,26 @@ const Snow: React.FC<{ t: number; n?: number }> = ({ t, n = 70 }) => (
 
 // SHOT 1: the coin between the king's thumb and index finger
 const COIN = { x: 548, y: 802, d: 220 };
-const PUSH = (t: number) => 1 + 0.07 * ease(span(t, 0, 2.9));
+const PUSH = (t: number) => 1 + 0.05 * ease(span(t, 2.0, 2.9));
+// shot 1 is cut in three: 0-1.0 s close on the coin, 1.0-2.0 s the father looking up (the second hook),
+// 2.0-2.9 s the wide view, where the coin swells into the moon
+const CLOSE = 1.0;
+const FATHER = 2.0;
 const PromiseShot: React.FC<{ t: number }> = ({ t }) => {
   const swell = easeOut(span(t, 2.55, 2.9));
-  const glint = span(t, 0.35, 0.95);
+  const glint = span(t, 0.25, 0.85);
+  if (t >= CLOSE && t < FATHER) {
+    const u = t - CLOSE;
+    // its own drawn frame sits inside ours: scaled out by 1.16
+    return (
+      <div style={{ position: "absolute", inset: 0, transform: `scale(${1.16 + 0.04 * u})`, transformOrigin: "540px 1080px" }}>
+        <Plate src="s1b.png" />
+      </div>
+    );
+  }
+  const cam = t < CLOSE ? 1.5 + 0.06 * t : PUSH(t);
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `scale(${PUSH(t)})`, transformOrigin: `${COIN.x}px ${COIN.y}px` }}>
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${cam})`, transformOrigin: `${COIN.x}px ${COIN.y}px` }}>
       <Plate src="s1.png" />
       <div
         style={{
