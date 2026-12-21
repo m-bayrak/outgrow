@@ -329,3 +329,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Batch 1 request for Codex, shots 1–4 (0–7 s): `prompts/2026-12-21-pot-batch-1-codex.md`.
 - Batch 1 concepts from Codex reviewed (picks 1B, 2A, 2B, 3B, 4A); plates and layers request with full-bleed extensions: `prompts/2026-12-21-pot-batch-1-plates-codex.md` (waits for the owner).
 - Owner: the king's hand is wrong in 3A and 3B. The plates request now removes it from 3B; the poses sheet's open palm and fist are laid in code (BRIEF).
+- Plates request cut down (owner): only full-bleed extensions of 1B, 2A, 2B, 3B (without the king's hand), 4A; coin and moon handled in code; framed and full-bleed versions to be compared in code.
