@@ -285,14 +285,35 @@ const Glasses: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-// SHOT 11: the king shouts; a shake on "far", a push towards the spoon
+// SHOT 11: the king rises (s11-before), and on "too far" a hard swap to the shout with a jolt; the lanterns
+// swing from the shout and the spoon trembles with rage. Lanterns and spoon are cut out of s11 (prep-pot-b1.py).
+const SHOUT = 0.3;
+const HAS_BEFORE = false; // true once pot-shot-11-before.png is in
+const Swing: React.FC<{ src: string; px: number; py: number; deg: number }> = ({ src, px, py, deg }) => (
+  <div style={{ position: "absolute", inset: 0, transform: `rotate(${deg}deg)`, transformOrigin: `${px}px ${py}px` }}>
+    <Plate src={src} />
+  </div>
+);
 const TooFar: React.FC<{ t: number }> = ({ t }) => {
-  const shake = Math.exp(-Math.max(0, t - 0.15) * 6) * (t > 0.15 ? 1 : 0);
+  const u = t - SHOUT;
+  const shout = u >= 0;
+  const shake = shout ? Math.exp(-u * 6) : 0;
   const dx = 9 * shake * Math.sin(t * 70);
   const dy = 6 * shake * Math.cos(t * 83);
+  const sw = (a: number, ph: number) => (shout ? a * Math.exp(-u * 1.6) * Math.sin(u * 8 + ph) : 0);
+  const rage = shout ? 2.2 * Math.sin(u * 47) + 1.2 * Math.sin(u * 71 + 1) : 0;
   return (
     <div style={{ position: "absolute", inset: 0, transform: `translate(${dx}px, ${dy}px) scale(${1.03 + 0.06 * ease(span(t, 0, 1.8))})`, transformOrigin: "700px 640px" }}>
-      <Plate src="s11.png" />
+      {!shout && HAS_BEFORE ? (
+        <Plate src="s11-before.png" />
+      ) : (
+        <>
+          <Plate src="s11-plate.png" />
+          <Swing src="s11-lamp1.png" px={525} py={402} deg={sw(9, 0)} />
+          <Swing src="s11-lamp2.png" px={667} py={402} deg={sw(-7, 0.6)} />
+          <Swing src="s11-spoon.png" px={792} py={648} deg={rage} />
+        </>
+      )}
     </div>
   );
 };

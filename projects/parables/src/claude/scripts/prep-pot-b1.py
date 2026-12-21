@@ -94,3 +94,33 @@ for name, (x0, y0, x1, y1) in {"palm": (0, 585, 275, 775), "fist": (15, 785, 225
     h, b = keyed(sheet[y0:y1, x0:x1], bg, 14, 34)
     save(h, name + ".png")
     print(name, h.shape[1], h.shape[0], b)
+
+# SHOT 11: the two lanterns and the spoon as their own layers over a plate with them painted out
+s11 = load("pot-shot-11-too-far.png")
+Y, X = np.mgrid[0:1920, 0:1080]
+teal = s11[440:500, 580:620].reshape(-1, 3).mean(0)
+dist = np.sqrt(((s11 - teal) ** 2).sum(-1))
+plate = s11.copy()
+cut = np.zeros((1920, 1080), bool)
+cream = (s11[..., 0] > 200) & (s11[..., 1] > 175) & (s11[..., 2] > 130)
+red = (s11[..., 0] > 120) & (s11[..., 1] < 70)
+for name, (x0, y0, x1, y1), seed in [("s11-lamp1", (470, 402, 580, 645), (525, 580)), ("s11-lamp2", (615, 402, 720, 675), (667, 615))]:
+    box = (X >= x0) & (X < x1) & (Y >= y0) & (Y < y1)
+    lab, _ = nd.label((dist > 28) & ~cream & ~red & box)
+    m = lab == lab[seed[1], seed[0]]
+    m = nd.binary_fill_holes(nd.binary_closing(nd.binary_dilation(m, iterations=2), iterations=8)) & box
+    save(np.dstack([s11, nd.gaussian_filter(m.astype(float), 0.7) * 255]), name + ".png")
+    cut |= nd.binary_dilation(m, iterations=3) & (Y >= 400)
+gold = (s11[..., 0] > 190) & (s11[..., 1] > 120) & (s11[..., 2] < 80) & (X > 760) & (X < 890) & (Y > 520) & (Y < 652)
+lab, _ = nd.label(gold)
+gold = lab == lab[575, 850]
+gold = nd.binary_fill_holes(nd.binary_closing(nd.binary_dilation(gold, iterations=2), iterations=6)) & (Y < 652)
+save(np.dstack([s11, nd.gaussian_filter(gold.astype(float), 0.7) * 255]), "s11-spoon.png")
+cut |= nd.binary_dilation(gold, iterations=3) & (Y < 645)
+# paint the cut-outs with the nearest untouched pixel, then soften the patch
+idx = nd.distance_transform_edt(cut, return_distances=False, return_indices=True)
+filled = s11[idx[0], idx[1]]
+soft = np.dstack([nd.gaussian_filter(filled[..., k], 3) for k in range(3)])
+plate[cut] = soft[cut]
+save(plate, "s11-plate.png")
+print("s11 layers", int(cut.sum()))
