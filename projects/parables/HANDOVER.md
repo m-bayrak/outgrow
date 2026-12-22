@@ -1,43 +1,36 @@
-# Handover · parables · 2026-12-21 · claude · claude/parables-02-rough
+# Handover · parables · 2026-12-22 · claude · cmy/parables-02-rough-251caa
 
 ## Now
-- Version `01` "The Pebbles" is published; its results and lessons are in `PUBLISHING.md`.
-- Next film: **The pot above the fire**, version `02`. Script version 4 (`ideas/2026-12-21-pot-script-v4.md`) is agreed; its timing animatic with a one-narrator placeholder voice (`PotAnimatic`, `PotAnimaticFollow`, 22.0 s) waits for the owner. The earthly shots come from generated images, as in 01; only the red turn is coded.
-- The owner likes the story. The cast of The Pebbles (king, father, girl) is Claude's proposal; the owner was told the work goes on with it unless they object.
+- Version `01` "The Pebbles" is published. Version `02`, **The pot above the fire**: the picture is whole, 22.0 s, `PotDraft`, half-resolution draft v4 (`src/claude/out/b1/PotFilm-half-v4.mp4`). The voice is still the Kokoro placeholder, there are no sound effects.
+- The owner has seen v4 and moves on to the final voice; no further notes on the picture so far. Nothing is pushed, no PR: the owner decides when.
 
 ## Approved
-- From version 01: style F, the clean model sheet `s4d` as the canon for cast and heights (king 100, girl 125, father 140), red dimension in code, figures from generated images.
-- Sound is ASMR only, no cartoon effects (BRIEF, 2026-12-16). Series name "The Thread Within", `@the.thread.within`.
-
-## Lessons from the numbers (`PUBLISHING.md`, *The Pebbles on Instagram and YouTube*)
-- Change only the ending: the final line lands on the resolution, ~0.3–0.5 s, then loop into frame 0 (a test against STYLE's 2–3 s hold).
-- Viewers leave at 2–6 s (before the turn) and at the rice once the joke is guessed: keep both short and check them first.
-- One fact per shot, one new device per episode (here: the lake turns 90°). No call to follow inside the film.
-- The series words, banner and pinned post are done (`ideas/2026-12-18-reasons-to-follow.md`); the cat and the hidden next object belong in the film.
+- Two cuts: SUBSCRIBE (YouTube, universal) and FOLLOW (Instagram: voice "Meanwhile, follow.", caption FOLLOW / A NEW STORY EVERY WEEK). The switch is made together with the final voice (owner, 2026-12-22).
+- The final voice is one ElevenLabs take of one narrator, made by the owner, cut by us (BRIEF, 2026-12-16).
+- Sound is ASMR only: close, real materials; no whistles, slides, pops, gulps or wordless voices.
+- Framed look, captions above the frame (white line, orange line); the turn is full screen on red.
+- No final line: the film ends on the coin and loops into frame 0.
 
 ## Files
-- `ideas/2026-12-18-pot-above-the-fire.md`: shot plan, geometry of the turn, screenshot frame, post texts, risks. The main file.
-- `ideas/2026-12-18-conclusions-after-pebbles.md`: the owner's conclusions (one fact, one shot; one new device per episode).
-- `ideas/2026-12-18-reasons-to-follow.md`: what ties the films into a series (proposed: numbered absurd objects, the cat, the hidden next object).
-- `skills/outgrow-style/SKILL.md` (*A film of many shots*) and `references/libraries.md`.
-- `src/claude/src/pebbles/Pair.tsx` (contours, soul strike), `RedBag.tsx` (line recipes), `film.ts` and `voiceLines.ts` (how time and voice are kept).
-- `src/claude/src/pot/`: `film.ts` (shots, lengths, voice cues of version 4), `Animatic.tsx` (cards under the voice, both cuts), `Turn.tsx` (the turn), `sketch.tsx` (shapes).
-- `tools/voice-over.py` + `tools/lines-02.json`: Kokoro placeholder voice; `tools/cut-voice.py`: cuts one final take into lines.
+- `src/claude/src/pot/film.ts`: shot lengths (`SHOTS`, `AT`) and voice cues (`LINES`, `c07` / `c07f`). The clock of the film.
+- `src/claude/src/pot/Batch1.tsx`: the whole film. `Call` holds AIM / SLAP; the SUBSCRIBE caption and the filter `l.cut !== "follow"` near the end are hard-coded. `src/Root.tsx`: `PotDraft`.
+- `src/claude/src/pot/Turn2.tsx`: the red turn. `src/claude/scripts/prep-pot-b1.py`: all picture layers.
+- `tools/lines-02.json`, `tools/voice-over.py` (placeholder), `tools/cut-voice.py` (one take into lines).
+- `prompts/2026-12-16-pebbles-voice-elevenlabs.md`: how the voice of 01 was ordered. `src/claude/audio/`: the mix of 01.
+- `ideas/2026-12-21-pot-script-v4.md`: the script (its times are older than `film.ts`).
 
 ## How
-- In `src/claude/`: `npx remotion bundle src/index.ts --out-dir=build`, `pnpm lint`; still `npx remotion still build <Comp> out/x.png --frame=N`; draft `npx remotion render build <Comp> out/x.mp4 --scale=0.5 --codec=h264 --crf=20`.
-- Placeholder voice (from `src/claude/`): `~/tools/kokoro/.venv/bin/python -I ../../tools/voice-over.py ../../tools/lines-02.json public/voice 1.1`.
-- Animatic: `npx remotion render build PotAnimatic out/v4/pot-v4-animatic-subscribe-half.mp4 --scale=0.5 --codec=h264 --crf=20` (and `PotAnimaticFollow`).
+- In `src/claude/`: `pnpm -s lint`; `npx remotion bundle src/index.ts --out-dir=build`; `npx remotion render build PotDraft out/b1/x.mp4 --scale=0.5 --codec=h264 --crf=20` (about 25 s, `--frames=a-b` for a part); still: `npx remotion still build PotDraft out/b1/x.png --frame=N --scale=0.5`.
+- Layers: `uv run -q --with pillow --with numpy --with scipy python scripts/prep-pot-b1.py`.
 
 ## Next
-1. Shots in batches of 3–4 from the canon sheets (`pot-props-sheet-clean-b.png`, `pot-poses-sheet-clean.png`, cast `s4d`), first batch 0–7 s (promise, moon and dawn, refusal, the watched lamp): the zone where viewers leave.
-2. The king's coin-lift hand: open palm or regenerated in the shot request (BRIEF 2026-12-21).
-3. Open: the hidden object of the next parable in the climb.
+1. The text and settings for the owner's ElevenLabs take (all lines, both "subscribe" and "follow").
+2. Cut it, fit `LINES` and the cuts to it; the paw lands on the word in each version (placeholder: "subscribe" 1.56 s, "follow" 1.26 s for the whole line).
+3. The FOLLOW switch as a prop and a second composition. 4. ASMR sound and the mix. 5. Full renders of both cuts. Publishing only on the owner's word.
 
 ## Traps
-- Codex copies every wrong detail of a sheet: clean it first. Two takes of a detail, then change the approach.
-- Codex plates start their frame at about 25 % of the height: scale the plate, do not extend it.
-- `public/f*/` and `public/voice/` are git-ignored: rerun the prep scripts after a fresh checkout.
-- A raster zoom past about 1.3 is soft; a still hold reads dead (keep something breathing).
-- Do not push `claude/parables-concept-frames-3ca41e` (local paths in its history). No local user paths in saved prompts.
-- To the owner: text in Ukrainian first, images by PNG path, Codex tasks as one ready message.
+- c04 lasts 1.63 s in a 1.5 s shot: it starts 0.05 s early and c05 0.12 s late. Check overlaps after every change of length.
+- `public/pot/`, `public/voice/`, `out/`, `build/` are git-ignored: they exist only in this worktree.
+- zsh does not split `$VAR` in loops. The agent cannot hear: measure, say so, let the owner listen.
+- To the owner: Ukrainian, short; Codex tasks as one ready message with the full repo path; saved prompts say `<repo>`.
+- Do not push `claude/parables-concept-frames-3ca41e` (local paths in its history); run `scripts/check-branch.sh` before any push.
