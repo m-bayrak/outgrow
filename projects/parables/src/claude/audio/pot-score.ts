@@ -271,21 +271,20 @@ export const buildScore = (only?: (group: string) => boolean) => {
     for (let k = 1; k < 10; k++) wire(h + 0.06 + 0.46 * (1 - Math.sqrt(1 - k / 10)), 1900 + 90 * k, -31, 0, 0.025);
     cue(h + 0.06, "The measure from the fire to the pot", "chalk drawn upwards past its marks, the fire below");
     const l = t + BEAT.SAME;
-    lake(l, AT.spoon - l + 0.05, -24, 0.05, 0.1);
+    lake(l, AT.spoon - l + 0.05, -40, 0.05, 0.3); // barely there: louder it was heard as a rustle after the words (owner)
     put(l + 0.02, norm(scratch({ seconds: 0.28, seed: seed++, tone: 2300 })), -24, 0.1);
     wire(l + 0.3, 2450, -22, 0.4, 0.35);
-    cue(l + 0.02, "The same measure over the lake touches the lamp", "a shorter chalk stroke, a fingernail on the lantern's glass, water");
+    cue(l + 0.02, "The same measure over the lake touches the lamp", "a shorter chalk stroke, a fingernail on the lantern's glass");
   }
 
   if (want("coin")) {
     seed = 7373;
     const t = AT.spoon;
-    fire(t, 0.72, -31, 0.3, 0.05, 0.3);
-    cloth(t + 0.12, 0.3, -24, 0.2, 800);
+    fire(t, 0.72, -42, 0.3, 0.05, 0.3); // no robes here: the glint comes out of the quiet (owner)
     const p = t + BEAT.PAYS;
-    cloth(p, 0.26, -20, 0.1, 1000);
+    seed = 7380;
     glint(p + 0.184, -21, 0.15);
-    cue(p, "He takes out the coin, looking away; it glints", "robe, then two crystal edges touching");
+    cue(p, "He takes out the coin, looking away; it glints", "two crystal edges touching, out of the quiet");
     const c = AT.coin;
     const s = c + BEAT.LAND;
     cue(c, "The coin falls", "nothing, a quarter of a second");
