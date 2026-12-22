@@ -361,3 +361,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Shot 11: the lake 0.6 s, the shout 0.7 s (owner).
 - Shot 11: the lake 0.65 s, the shout 0.65 s (owner).
 - Request to Codex for text-only ideas for a ~0.6 s insert inside shot 5 (the cat by the lamp): `prompts/2026-12-22-pot-shot-05-insert-ideas-codex.md`.
+- The shot 5 insert goes AFTER the cat, not between two cat views (owner): cat 1.2 s, insert 0.6 s, then the nod; the request is corrected.
