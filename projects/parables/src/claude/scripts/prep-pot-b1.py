@@ -32,7 +32,7 @@ def opened(p):
 load = lambda p: np.asarray(opened(p)).astype(float)
 save = lambda a, p: Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(D + p)
 
-for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-05-globe.png", "s5g.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08a-dinner-before-3.png", "s8a-before.png"), ("pot-shot-09-call.png", "s9.png"), ("pot-shot-10-glasses.png", "s10.png"), ("pot-shot-10-before-2.png", "s10-before.png"), ("pot-shot-11-too-far.png", "s11.png"), ("pot-shot-12-punch.png", "s12.png"), ("pot-shot-13-spoon.png", "s13.png"), ("pot-shot-13b-pays.png", "s13b.png"), ("pot-shot-11-before.png", "s11-before.png"), ("pot-shot-11-insert-lake.png", "s11-lake.png"), ("pot-shot-08b-rope-2.png", "s8b.png")]:
+for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-05-globe.png", "s5g.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08a-dinner-before-3.png", "s8a-before.png"), ("pot-shot-09b-aim.png", "s9b.png"), ("pot-shot-09c-slap.png", "s9c.png"), ("pot-shot-10-glasses.png", "s10.png"), ("pot-shot-10-before-2.png", "s10-before.png"), ("pot-shot-11-too-far.png", "s11.png"), ("pot-shot-12-punch.png", "s12.png"), ("pot-shot-13-spoon.png", "s13.png"), ("pot-shot-13b-pays.png", "s13b.png"), ("pot-shot-11-before.png", "s11-before.png"), ("pot-shot-11-insert-lake.png", "s11-lake.png"), ("pot-shot-08b-rope-2.png", "s8b.png")]:
     opened(src).save(D + dst)
 
 # dawn: its canopy top is a blurred smear. Put the night plate's crisp canopy over it (the two line up),
@@ -226,3 +226,15 @@ fill[np.sqrt(((fill - wall) ** 2).sum(-1)) > 30] = wall
 g[gone] = fill[gone]
 save(g, "s12a-plate.png")
 print("s12a hand", int(hand.sum()))
+
+# SHOT 9: the spider on its thread as a layer, painted out of the plate
+w = load("pot-shot-09-wait-4.png")
+near = (X > 866) & (X < 948) & (Y > 70) & (Y < 622)
+spider = near & (w.sum(-1) < 150)
+save(np.dstack([w, nd.gaussian_filter(nd.binary_dilation(spider, iterations=1).astype(float), 0.7) * 255]), "s9-spider.png")
+gone = nd.binary_dilation(spider, iterations=5)
+idx = nd.distance_transform_edt(gone, return_distances=False, return_indices=True)
+near = w[idx[0], idx[1]]
+w[gone] = np.dstack([nd.gaussian_filter(near[..., k], 5) for k in range(3)])[gone]
+save(w, "s9-wait.png")
+print("s9 spider", int(spider.sum()))

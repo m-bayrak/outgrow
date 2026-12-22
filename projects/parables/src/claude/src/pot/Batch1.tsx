@@ -338,18 +338,50 @@ const Room: React.FC<{ u: number; src?: string; at?: number; children?: React.Re
   );
 };
 
-// Batch 3, full bleed. SHOT 9: the call; "SUBSCRIBE" written on the notice, the cat asleep by the fire
-const Call: React.FC<{ t: number }> = ({ t }) => (
-  <Room u={t} src="s9.png" at={AT.call}>
-    <div style={{ position: "absolute", left: 128, top: 960, width: 124, textAlign: "center", fontFamily: "serif", fontWeight: 700, fontSize: 19, lineHeight: 1.25, color: "#5a1a14", opacity: span(t, 0.15, 0.4) }}>
-      ROYAL
-      <br />
-      NOTICE
-      <br />
-      <span style={{ fontSize: 15 }}>subscribe</span>
+// SHOT 9: the call as part of the waiting. "Meanwhile": the king has been waiting for ages, a spider comes down.
+// "subscribe": the cat aims and slaps the wax seal like a button; the caption lands with the slap.
+const AIM = 0.75;
+const SLAP = 0.95;
+const SEAL: [number, number] = [781, 1117];
+const Call: React.FC<{ t: number }> = ({ t }) => {
+  if (t < AIM) {
+    const drop = lerp(-260, 70, easeOut(span(t, 0, 0.6))) + 9 * Math.sin(t * 16) * Math.exp(-t * 2);
+    return (
+      <div style={{ position: "absolute", inset: 0, transform: `translateY(-75px) scale(${1.01 + 0.05 * ease(span(t, 0, AIM))})`, transformOrigin: "330px 850px" }}>
+        <Plate src="s9-wait.png" />
+        <div style={{ position: "absolute", inset: 0, transform: `translateY(${drop}px) rotate(${0.8 * Math.sin(t * 7)}deg)`, transformOrigin: "906px 0px" }}>
+          <Plate src="s9-spider.png" />
+        </div>
+        <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+          {Array.from({ length: 22 }, (_, i) => (
+            // dust hanging in the air
+            <circle key={i} cx={80 + 900 * hash(i + 700) + 14 * Math.sin(t * 2 + i)} cy={430 + 900 * hash(i + 730) + 26 * t * (0.5 + hash(i + 760))} r={2 + 3 * hash(i + 790)} fill="#f3dcae" opacity={0.25 + 0.3 * hash(i + 810)} />
+          ))}
+        </svg>
+      </div>
+    );
+  }
+  const u = t - SLAP;
+  const hit = u >= 0;
+  const jolt = hit ? Math.exp(-u * 13) : 0;
+  const back = hit ? 0 : ease(span(t, AIM, SLAP)); // a breath in before the blow
+  const ring = easeOut(span(u, 0, 0.32));
+  return (
+    <div style={{ position: "absolute", inset: 0, transform: `translate(${14 * jolt * Math.sin(u * 80) - 8 * back}px, ${75 + 10 * jolt * Math.cos(u * 95)}px) scale(${1.02 + 0.015 * back + 0.05 * jolt})`, transformOrigin: `${SEAL[0]}px ${SEAL[1]}px` }}>
+      <Plate src={hit ? "s9c.png" : "s9b.png"} />
+      {hit && (
+        <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+          <circle cx={SEAL[0]} cy={SEAL[1]} r={lerp(140, 330, ring)} fill="none" stroke="#ff6a00" strokeWidth={lerp(26, 2, ring)} opacity={1 - ring} />
+          {Array.from({ length: 14 }, (_, i) => {
+            const a = (i / 14) * 6.283 + 0.2;
+            const r0 = lerp(160, 300 + 60 * hash(i + 850), ring);
+            return <line key={i} x1={SEAL[0] + Math.cos(a) * r0} y1={SEAL[1] + Math.sin(a) * r0} x2={SEAL[0] + Math.cos(a) * (r0 + 46 * (1 - ring))} y2={SEAL[1] + Math.sin(a) * (r0 + 46 * (1 - ring))} stroke="#ff6a00" strokeWidth={9} strokeLinecap="round" opacity={ring < 1 ? 1 : 0} />;
+          })}
+        </svg>
+      )}
     </div>
-  </Room>
-);
+  );
+};
 
 // SHOT 10: the girl holds the glasses, then a hard swap: they are on the pot, and it sways on its rope.
 // SHOT 10B: the pot's own look down through the lens: it finds its focus, and the tiny fire falls away from us.
@@ -718,7 +750,7 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
           <Caption text="*BEING WARM*" y={228} size={104} />
         </>
       )}
-      {t >= AT.call && t < AT.glasses && (
+      {t >= AT.call + SLAP && t < AT.glasses + ON && ( // stays over the first pose of the next shot, to be read
         <>
           <Caption text="SUBSCRIBE" y={120} size={104} />
           <Caption text="*A NEW STORY EVERY WEEK*" y={240} size={58} />
