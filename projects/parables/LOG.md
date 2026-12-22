@@ -363,3 +363,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Request to Codex for text-only ideas for a ~0.6 s insert inside shot 5 (the cat by the lamp): `prompts/2026-12-22-pot-shot-05-insert-ideas-codex.md`.
 - The shot 5 insert goes AFTER the cat, not between two cat views (owner): cat 1.2 s, insert 0.6 s, then the nod; the request is corrected.
 - Shot 5B: Codex's ten ideas weighed; proposed no. 8, the radiator with a pipe to the lamp (the father warms his palms as the cat did). Request: `prompts/2026-12-22-pot-shot-05b-radiator-codex.md`. Waits for the owner's word and the image.
+- Shot 5B in the draft: `pot-shot-05b-radiator.png` at 8.2–8.8 s after the cat (cat 1.2 s, its push now ends at 1.2 s). Owner's concern: a working radiator may prove the king right. Proposed fix: the same radiator frozen solid (also restores a missing finger): `prompts/2026-12-22-pot-shot-05b-frozen-codex.md`.

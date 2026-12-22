@@ -195,14 +195,20 @@ const Warmth: React.FC<{ t: number }> = ({ t }) => {
     </svg>
   );
 };
-const Lamp: React.FC<{ t: number }> = ({ t }) => (
-  <>
-    <div style={{ position: "absolute", inset: 0, transform: `scale(${1.16 * (1 + 0.7 * ease(span(t, 0, 1.8)))})`, transformOrigin: "660px 930px" }}>
+// SHOT 5B, the insert: the king's version of the night, a radiator piped to the lamp; the father warms his palms as
+// the cat did. Full bleed, almost still: 0.6 s is only enough to read the joke.
+const RADIATOR = 1.2; // seconds into the lamp shot
+const Lamp: React.FC<{ t: number }> = ({ t }) =>
+  t < RADIATOR ? (
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${1.16 * (1 + 0.7 * ease(span(t, 0, RADIATOR)))})`, transformOrigin: "660px 930px" }}>
       <Plate src="s5.png" />
       <Warmth t={t} />
     </div>
-  </>
-);
+  ) : (
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${1 + 0.02 * span(t, RADIATOR, 1.8)})`, transformOrigin: "540px 1000px" }}>
+      <Plate src="s5b.png" />
+    </div>
+  );
 
 // SHOT 6: the court nods; a short push on the girl
 const Nod: React.FC<{ t: number }> = ({ t }) => <Framed src="s6.png" s={1 + 0.06 * span(t, 0, 0.6)} ox={340} oy={900} />;
