@@ -101,10 +101,10 @@ export const buildScore = (only?: (group: string) => boolean, samples: { wind?: 
       put(t, norm(shape(deep, swell)), gain, pan + w, 0.25);
     });
   };
-  /** A real recording (stereo), softened at the top so that it does not rustle under the voice, faded in and out. */
-  const recording = (t: number, d: number, x: Stereo, gain: number, a: number, b: number) => {
+  /** A real recording (stereo), softened at the top so that it does not rustle under the voice, and shaped by `env`. */
+  const recording = (t: number, d: number, x: Stereo, gain: number, env: (u: number) => number) => {
     const n = Math.min(Math.round(d * SR), x.L.length);
-    const [l, r] = [x.L, x.R].map((c) => shape(onePole(svf(c.slice(0, n), 90, 0.7, "high"), 3500), (u) => Math.sin((Math.PI / 2) * gate(u, n / SR, a, b)) ** 2));
+    const [l, r] = [x.L, x.R].map((c) => shape(onePole(svf(c.slice(0, n), 90, 0.7, "high"), 3500), env));
     const p = Math.max(...[l, r].map((c) => c.reduce((m, v) => Math.max(m, Math.abs(v)), 0)));
     dry.addStereo(t, l, r, db(gain) / p);
   };
@@ -136,8 +136,11 @@ export const buildScore = (only?: (group: string) => boolean, samples: { wind?: 
     seed = 9000;
     const t = AT.promise;
     // no water here (owner): a recorded wind (references/REFERENCES.md), kept low so that it is not a rustle under the first words
-    if (samples.wind) recording(t, 3.2, samples.wind, -20, 0.5, 0.7);
-    cue(t, "The night over the lake", "a real light wind in a Swedish wood");
+    // three gusts, [middle, half width, strength], in the narrator's small gaps; almost nothing between them (owner)
+    const gusts = [[0.82, 0.42, 1], [1.92, 0.45, 0.75], [2.78, 0.4, 0.9]];
+    const blow = (u: number) => gusts.reduce((s, [m, w, g]) => s + (Math.abs(u - m) < w ? g * Math.cos((Math.PI / 2) * ((u - m) / w)) ** 2 : 0), 0.12 * gate(u, 3.2, 0.3, 0.3));
+    if (samples.wind) recording(t, 3.2, samples.wind, -24, blow);
+    cue(t, "The night over the lake", "a real light wind in a Swedish wood, three soft gusts");
     seed = 9005;
     glint(t + 0.42, -25, 0.05);
     cue(t + 0.42, "The coin in the king's fingers glints", "two crystal edges touching");
