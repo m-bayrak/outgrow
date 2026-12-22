@@ -119,12 +119,13 @@ export const buildScore = (only?: (group: string) => boolean) => {
   if (want("promise")) {
     seed = 9000;
     const t = AT.promise;
-    lake(t, AT.dawn, -31, 0.4, 0.1);
+    // no water and no air here: under the first words they were heard as a rustle (owner)
+    seed = 9005;
     glint(t + 0.42, -25, 0.05);
-    cue(t + 0.42, "The coin in the king's fingers glints", "two crystal edges touching, over the night air");
-    slosh(t + 1.0, 0.7, -24, -0.1);
+    cue(t + 0.42, "The coin in the king's fingers glints", "two crystal edges touching");
+    seed = 9008;
     [1.32, 1.78, 1.86].forEach((d, k) => ice(t + d, 2150 + 330 * k, -27 - k, 0.45 - 0.5 * k));
-    cue(t + 1.0, "The father in the lake", "water moving round him, ice ticking");
+    cue(t + 1.32, "The father in the lake", "ice ticking, three times");
     rim(t + 2.4, 0.95, 1047, -30);
     cue(t + 2.4, "The coin becomes the moon", "a wet fingertip on the rim of a glass");
   }
@@ -132,7 +133,7 @@ export const buildScore = (only?: (group: string) => boolean) => {
   if (want("dawn")) {
     seed = 9100;
     const t = AT.dawn;
-    lake(t, AT.refusal - t + 0.05, -33, 0.05, 0.1);
+    lake(t, AT.refusal - t + 0.05, -33, 0.6, 0.1);
     [0.52, 0.6, 0.71, 0.76, 0.88].forEach((d, k) => ice(t + d, 3100 + 270 * ((k * 2) % 5), -28 - (k % 2) * 3, 0.15 * (k % 2 ? 1 : -1)));
     cue(t + 0.52, "Dawn; he still stands", "frost letting go, five fine ticks");
   }
