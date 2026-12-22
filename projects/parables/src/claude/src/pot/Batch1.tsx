@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { Floating } from "../pebbles/RulesWink";
-import { AT, Cut, LINES, POT_FRAMES } from "./film";
+import { AT, BEAT, Cut, LINES, POT_FRAMES } from "./film";
 import { Caption, clamp, ease, easeOut, lerp, span } from "./sketch";
 import { TurnScene2 } from "./Turn2";
 
@@ -34,6 +34,8 @@ const Snow: React.FC<{ t: number; n?: number; hole?: Hole }> = ({ t, n = 70, hol
     })}
   </svg>
 );
+
+const { AIM, SLAP, ON, LOOK, SHOUT, LAKE, OH, SAME, PAYS, LAND, TOSS } = BEAT;
 
 // SHOT 1: the coin between the king's thumb and index finger
 const COIN = { x: 548, y: 802, d: 220 };
@@ -340,8 +342,6 @@ const Room: React.FC<{ u: number; src?: string; at?: number; children?: React.Re
 
 // SHOT 9: the call as part of the waiting. "Meanwhile": the king has been waiting for ages, a spider comes down.
 // "subscribe": the cat aims and slaps the wax seal like a button; the caption lands with the slap.
-const AIM = 0.75;
-const SLAP = 0.95;
 const SEAL: [number, number] = [781, 1117];
 const Call: React.FC<{ t: number }> = ({ t }) => {
   if (t < AIM) {
@@ -385,8 +385,6 @@ const Call: React.FC<{ t: number }> = ({ t }) => {
 
 // SHOT 10: the girl holds the glasses, then a hard swap: they are on the pot, and it sways on its rope.
 // SHOT 10B: the pot's own look down through the lens: it finds its focus, and the tiny fire falls away from us.
-const ON = 0.37;
-const LOOK = 0.75;
 const Glasses: React.FC<{ t: number }> = ({ t }) => {
   if (t >= LOOK) return <Look u={t - LOOK} />;
   const u = t - ON;
@@ -451,8 +449,6 @@ const Look: React.FC<{ u: number }> = ({ u }) => {
 
 // SHOT 11: the king rises (s11-before), and on "too far" a hard swap to the shout with a jolt; the lanterns
 // swing from the shout and the spoon trembles with rage. Lanterns and spoon are cut out of s11 (prep-pot-b1.py).
-const SHOUT = 0.4;
-const LAKE = 0.95; // the insert: the king in the father's icy lake, his own logic turned on him (0.65 s)
 const HAS_BEFORE = true;
 const Swing: React.FC<{ src: string; px: number; py: number; deg: number }> = ({ src, px, py, deg }) => (
   <div style={{ position: "absolute", inset: 0, transform: `rotate(${deg}deg)`, transformOrigin: `${px}px ${py}px` }}>
@@ -489,8 +485,6 @@ const TooFar: React.FC<{ t: number }> = ({ t }) => {
 
 // SHOT 12: the punch line in three. "Oh.": the girl raises one finger. "Distance": a measure is drawn from the fire to
 // the pot. "matters?": the same measure swings over the lake and lies between the father and the lamp.
-const OH = 0.65;
-const SAME = 1.43;
 const PunchLine: React.FC<{ a: [number, number]; b: [number, number]; w?: number }> = ({ a, b, w = 1 }) => {
   const len = Math.max(1, Math.hypot(b[0] - a[0], b[1] - a[1]));
   const nx = -(b[1] - a[1]) / len;
@@ -593,7 +587,6 @@ const Dinner: React.FC<{ t: number }> = ({ t }) =>
   );
 
 // SHOT 13: the king looks at his own spoon and understands; a hard swap, and he pays, looking away
-const PAYS = 0.45;
 const CANDLES: [number, number][] = [[320, 680], [352, 650], [382, 680], [700, 690], [732, 650], [766, 680]];
 const Spoon: React.FC<{ t: number }> = ({ t }) => {
   const u = t - PAYS;
@@ -620,8 +613,6 @@ const Spoon: React.FC<{ t: number }> = ({ t }) => {
 
 // SHOT 14: the coin falls into the father's wet palm, rests, and is tossed up to the very place where frame 0 holds
 // it: same size, same night, same snow, so the film closes on the coin.
-const LAND = 0.24;
-const TOSS = 0.92;
 const LAST = 77 / 60; // the last frame of the shot
 const PALM = { x: 640, y: 1392, d: 215, flat: 0.62 };
 const Paid: React.FC<{ t: number }> = ({ t }) => {

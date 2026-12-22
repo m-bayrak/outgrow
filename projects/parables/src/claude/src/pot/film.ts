@@ -30,6 +30,21 @@ for (const s of SHOTS) {
 }
 export const POT_FRAMES = n;
 
+// moments inside the shots, in seconds from the start of their shot; the picture and the sound both read them
+export const BEAT = {
+  AIM: 0.75, // call: the cat takes aim
+  SLAP: 0.95, // call: the paw on the seal
+  ON: 0.37, // glasses: on the pot
+  LOOK: 0.75, // glasses: the pot's look down through the lens
+  SHOUT: 0.4, // tooFar: the king shouts
+  LAKE: 0.95, // tooFar: the insert, the king in the father's icy lake, his own logic turned on him (0.65 s)
+  OH: 0.65, // punch: "Oh." ends, the hall with the measure
+  SAME: 1.43, // punch: the lake with the same measure
+  PAYS: 0.45, // spoon: the king takes out the coin
+  LAND: 0.24, // coin: into the palm
+  TOSS: 0.92, // coin: up again, into frame 0
+};
+
 // `at` in film seconds. c07 / c07f are the call of the two cuts.
 export const LINES: { id: string; at: number; text: string; cut?: Cut }[] = [
   { id: "c01", at: 0.05, text: "The king promised gold for one night in ice." },
