@@ -360,3 +360,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Shot 11 insert (owner chose Codex's idea 1 of 8): the king in the father's icy lake, `pot-shot-11-insert-lake.png`, matched to the shout pose; shot 11 is now rise 0.5 s, shout 0.8 s, lake 0.5 s, then the punch line. Ideas request: `prompts/2026-12-22-pot-shot-11-insert-ideas-codex.md`; previews `pot-shot-11-insert-idea-1..3.png` stay in the main checkout (not used).
 - Shot 11: the lake 0.6 s, the shout 0.7 s (owner).
 - Shot 11: the lake 0.65 s, the shout 0.65 s (owner).
+- Request to Codex for text-only ideas for a ~0.6 s insert inside shot 5 (the cat by the lamp): `prompts/2026-12-22-pot-shot-05-insert-ideas-codex.md`.
