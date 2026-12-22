@@ -1,5 +1,5 @@
 // The mix of "The pot above the fire": effects from pot-score.ts with the voice, one file per cut.
-//   node audio/render-pot.mjs [subscribe|follow]  → public/voice/pot-mix-<cut>.wav (mastered) and out/pot-sfx-<cut>.wav
+//   node audio/render-pot.mjs [subscribe|follow] [a|b|c: the lake]  → public/voice/pot-mix-<cut>.wav (mastered) and out/pot-sfx-<cut>.wav
 //   node audio/render-pot.mjs --map               → the sound map as a Markdown table
 // Deterministic: the same code and voice files always write the same bytes.
 
@@ -41,7 +41,7 @@ if (args[0] === "--map") {
 
 /** The effects with their room; what rings past the end is folded onto the start, so the loop has no seam. */
 const effects = () => {
-  const { dry, send } = buildScore();
+  const { dry, send } = buildScore(undefined, args[1]);
   dry.add(reverb(send, { size: 0.82, damp: 0.4, predelay: 0.015 }), WET);
   const out = new Bus(DURATION);
   for (const c of ["L", "R"]) for (let i = 0; i < dry.length; i++) out[c][i % out.length] += dry[c][i];

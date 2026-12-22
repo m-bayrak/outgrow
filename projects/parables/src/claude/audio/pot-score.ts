@@ -21,7 +21,7 @@ const hump = (t: number, d: number) => Math.sin(Math.PI * clamp(t / d, 0, 1));
 /** 0 → 1 → 0 with soft edges of `a` and `b` seconds, for beds. */
 const gate = (t: number, d: number, a: number, b: number) => clamp(t / a, 0, 1) * clamp((d - t) / b, 0, 1);
 
-export const buildScore = (only?: (group: string) => boolean) => {
+export const buildScore = (only?: (group: string) => boolean, water = "a") => {
   const dry = new Bus(DURATION + TAIL);
   const send = new Bus(DURATION + TAIL);
   const cues: Cue[] = [];
@@ -92,28 +92,33 @@ export const buildScore = (only?: (group: string) => boolean) => {
     put(t, norm(shape(x, (u) => (u / d) ** 0.6 * (1 - u / d) ** 1.3)), gain, pan, 0.2);
     grains(t + 0.05, d, (u) => 260 * hump(u, d), gain + 4, 1500, 0.7);
   };
-  /** Cold water lapping, without any noise: many tiny air bubbles, each a short tone that rises a little as it closes. */
-  const ripple = (t: number, d: number, count: number, gain: number, pan = 0) => {
-    const r = rng(seed++);
-    const u = () => (r() + 1) / 2;
-    const L = new Float64Array(Math.round((d + 0.15) * SR));
-    const R = new Float64Array(L.length);
-    for (let k = 0; k < count; k++) {
-      const at = d * (0.5 + 0.5 * (u() + u() - 1)); // most of them in the middle of the lap
-      const f = 520 * 2 ** (2.1 * u()); // 520–2230 Hz
-      const t60 = 0.03 + 34 / f;
-      const a = (0.3 + 0.7 * u()) * (700 / f) ** 0.5;
-      const p = clamp(pan + 0.6 * r(), -1, 1);
-      let ph = 0;
-      for (let i = 0, i0 = Math.round(at * SR); i < t60 * SR && i0 + i < L.length; i++) {
-        ph += (2 * Math.PI * f * (1 + (0.12 * i) / (t60 * SR))) / SR;
-        const v = a * Math.sin(ph) * adEnv(i, 0.003, t60);
-        L[i0 + i] += v * Math.cos(((p + 1) * Math.PI) / 4);
-        R[i0 + i] += v * Math.sin(((p + 1) * Math.PI) / 4);
+  /** The cold lake, three takes for the owner to choose from; `d` is one wave. Nothing above ~1 kHz, where water turns into a rustle. */
+  const wave = (t: number, d: number, gain: number, pan = 0) => {
+    const swell = (u: number) => (u < 0.35 * d ? Math.sin((Math.PI / 2) * (u / (0.35 * d))) ** 2 : Math.cos((Math.PI / 2) * clamp((u - 0.35 * d) / (0.65 * d), 0, 1)) ** 2);
+    const dark = (fc: number) => onePole(onePole(onePole(svf(noise(d, seed++), 140, 0.7, "high"), fc), fc), fc);
+    [-0.35, 0.35].forEach((w) => {
+      if (water === "a") {
+        // one deep, slow swell against the body
+        put(t, norm(shape(dark(420), swell)), gain, pan + w, 0.25);
+      } else if (water === "b") {
+        // the same water moved by a hand under the surface: the swell trembles, a few low round bubbles
+        const x = shape(dark(520), (u) => swell(u) * (0.55 + 0.45 * Math.sin(2 * Math.PI * (5 + 3 * w) * u + 9 * w) ** 2));
+        put(t, norm(x), gain, pan + w, 0.25);
+        const r = rng(seed++);
+        for (let k = 0; k < 4; k++) {
+          const f = 330 + 150 * r();
+          put(t + d * (0.45 + 0.35 * r()), norm(shape(Float64Array.from({ length: Math.round(0.14 * SR) }, (_, i) => Math.sin((2 * Math.PI * f * i * (1 + 0.04 * (i / (0.14 * SR)))) / SR)), (u) => hump(u, 0.14) ** 2 * Math.exp(-u * 14))), gain - 9, pan + 1.5 * w, 0.3);
+        }
+      } else {
+        // water running under ice: a few narrow wandering tones in place of a hiss
+        const x = new Float64Array(Math.round(d * SR));
+        [310, 455, 640, 870].forEach((f, k) => {
+          const y = svf(noise(d, seed++), (i) => f * (1 + 0.16 * Math.sin((i / SR) * (7 + 2.3 * k) + 2 * k + 5 * w)), 14, "band");
+          for (let i = 0; i < x.length; i++) x[i] += (y[i] / (1 + 0.5 * k)) * (0.5 + 0.5 * Math.sin((i / SR) * (11 + 3 * k) + k));
+        });
+        put(t, norm(shape(x, swell)), gain, pan + w, 0.35);
       }
-    }
-    dry.addStereo(t, L, R, db(gain));
-    send.addStereo(t, L, R, db(gain) * 0.35);
+    });
   };
   /** Ice under strain: one tick and a thin tail. */
   const ice = (t: number, f: number, gain: number, pan = 0) =>
@@ -142,10 +147,10 @@ export const buildScore = (only?: (group: string) => boolean) => {
   if (want("promise")) {
     seed = 9000;
     const t = AT.promise;
-    // no noise here: under the first words it was heard as a rustle (owner). Water as separate small bubbles instead.
-    ripple(t + 0.1, 0.7, 20, -24, 0.2);
-    ripple(t + 0.98, 0.85, 34, -21, -0.1);
-    ripple(t + 2.05, 0.8, 18, -25, 0.25);
+    // no noise here: under the first words it was heard as a rustle (owner). The water stays low and dark.
+    wave(t + 0.05, 0.95, -23, 0.15);
+    wave(t + 0.9, 1.15, -19, -0.05);
+    wave(t + 1.95, 1.0, -23, 0.15);
     cue(t + 0.1, "The night lake", "cold water lapping in three small waves, the middle one round the father");
     seed = 9005;
     glint(t + 0.42, -25, 0.05);
