@@ -78,4 +78,5 @@
 
 | Source | Specific lesson (with time ranges) |
 | --- | --- |
+| [Soft Wind Ambience](https://freesound.org/people/cribbler/sounds/380379/) by cribbler, Freesound, CC0 (external, not stored) | The wind of the first shot of film 02: 13.4–16.8 s, softened above 3.5 kHz. |
 | `images/pot-shot-01-plate.png`, `pot-shot-01-coin.png`, `pot-shot-02-night-plate.png`, `pot-shot-02-dawn-plate.png`, `pot-shot-03-plate.png`, `pot-shot-04-plate.png` | Codex, 2026-12-21: full-bleed plates of batch 1 (shots 1–4) from the picks 1B, 2A, 2B, 3B, 4A; the coin apart, the moon and the king's hand in shot 3 removed. | Layers for `src/claude/src/pot/Batch1.tsx` via `scripts/prep-pot-b1.py`. The dawn plate's canopy top is blurred (patched in the prep). |

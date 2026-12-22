@@ -1,6 +1,8 @@
 // The mix of "The pot above the fire": effects from pot-score.ts with the voice, one file per cut.
 //   node audio/render-pot.mjs [subscribe|follow]  → public/voice/pot-mix-<cut>.wav (mastered) and out/pot-sfx-<cut>.wav
 //   node audio/render-pot.mjs --map               → the sound map as a Markdown table
+// The wind of the first shot is a recording (link in references/REFERENCES.md), cut from public/voice/raw/ with
+//   ffmpeg -ss 13.4 -t 3.4 -i 380379__cribbler__soft-wind-ambience.wav -af "volume=20dB,aresample=48000" -ac 2 -c:a pcm_s16le public/voice/wind.wav
 // Deterministic: the same code and voice files always write the same bytes.
 
 import { registerHooks } from "node:module";
@@ -41,15 +43,15 @@ if (args[0] === "--map") {
 
 /** The effects with their room; what rings past the end is folded onto the start, so the loop has no seam. */
 const effects = () => {
-  const { dry, send } = buildScore();
+  const { dry, send } = buildScore(undefined, { wind: readStereo("wind") });
   dry.add(reverb(send, { size: 0.82, damp: 0.4, predelay: 0.015 }), WET);
   const out = new Bus(DURATION);
   for (const c of ["L", "R"]) for (let i = 0; i < dry.length; i++) out[c][i % out.length] += dry[c][i];
   return out;
 };
 
-/** A 16-bit PCM mono WAV at 48 kHz. */
-const readVoice = (id) => {
+/** A 16-bit PCM WAV at 48 kHz, its samples as they lie in the file. */
+const readPcm = (id, channels) => {
   const b = readFileSync(resolve(root, `public/voice/${id}.wav`));
   let o = 12;
   let fmt;
@@ -58,12 +60,18 @@ const readVoice = (id) => {
     const name = b.toString("latin1", o, o + 4);
     if (name === "fmt ") fmt = [b.readUInt16LE(o + 10), b.readUInt32LE(o + 12), b.readUInt16LE(o + 22)];
     if (name === "data") {
-      if (`${fmt}` !== `1,${SR},16`) throw new Error(`${id}.wav: expected mono 48 kHz 16-bit, got ${fmt}`);
+      if (`${fmt}` !== `${channels},${SR},16`) throw new Error(`${id}.wav: expected ${channels} channel(s), 48 kHz 16-bit, got ${fmt}`);
       return Float64Array.from({ length: size >> 1 }, (_, i) => b.readInt16LE(o + 8 + 2 * i) / 32768);
     }
     o += 8 + size + (size & 1);
   }
   throw new Error(`${id}.wav: no data`);
+};
+
+const readVoice = (id) => readPcm(id, 1);
+const readStereo = (id) => {
+  const x = readPcm(id, 2);
+  return { L: x.filter((_, i) => i % 2 === 0), R: x.filter((_, i) => i % 2 === 1) };
 };
 
 const voice = new Bus(DURATION);

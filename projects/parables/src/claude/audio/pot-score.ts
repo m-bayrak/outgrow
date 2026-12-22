@@ -1,13 +1,14 @@
 // The sound score of "The pot above the fire". Every cue reads its time from src/pot/film.ts.
 //
 // ASMR: each thing sounds as its own material does close to the ear — a paw on wax, wire on clay, rope, cloth, chalk,
-// ice water, a small fire, a gold coin in a wet palm. No whistles, pops, gulps or voices. Nothing sounds in the last
+// ice water, a small fire, one recorded wind, a gold coin in a wet palm. No whistles, pops, gulps or voices. Nothing sounds in the last
 // quarter second before the coin lands. The coin's ring after the toss runs through the loop's seam into frame 0.
 // Each group starts from its own seed: a change in one leaves the approved sound of the others as it is.
 
 import { AT, BEAT, POT_FRAMES } from "../src/pot/film";
 import { Bus, SR, adEnv, clamp, crackle, db, knock, modal, noise, onePole, rng, scratch, shape, svf } from "./dsp";
 
+export type Stereo = { L: Float64Array; R: Float64Array };
 export type Cue = { t: number; event: string; sound: string };
 export const DURATION = POT_FRAMES / 60;
 const TAIL = 2.5; // s rendered past the end, folded onto the start
@@ -21,7 +22,7 @@ const hump = (t: number, d: number) => Math.sin(Math.PI * clamp(t / d, 0, 1));
 /** 0 → 1 → 0 with soft edges of `a` and `b` seconds, for beds. */
 const gate = (t: number, d: number, a: number, b: number) => clamp(t / a, 0, 1) * clamp((d - t) / b, 0, 1);
 
-export const buildScore = (only?: (group: string) => boolean) => {
+export const buildScore = (only?: (group: string) => boolean, samples: { wind?: Stereo } = {}) => {
   const dry = new Bus(DURATION + TAIL);
   const send = new Bus(DURATION + TAIL);
   const cues: Cue[] = [];
@@ -100,13 +101,12 @@ export const buildScore = (only?: (group: string) => boolean) => {
       put(t, norm(shape(deep, swell)), gain, pan + w, 0.25);
     });
   };
-  /** A light winter wind: soft noise in a narrow, slowly wandering band, so that it breathes and neither hisses nor whistles. */
-  const wind = (t: number, d: number, gain: number, a: number, b: number) => {
-    [-0.6, 0.6].forEach((pan, k) => {
-      const x = svf(noise(d, seed++), (i) => 430 + 130 * Math.sin((i / SR) * 1.7 + 0.8 * k) + 50 * Math.sin((i / SR) * 4.1 + 2 * k), 2.2, "band");
-      const soft = onePole(onePole(x, 900), 900);
-      put(t, norm(shape(soft, (u) => (0.55 + 0.45 * Math.sin(u * 2.4 - 0.9 + 0.5 * k) ** 2) * Math.sin((Math.PI / 2) * gate(u, d, a, b)) ** 2)), gain, pan, 0.2);
-    });
+  /** A real recording (stereo), softened at the top so that it does not rustle under the voice, faded in and out. */
+  const recording = (t: number, d: number, x: Stereo, gain: number, a: number, b: number) => {
+    const n = Math.min(Math.round(d * SR), x.L.length);
+    const [l, r] = [x.L, x.R].map((c) => shape(onePole(svf(c.slice(0, n), 90, 0.7, "high"), 3500), (u) => Math.sin((Math.PI / 2) * gate(u, n / SR, a, b)) ** 2));
+    const p = Math.max(...[l, r].map((c) => c.reduce((m, v) => Math.max(m, Math.abs(v)), 0)));
+    dry.addStereo(t, l, r, db(gain) / p);
   };
   /** Ice under strain: one tick and a thin tail. */
   const ice = (t: number, f: number, gain: number, pan = 0) =>
@@ -135,9 +135,9 @@ export const buildScore = (only?: (group: string) => boolean) => {
   if (want("promise")) {
     seed = 9000;
     const t = AT.promise;
-    // no water here (owner): only a soft wind, kept low so that it is not a rustle under the first words
-    wind(t, 3.2, -20, 0.5, 0.7);
-    cue(t, "The night over the lake", "a light winter wind");
+    // no water here (owner): a recorded wind (references/REFERENCES.md), kept low so that it is not a rustle under the first words
+    if (samples.wind) recording(t, 3.2, samples.wind, -20, 0.5, 0.7);
+    cue(t, "The night over the lake", "a real light wind in a Swedish wood");
     seed = 9005;
     glint(t + 0.42, -25, 0.05);
     cue(t + 0.42, "The coin in the king's fingers glints", "two crystal edges touching");
