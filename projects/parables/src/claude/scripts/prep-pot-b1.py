@@ -32,7 +32,7 @@ def opened(p):
 load = lambda p: np.asarray(opened(p)).astype(float)
 save = lambda a, p: Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(D + p)
 
-for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-05b-radiator.png", "s5b.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08a-dinner-before-3.png", "s8a-before.png"), ("pot-shot-09-call.png", "s9.png"), ("pot-shot-10-glasses.png", "s10.png"), ("pot-shot-11-too-far.png", "s11.png"), ("pot-shot-12-punch.png", "s12.png"), ("pot-shot-11-before.png", "s11-before.png"), ("pot-shot-11-insert-lake.png", "s11-lake.png"), ("pot-shot-08b-rope-2.png", "s8b.png")]:
+for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-05-globe.png", "s5g.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08a-dinner-before-3.png", "s8a-before.png"), ("pot-shot-09-call.png", "s9.png"), ("pot-shot-10-glasses.png", "s10.png"), ("pot-shot-11-too-far.png", "s11.png"), ("pot-shot-12-punch.png", "s12.png"), ("pot-shot-11-before.png", "s11-before.png"), ("pot-shot-11-insert-lake.png", "s11-lake.png"), ("pot-shot-08b-rope-2.png", "s8b.png")]:
     opened(src).save(D + dst)
 
 # dawn: its canopy top is a blurred smear. Put the night plate's crisp canopy over it (the two line up),
@@ -124,3 +124,20 @@ soft = np.dstack([nd.gaussian_filter(filled[..., k], 3) for k in range(3)])
 plate[cut] = soft[cut]
 save(plate, "s11-plate.png")
 print("s11 layers", int(cut.sum()))
+
+# SHOT 5: the fire-bird's two wings as layers over the globe picture with them painted out, so that they can beat
+g = load("pot-shot-05-globe.png")
+Y, X = np.mgrid[0:1920, 0:1080]
+fire = (g[..., 0] > 205) & (g[..., 0] - g[..., 2] > 95) & (Y > 876) & (Y < 921)
+hole = np.zeros((1920, 1080), bool)
+for name, x0, x1 in [("s5g-wing-l", 624, 660), ("s5g-wing-r", 674, 711)]:
+    lab, n = nd.label(fire & (X >= x0) & (X < x1))
+    m = lab == np.argmax(nd.sum(lab > 0, lab, range(1, n + 1))) + 1
+    m = nd.binary_dilation(nd.binary_fill_holes(m), iterations=1) & (X >= x0) & (X < x1)
+    save(np.dstack([g, nd.gaussian_filter(m.astype(float), 0.6) * 255]), name + ".png")
+    hole |= nd.binary_dilation(m, iterations=2) & (X >= x0) & (X < x1)
+glass = np.median(g[890:900, 655:660].reshape(-1, 3), axis=0)
+base = g.copy()
+base[hole] = glass
+save(base, "s5g-plate.png")
+print("s5 wings", int(hole.sum()), glass)

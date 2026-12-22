@@ -21,13 +21,15 @@ const hash = (i: number) => {
   const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;
   return x - Math.floor(x);
 };
-const Snow: React.FC<{ t: number; n?: number }> = ({ t, n = 70 }) => (
+type Hole = { x: number; y: number; r: number };
+const Snow: React.FC<{ t: number; n?: number; hole?: Hole }> = ({ t, n = 70, hole }) => (
   <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
     {Array.from({ length: n }, (_, i) => {
       const r = 2 + hash(i) * 4.5;
       const v = 40 + r * 18;
       const y = ((hash(i + 50) * 2100 + t * v) % 2100) - 90;
       const x = hash(i + 100) * 1080 + Math.sin(t * (0.6 + hash(i + 7)) + i) * 24;
+      if (hole && Math.hypot(x - hole.x, y - hole.y) < hole.r) return null;
       return <circle key={i} cx={x} cy={y} r={r} fill="#f6ead2" opacity={0.35 + hash(i + 3) * 0.45} />;
     })}
   </svg>
@@ -195,20 +197,93 @@ const Warmth: React.FC<{ t: number }> = ({ t }) => {
     </svg>
   );
 };
-// SHOT 5B, the insert: the king's version of the night, a radiator piped to the lamp; the father warms his palms as
-// the cat did. Full bleed, almost still: 0.6 s is only enough to read the joke.
-const RADIATOR = 1.2; // seconds into the lamp shot
-const Lamp: React.FC<{ t: number }> = ({ t }) =>
-  t < RADIATOR ? (
-    <div style={{ position: "absolute", inset: 0, transform: `scale(${1.16 * (1 + 0.7 * ease(span(t, 0, RADIATOR)))})`, transformOrigin: "660px 930px" }}>
-      <Plate src="s5.png" />
-      <Warmth t={t} />
-    </div>
-  ) : (
-    <div style={{ position: "absolute", inset: 0, transform: `scale(${1 + 0.02 * span(t, RADIATOR, 1.8)})`, transformOrigin: "540px 1000px" }}>
-      <Plate src="s5b.png" />
+// SHOT 5, the turn of the picture: a snow globe inside out. The flame flares into a fire-bird and a glass globe grows
+// out of the lantern; behind its edge the winter picture becomes the summer one (s5g). It stops at the water's edge:
+// the warmth is real, but it is sealed and small.
+const GLOBE = { x: 577, y: 971, r: 235, from: 0.4, to: 1.05 };
+const globeAt = (t: number) => {
+  const p = easeOut(span(t, GLOBE.from, GLOBE.to));
+  return { p, x: lerp(GLASS[0], GLOBE.x, p), y: lerp(GLASS[1], GLOBE.y, p), r: GLOBE.r * p };
+};
+const LAMP_O: [number, number] = [660, 930];
+const lampZoom = (t: number) => 1.16 * (1 + 0.62 * ease(span(t, 0, 1.6)));
+/** The globe on the screen, so that the snow of the film stays outside it. */
+const globeOnScreen = (t: number) => {
+  const g = globeAt(t);
+  const z = lampZoom(t);
+  return { x: LAMP_O[0] + (g.x - LAMP_O[0]) * z, y: LAMP_O[1] + (g.y - LAMP_O[1]) * z, r: g.r * z };
+};
+const Globe: React.FC<{ t: number }> = ({ t }) => {
+  if (t < GLOBE.from) return null;
+  const { p, x, y, r } = globeAt(t);
+  const done = span(t, GLOBE.to - 0.03, GLOBE.to + 0.1); // the painted rim takes over from the drawn one
+  const flare = Math.sin(Math.PI * span(t, GLOBE.from - 0.08, GLOBE.from + 0.34));
+  const beat = 0.8 + 0.2 * Math.cos((t - GLOBE.from) * 15); // the wings
+  const wing = (src: string, px: number) => (
+    <div style={{ position: "absolute", inset: 0, transform: `scaleX(${beat})`, transformOrigin: `${px}px 905px` }}>
+      <Plate src={src} />
     </div>
   );
+  return (
+    <>
+      <div style={{ position: "absolute", inset: 0, clipPath: `circle(${r + 26 * done}px at ${x}px ${y}px)` }}>
+        <div style={{ position: "absolute", inset: 0, clipPath: "inset(0 0 780px 0)" }}>
+          <Plate src="s5g-plate.png" />
+          {wing("s5g-wing-l.png", 660)}
+          {wing("s5g-wing-r.png", 674)}
+        </div>
+      </div>
+      <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+        <defs>
+          <radialGradient id="summer" gradientUnits="userSpaceOnUse" cx={GLASS[0]} cy={GLASS[1]} r={250}>
+            <stop offset="0%" stopColor="#ffc24d" stopOpacity={0.16} />
+            <stop offset="55%" stopColor="#ffb02e" stopOpacity={0.2} />
+            <stop offset="100%" stopColor="#ffb02e" stopOpacity={0.05} />
+          </radialGradient>
+          <radialGradient id="flare">
+            <stop offset="0%" stopColor="#fff3cf" stopOpacity={1} />
+            <stop offset="45%" stopColor="#ffb02e" stopOpacity={0.7} />
+            <stop offset="100%" stopColor="#ff6a00" stopOpacity={0} />
+          </radialGradient>
+          <clipPath id="air">
+            <circle cx={x} cy={y} r={Math.max(0, r - 5)} />
+          </clipPath>
+          <clipPath id="ground">
+            <rect x={0} y={0} width={1080} height={1134} />
+          </clipPath>
+        </defs>
+        <g clipPath="url(#ground)">
+          <g clipPath="url(#air)">
+            <rect x={300} y={700} width={560} height={450} fill="url(#summer)" opacity={0.85 + 0.15 * Math.sin(t * 9)} />
+            {Array.from({ length: 11 }, (_, i) => {
+              const a = hash(i + 400) * 6.283 + t * (1.1 + hash(i + 420) * 0.9);
+              const d = 70 + hash(i + 440) * 135;
+              return (
+                <ellipse
+                  key={i}
+                  rx={6}
+                  ry={3.4}
+                  fill={i % 3 ? "#e23a2e" : "#fff0cf"}
+                  opacity={0.95 * p}
+                  transform={`translate(${GLOBE.x + d * Math.cos(a)} ${GLOBE.y - 20 + d * 0.8 * Math.sin(a)}) rotate(${t * 260 + i * 57})`}
+                />
+              );
+            })}
+          </g>
+          <circle cx={x} cy={y} r={r} fill="none" stroke="#fdf6e6" strokeWidth={5} opacity={1 - done} />
+        </g>
+        <circle cx={GLASS[0]} cy={GLASS[1] - 6} r={40 + 95 * flare} fill="url(#flare)" opacity={flare} />
+      </svg>
+    </>
+  );
+};
+const Lamp: React.FC<{ t: number }> = ({ t }) => (
+  <div style={{ position: "absolute", inset: 0, transform: `scale(${lampZoom(t)})`, transformOrigin: `${LAMP_O[0]}px ${LAMP_O[1]}px` }}>
+    <Plate src="s5.png" />
+    {t < GLOBE.to && <Warmth t={t} />}
+    <Globe t={t} />
+  </div>
+);
 
 // SHOT 6: the court nods; a short push on the girl
 const Nod: React.FC<{ t: number }> = ({ t }) => <Framed src="s6.png" s={1 + 0.06 * span(t, 0, 0.6)} ox={340} oy={900} />;
@@ -387,7 +462,7 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
   const scene = (
     <AbsoluteFill style={{ background: "#0b2a2e" }}>
       <Shots f={f} />
-      {t < AT.nod && <Snow t={t} />}
+      {t < AT.nod && <Snow t={t} hole={t >= AT.lamp ? globeOnScreen(t - AT.lamp) : undefined} />}
     </AbsoluteFill>
   );
   return (
