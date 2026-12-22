@@ -21,7 +21,7 @@ const hump = (t: number, d: number) => Math.sin(Math.PI * clamp(t / d, 0, 1));
 /** 0 → 1 → 0 with soft edges of `a` and `b` seconds, for beds. */
 const gate = (t: number, d: number, a: number, b: number) => clamp(t / a, 0, 1) * clamp((d - t) / b, 0, 1);
 
-export const buildScore = (only?: (group: string) => boolean, water = "a") => {
+export const buildScore = (only?: (group: string) => boolean) => {
   const dry = new Bus(DURATION + TAIL);
   const send = new Bus(DURATION + TAIL);
   const cues: Cue[] = [];
@@ -92,32 +92,12 @@ export const buildScore = (only?: (group: string) => boolean, water = "a") => {
     put(t, norm(shape(x, (u) => (u / d) ** 0.6 * (1 - u / d) ** 1.3)), gain, pan, 0.2);
     grains(t + 0.05, d, (u) => 260 * hump(u, d), gain + 4, 1500, 0.7);
   };
-  /** The cold lake, three takes for the owner to choose from; `d` is one wave. Nothing above ~1 kHz, where water turns into a rustle. */
+  /** The cold lake (the owner's choice of three): one deep, slow swell; nothing above ~1 kHz, where water turns into a rustle. */
   const wave = (t: number, d: number, gain: number, pan = 0) => {
     const swell = (u: number) => (u < 0.35 * d ? Math.sin((Math.PI / 2) * (u / (0.35 * d))) ** 2 : Math.cos((Math.PI / 2) * clamp((u - 0.35 * d) / (0.65 * d), 0, 1)) ** 2);
-    const dark = (fc: number) => onePole(onePole(onePole(svf(noise(d, seed++), 140, 0.7, "high"), fc), fc), fc);
     [-0.35, 0.35].forEach((w) => {
-      if (water === "a") {
-        // one deep, slow swell against the body
-        put(t, norm(shape(dark(420), swell)), gain, pan + w, 0.25);
-      } else if (water === "b") {
-        // the same water moved by a hand under the surface: the swell trembles, a few low round bubbles
-        const x = shape(dark(520), (u) => swell(u) * (0.55 + 0.45 * Math.sin(2 * Math.PI * (5 + 3 * w) * u + 9 * w) ** 2));
-        put(t, norm(x), gain, pan + w, 0.25);
-        const r = rng(seed++);
-        for (let k = 0; k < 4; k++) {
-          const f = 330 + 150 * r();
-          put(t + d * (0.45 + 0.35 * r()), norm(shape(Float64Array.from({ length: Math.round(0.14 * SR) }, (_, i) => Math.sin((2 * Math.PI * f * i * (1 + 0.04 * (i / (0.14 * SR)))) / SR)), (u) => hump(u, 0.14) ** 2 * Math.exp(-u * 14))), gain - 9, pan + 1.5 * w, 0.3);
-        }
-      } else {
-        // water running under ice: a few narrow wandering tones in place of a hiss
-        const x = new Float64Array(Math.round(d * SR));
-        [310, 455, 640, 870].forEach((f, k) => {
-          const y = svf(noise(d, seed++), (i) => f * (1 + 0.16 * Math.sin((i / SR) * (7 + 2.3 * k) + 2 * k + 5 * w)), 14, "band");
-          for (let i = 0; i < x.length; i++) x[i] += (y[i] / (1 + 0.5 * k)) * (0.5 + 0.5 * Math.sin((i / SR) * (11 + 3 * k) + k));
-        });
-        put(t, norm(shape(x, swell)), gain, pan + w, 0.35);
-      }
+      const deep = [420, 420, 420].reduce((x, fc) => onePole(x, fc), svf(noise(d, seed++), 140, 0.7, "high"));
+      put(t, norm(shape(deep, swell)), gain, pan + w, 0.25);
     });
   };
   /** Ice under strain: one tick and a thin tail. */
@@ -151,23 +131,21 @@ export const buildScore = (only?: (group: string) => boolean, water = "a") => {
     wave(t + 0.05, 0.95, -23, 0.15);
     wave(t + 0.9, 1.15, -19, -0.05);
     wave(t + 1.95, 1.0, -23, 0.15);
-    cue(t + 0.1, "The night lake", "cold water lapping in three small waves, the middle one round the father");
+    cue(t + 0.1, "The night lake", "three deep, slow swells, the middle one round the father");
     seed = 9005;
     glint(t + 0.42, -25, 0.05);
     cue(t + 0.42, "The coin in the king's fingers glints", "two crystal edges touching");
     seed = 9008;
     [1.32, 1.78, 1.86].forEach((d, k) => ice(t + d, 2150 + 330 * k, -27 - k, 0.45 - 0.5 * k));
     cue(t + 1.32, "The father in the lake", "ice ticking, three times");
-    rim(t + 2.4, 0.95, 1047, -30);
-    cue(t + 2.4, "The coin becomes the moon", "a wet fingertip on the rim of a glass");
   }
 
   if (want("dawn")) {
     seed = 9100;
     const t = AT.dawn;
-    lake(t, AT.refusal - t + 0.05, -33, 0.6, 0.1);
-    [0.52, 0.6, 0.71, 0.76, 0.88].forEach((d, k) => ice(t + d, 3100 + 270 * ((k * 2) % 5), -28 - (k % 2) * 3, 0.15 * (k % 2 ? 1 : -1)));
-    cue(t + 0.52, "Dawn; he still stands", "frost letting go, five fine ticks");
+    // no glass rim and no ticks here: they were cartoonish (owner)
+    wave(t - 0.15, 1.35, -19, 0.1);
+    cue(t - 0.15, "The coin becomes the moon and goes down; he still stands", "one long dark swell of the lake");
   }
 
   if (want("refusal")) {
