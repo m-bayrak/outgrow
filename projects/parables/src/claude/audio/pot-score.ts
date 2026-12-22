@@ -100,6 +100,14 @@ export const buildScore = (only?: (group: string) => boolean) => {
       put(t, norm(shape(deep, swell)), gain, pan + w, 0.25);
     });
   };
+  /** A light winter wind: soft noise in a narrow, slowly wandering band, so that it breathes and neither hisses nor whistles. */
+  const wind = (t: number, d: number, gain: number, a: number, b: number) => {
+    [-0.6, 0.6].forEach((pan, k) => {
+      const x = svf(noise(d, seed++), (i) => 430 + 130 * Math.sin((i / SR) * 1.7 + 0.8 * k) + 50 * Math.sin((i / SR) * 4.1 + 2 * k), 2.2, "band");
+      const soft = onePole(onePole(x, 900), 900);
+      put(t, norm(shape(soft, (u) => (0.55 + 0.45 * Math.sin(u * 2.4 - 0.9 + 0.5 * k) ** 2) * Math.sin((Math.PI / 2) * gate(u, d, a, b)) ** 2)), gain, pan, 0.2);
+    });
+  };
   /** Ice under strain: one tick and a thin tail. */
   const ice = (t: number, f: number, gain: number, pan = 0) =>
     put(t, norm(modal([{ f, a: 1, t60: 0.1 }, { f: f * 1.38, a: 0.6, t60: 0.07 }, { f: f * 2.2, a: 0.4, t60: 0.05 }], 0.0005, seed++)), gain, pan, 0.4);
@@ -127,11 +135,9 @@ export const buildScore = (only?: (group: string) => boolean) => {
   if (want("promise")) {
     seed = 9000;
     const t = AT.promise;
-    // no noise here: under the first words it was heard as a rustle (owner). The water stays low and dark.
-    wave(t + 0.05, 0.95, -23, 0.15);
-    wave(t + 0.9, 1.15, -19, -0.05);
-    wave(t + 1.95, 1.0, -23, 0.15);
-    cue(t + 0.1, "The night lake", "three deep, slow swells, the middle one round the father");
+    // no water here (owner): only a soft wind, kept low so that it is not a rustle under the first words
+    wind(t, 3.2, -20, 0.5, 0.7);
+    cue(t, "The night over the lake", "a light winter wind");
     seed = 9005;
     glint(t + 0.42, -25, 0.05);
     cue(t + 0.42, "The coin in the king's fingers glints", "two crystal edges touching");
