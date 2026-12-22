@@ -211,3 +211,18 @@ tiles = np.concatenate([strip, strip[:, ::-1]] * 7, axis=1)[:, :1080]
 empty[H - 34:H + 3] = tiles
 save(empty, "s14-night.png")
 print("s14", al.mean())
+
+# SHOT 12A: the girl's raised hand and sleeve as a layer over the picture with them painted out
+g = load("pot-shot-12a-girl.png")
+wall = np.median(g[600:760, 60:300].reshape(-1, 3), axis=0)
+lab, _ = nd.label((np.sqrt(((g - wall) ** 2).sum(-1)) > 34) & (X < 300))
+hand = nd.binary_fill_holes(lab == lab[1000, 194])
+save(np.dstack([g, nd.gaussian_filter(nd.binary_dilation(hand, iterations=1).astype(float), 0.7) * 255]), "s12a-hand.png")
+gone = nd.binary_dilation(hand, iterations=5)
+idx = nd.distance_transform_edt(gone, return_distances=False, return_indices=True)
+near = g[idx[0], idx[1]]
+fill = np.dstack([nd.gaussian_filter(near[..., k], 9) for k in range(3)])
+fill[np.sqrt(((fill - wall) ** 2).sum(-1)) > 30] = wall
+g[gone] = fill[gone]
+save(g, "s12a-plate.png")
+print("s12a hand", int(hand.sum()))

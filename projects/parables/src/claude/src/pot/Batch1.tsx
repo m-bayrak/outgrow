@@ -455,10 +455,78 @@ const TooFar: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-// SHOT 12: the punch line in the gap between the pot and the fire
-const Punch: React.FC<{ t: number }> = ({ t }) => (
-  <Room u={t} src="s12.png" at={AT.punch} />
-);
+// SHOT 12: the punch line in three. "Oh.": the girl raises one finger. "Distance": a measure is drawn from the fire to
+// the pot. "matters?": the same measure swings over the lake and lies between the father and the lamp.
+const OH = 0.65;
+const SAME = 1.13;
+const PunchLine: React.FC<{ a: [number, number]; b: [number, number]; w?: number }> = ({ a, b, w = 1 }) => {
+  const len = Math.max(1, Math.hypot(b[0] - a[0], b[1] - a[1]));
+  const nx = -(b[1] - a[1]) / len;
+  const ny = (b[0] - a[0]) / len;
+  const tick = (u: number, h: number, sw: number, k: string) => {
+    const x = lerp(a[0], b[0], u);
+    const y = lerp(a[1], b[1], u);
+    return <line key={k} x1={x - nx * h} y1={y - ny * h} x2={x + nx * h} y2={y + ny * h} strokeWidth={sw} />;
+  };
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+      <g stroke="#ffffff" strokeLinecap="round">
+        <line x1={a[0]} y1={a[1]} x2={b[0]} y2={b[1]} strokeWidth={9} />
+        {tick(0, 36 * w, 9, "a")}
+        {tick(1, 36 * w, 9, "b")}
+        {Array.from({ length: 9 }, (_, i) => tick((i + 1) / 10, (i === 4 ? 22 : 13) * w, 5, `t${i}`))}
+      </g>
+    </svg>
+  );
+};
+const Oh: React.FC<{ t: number }> = ({ t }) => {
+  const p = span(t, 0.06, 0.26);
+  const over = t > 0.26 ? -34 * Math.exp(-(t - 0.26) * 14) * Math.sin((t - 0.26) * 26) : 0;
+  return (
+    <div style={{ position: "absolute", inset: 0, transform: `translate(12px, 100px) scale(${1.02 + 0.03 * ease(span(t, 0, OH))})`, transformOrigin: "540px 960px" }}>
+      <Plate src="s12a-plate.png" />
+      <div style={{ position: "absolute", inset: 0, transform: `translateY(${1050 * (1 - easeOut(p)) + over}px)` }}>
+        <Plate src="s12a-hand.png" />
+      </div>
+    </div>
+  );
+};
+// the lake of shot 4, closer: a point of its picture on the screen
+const LAKE_Z = (t: number) => 1.35 + 0.05 * ease(span(t, SAME, 2.1));
+const onLake = (p: [number, number], t: number): [number, number] => [400 + (p[0] - EYE[0]) * LAKE_Z(t), 1170 + (p[1] - EYE[1]) * LAKE_Z(t)];
+const Punch: React.FC<{ t: number }> = ({ t }) => {
+  if (t < OH) return <Oh t={t} />;
+  const u = Math.min(t, SAME) - OH;
+  const sc = 1 + 0.03 * span(u, 0, 1.1); // as in Room
+  const roomY = (y: number) => 1100 + (y - 100 - 1100) * sc;
+  const up = easeOut(span(t, OH + 0.04, OH + 0.36));
+  const fire: [number, number] = [540, roomY(1735)];
+  const pot: [number, number] = [540, roomY(lerp(1735, 690, up))];
+  if (t < SAME)
+    return (
+      <>
+        <Room u={u} src="s12.png" at={AT.punch + OH} />
+        {up > 0 && <PunchLine a={fire} b={pot} w={clamp(up * 3)} />}
+      </>
+    );
+  const v = t - SAME;
+  const k = ease(span(v, 0.02, 0.3));
+  const turnTo = (from: [number, number], to: [number, number]): [number, number] => [lerp(from[0], to[0], k), lerp(from[1], to[1], k)];
+  const lamp = onLake(LAMP, t);
+  const pulse = Math.exp(-Math.max(0, v - 0.3) * 5) * (v > 0.3 ? 1 : 0); // the lamp answers when the measure touches it
+  return (
+    <>
+      <div style={{ position: "absolute", inset: 0, transform: `translate(${400 - EYE[0]}px, ${1170 - EYE[1]}px) scale(${LAKE_Z(t)})`, transformOrigin: `${EYE[0]}px ${EYE[1]}px` }}>
+        <Plate src="s4.png" />
+      </div>
+      <Snow t={AT.punch + t} />
+      <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+        <circle cx={lamp[0]} cy={lamp[1]} r={70 + 60 * pulse} fill="#ffd27a" opacity={0.12 + 0.3 * pulse} />
+      </svg>
+      <PunchLine a={turnTo(fire, onLake([EYE[0] + 22, EYE[1] - 15], t))} b={turnTo(pot, onLake([LAMP[0] - 26, LAMP[1] + 18], t))} />
+    </>
+  );
+};
 
 // SHOT 8A: the lid still closed, the king eager; at 0.5 s it flies up: an empty plate, a glint runs across it
 const PLATE = { x: 500, y: 1352, w: 260, h: 44 };
