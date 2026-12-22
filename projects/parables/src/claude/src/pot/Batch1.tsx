@@ -490,7 +490,7 @@ const TooFar: React.FC<{ t: number }> = ({ t }) => {
 // SHOT 12: the punch line in three. "Oh.": the girl raises one finger. "Distance": a measure is drawn from the fire to
 // the pot. "matters?": the same measure swings over the lake and lies between the father and the lamp.
 const OH = 0.65;
-const SAME = 1.13;
+const SAME = 1.43;
 const PunchLine: React.FC<{ a: [number, number]; b: [number, number]; w?: number }> = ({ a, b, w = 1 }) => {
   const len = Math.max(1, Math.hypot(b[0] - a[0], b[1] - a[1]));
   const nx = -(b[1] - a[1]) / len;
@@ -524,14 +524,14 @@ const Oh: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 // the lake of shot 4, closer: a point of its picture on the screen
-const LAKE_Z = (t: number) => 1.35 + 0.05 * ease(span(t, SAME, 2.1));
+const LAKE_Z = (t: number) => 1.35 + 0.05 * ease(span(t, SAME, 2.4));
 const onLake = (p: [number, number], t: number): [number, number] => [400 + (p[0] - EYE[0]) * LAKE_Z(t), 1170 + (p[1] - EYE[1]) * LAKE_Z(t)];
 const Punch: React.FC<{ t: number }> = ({ t }) => {
   if (t < OH) return <Oh t={t} />;
   const u = Math.min(t, SAME) - OH;
   const sc = 1 + 0.03 * span(u, 0, 1.1); // as in Room
   const roomY = (y: number) => 1100 + (y - 100 - 1100) * sc;
-  const up = easeOut(span(t, OH + 0.04, OH + 0.36));
+  const up = easeOut(span(t, OH + 0.06, OH + 0.52));
   const fire: [number, number] = [540, roomY(1735)];
   const pot: [number, number] = [540, roomY(lerp(1735, 690, up))];
   if (t < SAME)

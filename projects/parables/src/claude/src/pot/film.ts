@@ -9,7 +9,7 @@ export const SHOTS = [
   { key: "promise", f: 174, pic: "The king on the shore lifts a gold coin; the camera drops to the father alone in the icy lake; the coin grows into the moon", cap: "ONE NIGHT. *ONE COIN.*" },
   { key: "dawn", f: 60, pic: "The moon crosses the sky; dawn; the father still stands, frost in his beard" },
   { key: "refusal", f: 78, pic: "The king holds out the coin, stops, calmly puts it back" },
-  { key: "watched", f: 108, pic: "A dotted line from the father's eyes to a tiny lamp across the lake" },
+  { key: "watched", f: 90, pic: "A dotted line from the father's eyes to a tiny lamp across the lake" },
   { key: "lamp", f: 108, pic: "The lamp up close, an icicle on its handle; a seal stamps over it", cap: "CHARGE: *BEING WARM*", capAt: 1.5 },
   { key: "nod", f: 36, pic: "From low: the daughter still in front; the court nods for the king" },
   { key: "turn", f: 96, pic: "THE TURN" },
@@ -17,7 +17,7 @@ export const SHOTS = [
   { key: "call", f: 96, pic: "A palace notice by the pot; the cat settles by the fire", cap: "CALL" },
   { key: "glasses", f: 72, pic: "She puts small round glasses on the pot: it watches the fire as the father watched the lamp" },
   { key: "tooFar", f: 96, pic: "The king stands up and jabs his spoon at the gap" },
-  { key: "punch", f: 126, pic: "Screenshot frame: pot in glasses, small fire, the words in the gap; she raises one finger, no smile", cap: "OH. DISTANCE *MATTERS?*", capAt: 0.1 },
+  { key: "punch", f: 144, pic: "Screenshot frame: pot in glasses, small fire, the words in the gap; she raises one finger, no smile", cap: "OH. DISTANCE *MATTERS?*", capAt: 0.1 },
   { key: "spoon", f: 54, pic: "The king looks at his spoon, lowers it, takes out the coin; the court freezes mid-nod" },
   { key: "coin", f: 78, pic: "The coin falls into the same wet palm, a clink; it rests, then bounces into the loop" },
 ] as const;
@@ -35,8 +35,8 @@ export const LINES: { id: string; at: number; text: string; cut?: Cut }[] = [
   { id: "c01", at: 0.05, text: "The king promised gold for one night in ice." },
   { id: "c02", at: AT.dawn + 0.1, text: "He did." },
   { id: "c03", at: AT.refusal + 0.1, text: "The king didn't." },
-  { id: "c04", at: AT.watched + 0.1, text: "He'd watched a distant lamp." },
-  { id: "c05", at: AT.lamp + 0.05, text: "So the lamp kept him warm." }, // the seal lands on "warm"
+  { id: "c04", at: AT.watched - 0.05, text: "He'd watched a distant lamp." },
+  { id: "c05", at: AT.lamp + 0.12, text: "So the lamp kept him warm." }, // the seal lands on "warm"
   { id: "c06", at: AT.turn + 0.1, text: "His daughter invited the king to dinner." }, // runs into the dinner
   { id: "c07", at: AT.call + 0.1, text: "Meanwhile, subscribe.", cut: "subscribe" },
   { id: "c07f", at: AT.call + 0.1, text: "Meanwhile, follow.", cut: "follow" },
