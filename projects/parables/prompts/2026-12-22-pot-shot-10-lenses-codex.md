@@ -16,7 +16,7 @@ Make 2 images for "The pot above the fire" in the repo <repo>, folder projects/p
 
 References: pot-shot-10-glasses.png (the girl on the ladder, the pot, the glasses), pot-shot-08b-rope-2.png (the whole room: the pot under the ceiling, the tiny fire on the floor far below), pebbles-model-sheet-palace-3.png (the cast).
 
-IMAGE 1 — BEFORE THE GLASSES GO ON. An EDIT of pot-shot-10-glasses.png at its exact size, 941 x 1672. In the video it is swapped hard with that picture, so everything stays EXACTLY in place: the room, the rope, the pot, the ladder, the girl's body, dress, braid and head. Change only this:
+IMAGE 1 — BEFORE THE GLASSES GO ON. An EDIT of pot-shot-10-glasses.png, delivered at 1080 x 1920 (the base is 941 x 1672, the same 9:16 picture, only scaled up). In the video it is swapped hard with that picture, so everything stays EXACTLY in place: the room, the rope, the pot, the ladder, the girl's body, dress, braid and head. Change only this:
 - the pot is bare: no glasses on it, just the clay and the teal band;
 - the girl holds the glasses in front of her, between her face and the pot, about to put them on: both hands hold them by the ends of the wire arms, arms half bent. The glasses are the same small dark plum wire pair with two oval lenses, open, turned towards us enough to read clearly against the dark teal wall, not overlapping the pot, her face or her dress;
 - her eyes look at the pot, calm and serious, mouth closed.
