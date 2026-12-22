@@ -189,10 +189,10 @@ export const buildScore = (only?: (group: string) => boolean) => {
     cue(c, "The coin falls", "nothing, a quarter of a second");
     pad(s, 190, -11, 0.1, 0.07);
     coin(s, -10, 0.55, 0.1);
-    grains(s + 0.005, 0.4, (u) => 700 * Math.exp(-u / 0.08), -10, 2100, 0.8);
     [1, 2].forEach((k) => coin(s + (k * Math.PI) / 17, -19 - 6 * k, 0.22, 0.12));
-    cue(s, "It lands in the wet palm", "skin, a gold ring half muted by the hand, a spray of drops, two small touches");
-    lake(s, DURATION - s + 0.3, -27, 0.3, 0.3);
+    cue(s, "It lands in the wet palm", "skin, a gold ring half muted by the hand, two small touches");
+    // no spray and no water here: under the ring they were heard as a rustle (owner). The night air comes back late.
+    lake(s + 0.45, DURATION - s - 0.15, -39, 0.6, 0.3);
     const u = c + BEAT.TOSS;
     pad(u - 0.01, 260, -22, 0.1, 0.04);
     coin(u, -13, 1.5, 0.05, 6.5);
