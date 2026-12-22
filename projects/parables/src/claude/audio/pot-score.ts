@@ -21,7 +21,7 @@ const hump = (t: number, d: number) => Math.sin(Math.PI * clamp(t / d, 0, 1));
 /** 0 → 1 → 0 with soft edges of `a` and `b` seconds, for beds. */
 const gate = (t: number, d: number, a: number, b: number) => clamp(t / a, 0, 1) * clamp((d - t) / b, 0, 1);
 
-export const buildScore = (only?: (group: string) => boolean) => {
+export const buildScore = (only?: (group: string) => boolean, glintKind = "a") => {
   const dry = new Bus(DURATION + TAIL);
   const send = new Bus(DURATION + TAIL);
   const cues: Cue[] = [];
@@ -77,6 +77,20 @@ export const buildScore = (only?: (group: string) => boolean) => {
     const x = modal(modes.flatMap(([k, a, q]) => [{ f: f * k, a, t60: t60 * q }, { f: f * k * 1.0031, a: a * 0.7, t60: t60 * q * 0.9 }]), 0.0012, seed++);
     if (spin) for (let i = 0; i < x.length; i++) x[i] *= 0.62 + 0.38 * Math.cos((2 * Math.PI * spin * i) / SR); // it turns in the air
     put(t, norm(x), gain, pan, 0.3);
+  };
+  /** The light running over the gold, `d` seconds. Three takes for the owner to choose from; none has noise in it. */
+  const glint = (t: number, d: number, gain: number, pan = 0) => {
+    if (glintKind === "a") {
+      // a wet fingertip on the rim of a thin glass: it swells and goes, no strike
+      const x = modal([{ f: 2093, a: 1, t60: 9 }, { f: 2099, a: 0.8, t60: 9 }, { f: 4371, a: 0.22, t60: 9 }], 0.001, seed++).slice(0, Math.round((d + 0.25) * SR));
+      put(t, norm(shape(x, (u) => (u < d / 2 ? hump(u, d) ** 2 : Math.exp(-(u - d / 2) * 9) * clamp((d + 0.25 - u) / 0.05, 0, 1)))), gain, pan, 0.5);
+    } else if (glintKind === "b") {
+      // the edges of two crystal glasses barely touching
+      put(t + d * 0.3, norm(modal([{ f: 3136, a: 1, t60: 0.7 }, { f: 3151, a: 0.7, t60: 0.6 }, { f: 7230, a: 0.25, t60: 0.3 }], 0.004, seed++)), gain, pan, 0.5);
+    } else {
+      // a fine gold chain let down link by link
+      for (let k = 0; k < 8; k++) put(t + (d * k) / 8, norm(modal([{ f: 5200 + 430 * ((k * 3) % 5), a: 1, t60: 0.09 }, { f: 8100 + 350 * ((k * 2) % 5), a: 0.4, t60: 0.05 }], 0.0015, seed++)), gain - 2 - 5 * Math.abs(k / 3.5 - 1), pan + 0.05 * (k - 4), 0.35);
+    }
   };
   /** Water moved by a body: a breath of low noise, then fine wet grains. */
   const slosh = (t: number, d: number, gain: number, pan = 0) => {
@@ -181,9 +195,8 @@ export const buildScore = (only?: (group: string) => boolean) => {
     cloth(t + 0.12, 0.3, -24, 0.2, 800);
     const p = t + BEAT.PAYS;
     cloth(p, 0.26, -20, 0.1, 1000);
-    coin(p + 0.12, -25, 0.16, 0.2);
-    wire(p + 0.17, 3100, -30, 0.2);
-    cue(p, "He takes out the coin, looking away", "robe, gold against a ring");
+    glint(p + 0.1, 0.28, -21, 0.15);
+    cue(p, "He takes out the coin, looking away; it glints", "robe, then the glint");
     const c = AT.coin;
     const s = c + BEAT.LAND;
     cue(c, "The coin falls", "nothing, a quarter of a second");
@@ -191,6 +204,8 @@ export const buildScore = (only?: (group: string) => boolean) => {
     coin(s, -10, 0.55, 0.1);
     [1, 2].forEach((k) => coin(s + (k * Math.PI) / 17, -19 - 6 * k, 0.22, 0.12));
     cue(s, "It lands in the wet palm", "skin, a gold ring half muted by the hand, two small touches");
+    glint(c + 0.42, 0.32, -25, 0.1);
+    cue(c + 0.42, "The light runs over the coin in the palm", "the same glint, softer");
     // no spray and no water here: under the ring they were heard as a rustle (owner). The night air comes back late.
     lake(s + 0.45, DURATION - s - 0.15, -39, 0.6, 0.3);
     const u = c + BEAT.TOSS;
