@@ -40,6 +40,6 @@ export const LINES: { id: string; at: number; text: string; cut?: Cut }[] = [
   { id: "c06", at: AT.turn + 0.1, text: "His daughter invited the king to dinner." }, // runs into the dinner
   { id: "c07", at: AT.call + 0.1, text: "Meanwhile, subscribe.", cut: "subscribe" },
   { id: "c07f", at: AT.call + 0.1, text: "Meanwhile, follow.", cut: "follow" },
-  { id: "c08", at: AT.tooFar - 0.15, text: "The fire's too far away!" }, // starts over the look through the lens
+  { id: "c08", at: AT.tooFar - 0.5, text: "The fire's too far away!" }, // "The fire's" over the lens, "far away!" on the shout
   { id: "c09", at: AT.punch + 0.1, text: "Oh. Distance matters?" }, // then 0.6 s still
 ];
