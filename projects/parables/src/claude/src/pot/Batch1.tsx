@@ -3,13 +3,13 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { Floating } from "../pebbles/RulesWink";
-import { AT, LINES } from "./film";
+import { AT, LINES, POT_FRAMES } from "./film";
 import { Caption, clamp, ease, easeOut, lerp, span } from "./sketch";
 import { TurnScene2 } from "./Turn2";
 
 export const B1_FRAMES = Math.round(AT.lamp * 60);
-/** The film so far: batches 1-3, 0-19.8 s. */
-export const DRAFT_FRAMES = Math.round(AT.spoon * 60);
+/** The whole film, 0-22.0 s. */
+export const DRAFT_FRAMES = POT_FRAMES;
 const pic = (f: string) => staticFile(`pot/${f}`);
 
 const Plate: React.FC<{ src: string; o?: number }> = ({ src, o = 1 }) => (
@@ -27,7 +27,7 @@ const Snow: React.FC<{ t: number; n?: number; hole?: Hole }> = ({ t, n = 70, hol
     {Array.from({ length: n }, (_, i) => {
       const r = 2 + hash(i) * 4.5;
       const v = 40 + r * 18;
-      const y = ((hash(i + 50) * 2100 + t * v) % 2100) - 90;
+      const y = ((((hash(i + 50) * 2100 + t * v) % 2100) + 2100) % 2100) - 90; // t may be negative: the loop
       const x = hash(i + 100) * 1080 + Math.sin(t * (0.6 + hash(i + 7)) + i) * 24;
       if (hole && Math.hypot(x - hole.x, y - hole.y) < hole.r) return null;
       return <circle key={i} cx={x} cy={y} r={r} fill="#f6ead2" opacity={0.35 + hash(i + 3) * 0.45} />;
@@ -492,6 +492,122 @@ const Dinner: React.FC<{ t: number }> = ({ t }) =>
     <Room u={t - 1.2} />
   );
 
+// SHOT 13: the king looks at his own spoon and understands; a hard swap, and he pays, looking away
+const PAYS = 0.45;
+const CANDLES: [number, number][] = [[320, 680], [352, 650], [382, 680], [700, 690], [732, 650], [766, 680]];
+const Spoon: React.FC<{ t: number }> = ({ t }) => {
+  const u = t - PAYS;
+  const pays = u >= 0;
+  const z = pays ? 1.03 + 0.03 * easeOut(span(u, 0, 0.45)) + 0.025 * Math.exp(-u * 14) : 1 + 0.05 * ease(span(t, 0, PAYS));
+  const g = span(u, 0.1, 0.38);
+  return (
+    // 80 px lower than drawn, so that the frame does not cut the crown
+    <div style={{ position: "absolute", inset: 0, transform: `translateY(80px) scale(${z})`, transformOrigin: pays ? "650px 1080px" : "500px 900px" }}>
+      <Plate src={pays ? "s13b.png" : "s13.png"} />
+      <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+        {CANDLES.map(([x, y], i) => (
+          <circle key={i} cx={x} cy={y} r={30 + 9 * Math.sin(t * (17 + i * 2.3) + i * 2)} fill="#ffb02e" opacity={0.16 + 0.07 * Math.sin(t * (23 + i) + i)} />
+        ))}
+        {pays && (
+          <g transform={`translate(${lerp(600, 705, g)} ${lerp(1040, 1012, g)}) scale(${Math.sin(Math.PI * g) * 1.5})`}>
+            <path d="M0 -34 L6 -6 L34 0 L6 6 L0 34 L-6 6 L-34 0 L-6 -6 Z" fill="#fffaf0" />
+          </g>
+        )}
+      </svg>
+    </div>
+  );
+};
+
+// SHOT 14: the coin falls into the father's wet palm, rests, and is tossed up to the very place where frame 0 holds
+// it: same size, same night, same snow, so the film closes on the coin.
+const LAND = 0.24;
+const TOSS = 0.92;
+const LAST = 77 / 60; // the last frame of the shot
+const PALM = { x: 640, y: 1392, d: 215, flat: 0.62 };
+const Paid: React.FC<{ t: number }> = ({ t }) => {
+  const hop = t > LAND ? 52 * Math.abs(Math.sin((t - LAND) * 17)) * Math.exp(-(t - LAND) * 9) : 0;
+  const up = easeOut(span(t, TOSS, LAST));
+  const fall = span(t, 0, LAND);
+  let x = PALM.x;
+  let y = PALM.y - hop;
+  let d = PALM.d;
+  let sq = PALM.flat;
+  let rot = -8;
+  if (t < LAND) {
+    y = lerp(330, PALM.y, fall * fall);
+    sq = 0.2 + 0.8 * Math.abs(Math.cos(fall * 5.1 + 0.4));
+    d = 235;
+    rot = -8 - 24 * (1 - fall);
+  } else if (t >= TOSS) {
+    x = lerp(PALM.x, COIN.x, up);
+    y = lerp(PALM.y, COIN.y, up);
+    d = lerp(PALM.d, COIN.d * 1.5, up);
+    // two half turns on the way, ending flat to us as in frame 0
+    sq = Math.max(0.12, Math.abs(Math.cos(Math.PI * 2 * (1 - up))) * lerp(PALM.flat, 1, span(up, 0, 0.5)));
+    rot = -8 * (1 - up);
+  }
+  const dip = t > LAND ? 20 * Math.exp(-(t - LAND) * 9) * Math.cos((t - LAND) * 24) : 0; // the hand gives under the coin
+  const flick = -46 * Math.sin(Math.PI * span(t, TOSS - 0.1, TOSS + 0.1));
+  const wind = 18 * Math.sin(Math.PI * span(t, TOSS - 0.24, TOSS - 0.08));
+  const away = 1500 * span(t, TOSS + 0.08, LAST - 0.02) ** 2;
+  const hand = dip + flick + wind + away;
+  const held = t >= LAND && t < TOSS;
+  const glint = span(t, 0.42, 0.74);
+  const thick = 13 * (1 - sq);
+  const splash = t - LAND;
+  return (
+    <>
+      <div style={{ position: "absolute", inset: 0, transform: "scale(1.5)", transformOrigin: `${COIN.x}px ${COIN.y}px` }}>
+        <Plate src="s14-night.png" />
+        <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+          {[[326, 1025], [295, 518], [130, 662]].map(([a, b], i) => (
+            <path key={i} transform={`translate(${a} ${b})`} d="M0 -13 L2.5 -2.5 L13 0 L2.5 2.5 L0 13 L-2.5 2.5 L-13 0 L-2.5 -2.5 Z" fill="#f6ead2" />
+          ))}
+        </svg>
+      </div>
+      <div style={{ position: "absolute", inset: 0, transform: `translateY(${hand}px)` }}>
+        <Plate src="palm14.png" />
+        {held && (
+          <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+            <ellipse cx={PALM.x + 5} cy={PALM.y + 20} rx={PALM.d * 0.52} ry={PALM.d * 0.5 * PALM.flat} fill="#7a2f1c" opacity={0.4 * Math.exp(-hop / 25)} />
+          </svg>
+        )}
+      </div>
+      {splash > 0 && splash < 0.5 && (
+        <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+          {Array.from({ length: 12 }, (_, i) => {
+            const a = Math.PI * (1.08 + 0.84 * hash(i + 600));
+            const v = 420 + 420 * hash(i + 620);
+            const px = PALM.x + Math.cos(a) * (90 + v * splash);
+            const py = PALM.y + Math.sin(a) * (40 + v * splash) + 1500 * splash * splash;
+            return <circle key={i} cx={px} cy={py} r={5 + 6 * hash(i + 640)} fill="#cfe9f2" opacity={1 - span(splash, 0.28, 0.5)} />;
+          })}
+        </svg>
+      )}
+      <div
+        style={{
+          position: "absolute",
+          left: x - COIN.d * 1.5,
+          top: y - COIN.d * 1.5,
+          width: COIN.d * 3,
+          height: COIN.d * 3,
+          borderRadius: "50%",
+          background: "radial-gradient(circle, rgba(255,214,90,0.55) 0%, rgba(255,214,90,0.18) 35%, rgba(255,214,90,0) 70%)",
+          opacity: 0.55 * up,
+        }}
+      />
+      <div style={{ position: "absolute", left: x - d / 2, top: y - d / 2 + (held ? hand : 0), width: d, height: d, transform: `rotate(${rot}deg) scaleY(${sq})` }}>
+        {/* the edge of the coin, then its face */}
+        <div style={{ position: "absolute", inset: 0, borderRadius: "50%", background: "#b9820c", transform: `translateY(${thick / sq}px)` }} />
+        <div style={{ position: "absolute", inset: 0, borderRadius: "50%", overflow: "hidden" }}>
+          <Img src={pic("coin.png")} style={{ width: "100%", height: "100%" }} />
+          <div style={{ position: "absolute", inset: 0, background: `linear-gradient(115deg, transparent ${lerp(-30, 110, glint)}%, rgba(255,255,255,0.75) ${lerp(-22, 118, glint)}%, transparent ${lerp(-14, 126, glint)}%)` }} />
+        </div>
+      </div>
+    </>
+  );
+};
+
 const Shots: React.FC<{ f: number }> = ({ f }) => {
   const t = f / 60;
   if (t < AT.dawn) return <PromiseShot t={t} />;
@@ -504,7 +620,9 @@ const Shots: React.FC<{ f: number }> = ({ f }) => {
   if (t < AT.glasses) return <Call t={t - AT.call} />;
   if (t < AT.tooFar) return <Glasses t={t - AT.glasses} />;
   if (t < AT.punch) return <TooFar t={t - AT.tooFar} />;
-  return <Punch t={t - AT.punch} />;
+  if (t < AT.spoon) return <Punch t={t - AT.punch} />;
+  if (t < AT.coin) return <Spoon t={t - AT.spoon} />;
+  return <Paid t={t - AT.coin} />;
 };
 
 export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
@@ -513,6 +631,7 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
   const scene = (
     <AbsoluteFill style={{ background: "#0b2a2e" }}>
       <Shots f={f} />
+      {t >= AT.coin && <Snow t={t - POT_FRAMES / 60} />}
       {t < AT.nod && <Snow t={t} hole={t >= AT.lamp ? globeOnScreen(t - AT.lamp) : undefined} />}
     </AbsoluteFill>
   );
@@ -549,7 +668,7 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
           <Caption text="*400 YEARS*" y={228} size={104} />
         </>
       )}
-      {LINES.filter((l) => l.at < AT.spoon && l.cut !== "follow").map((l) => (
+      {LINES.filter((l) => l.cut !== "follow").map((l) => (
         <Sequence key={l.id} from={Math.round(l.at * 60)} layout="none">
           <Audio src={staticFile(`voice/${l.id}.wav`)} />
         </Sequence>

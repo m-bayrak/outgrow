@@ -32,7 +32,7 @@ def opened(p):
 load = lambda p: np.asarray(opened(p)).astype(float)
 save = lambda a, p: Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(D + p)
 
-for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-05-globe.png", "s5g.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08a-dinner-before-3.png", "s8a-before.png"), ("pot-shot-09-call.png", "s9.png"), ("pot-shot-10-glasses.png", "s10.png"), ("pot-shot-10-before-2.png", "s10-before.png"), ("pot-shot-11-too-far.png", "s11.png"), ("pot-shot-12-punch.png", "s12.png"), ("pot-shot-11-before.png", "s11-before.png"), ("pot-shot-11-insert-lake.png", "s11-lake.png"), ("pot-shot-08b-rope-2.png", "s8b.png")]:
+for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-05-globe.png", "s5g.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08a-dinner-before-3.png", "s8a-before.png"), ("pot-shot-09-call.png", "s9.png"), ("pot-shot-10-glasses.png", "s10.png"), ("pot-shot-10-before-2.png", "s10-before.png"), ("pot-shot-11-too-far.png", "s11.png"), ("pot-shot-12-punch.png", "s12.png"), ("pot-shot-13-spoon.png", "s13.png"), ("pot-shot-13b-pays.png", "s13b.png"), ("pot-shot-11-before.png", "s11-before.png"), ("pot-shot-11-insert-lake.png", "s11-lake.png"), ("pot-shot-08b-rope-2.png", "s8b.png")]:
     opened(src).save(D + dst)
 
 # dawn: its canopy top is a blurred smear. Put the night plate's crisp canopy over it (the two line up),
@@ -190,3 +190,24 @@ sq = (np.sqrt(((room - wall) ** 2).sum(-1)) < 34) & (np.abs(X - 540) < 190) & (n
 room[sq] = np.median(room[1290:1330, 480:600].reshape(-1, 3), axis=0)
 save(room, "s10b-room.png")
 print("s10b lens", int(inside.sum()), "wire", int(wire.sum()))
+
+# SHOT 14: the father's palm keyed off the green, and the empty night of frame 0 (no hand, no king) to stand behind it
+p = load("pot-shot-14-palm-2.png")
+other = np.maximum(p[..., 0], p[..., 2])
+al = 1 - np.clip((p[..., 1] - other - 12) / 110, 0, 1)
+p[..., 1] = np.minimum(p[..., 1], other + 4)
+save(np.dstack([p, al * 255]), "palm14.png")
+H = 1252  # the horizon in shot 1
+night = load("pot-shot-02-night-plate.png")
+col = np.zeros((1920, 3))
+col[:H] = np.median(s1[:H, 270:340], axis=1)
+col[:420] = np.median(s1[:420, 200:700], axis=1)
+col[H:] = np.median(night[1217:1217 + 1920 - H, 700:760], axis=1) if 1217 + 1920 - H <= 1920 else np.median(night[1920 - (1920 - H):, 700:760], axis=1)
+col[H:H + 12] = col[H + 12]  # not the white line of the horizon
+sm = np.vstack([nd.gaussian_filter1d(col[:H], 25, axis=0, mode="nearest"), nd.gaussian_filter1d(col[H:], 40, axis=0, mode="nearest")])
+empty = np.repeat(sm[:, None, :], 1080, axis=1)
+strip = s1[H - 34:H + 3, 408:498]
+tiles = np.concatenate([strip, strip[:, ::-1]] * 7, axis=1)[:, :1080]
+empty[H - 34:H + 3] = tiles
+save(empty, "s14-night.png")
+print("s14", al.mean())
