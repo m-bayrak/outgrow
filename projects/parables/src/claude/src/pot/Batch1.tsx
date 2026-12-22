@@ -351,17 +351,68 @@ const Call: React.FC<{ t: number }> = ({ t }) => (
   </Room>
 );
 
-// SHOT 10: the glasses go on the pot; a glint runs across the lenses when they are on
+// SHOT 10: the girl holds the glasses, then a hard swap: they are on the pot, and it sways on its rope.
+// SHOT 10B: the pot's own look down through the lens: it finds its focus, and the tiny fire falls away from us.
+const ON = 0.27;
+const LOOK = 0.55;
 const Glasses: React.FC<{ t: number }> = ({ t }) => {
-  const g = span(t, 0.45, 0.8);
+  if (t >= LOOK) return <Look u={t - LOOK} />;
+  const u = t - ON;
+  const sway = 1.7 * Math.exp(-u * 4) * Math.sin(u * 17);
+  const g = span(u, 0.04, 0.24);
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `scale(${1 + 0.05 * ease(span(t, 0, 1))})`, transformOrigin: "650px 600px" }}>
-      <Plate src="s10.png" />
+    // framed closer than the picture, and lower, so that the frame does not cut the girl's head
+    <div style={{ position: "absolute", inset: 0, transform: `translate(60px, 400px) scale(${1.4 + 0.1 * ease(span(t, 0, LOOK))})`, transformOrigin: "480px 500px" }}>
+      {u < 0 ? (
+        <Plate src="s10-before.png" />
+      ) : (
+        <>
+          <Plate src="s10-plate.png" />
+          <Swing src="s10-pot.png" px={584} py={56} deg={sway} />
+          <Swing src="s10-specs.png" px={584} py={56} deg={sway} />
+          <Plate src="s10-hands.png" />
+          <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+            <g transform={`translate(${lerp(545, 650, g)} 562) scale(${Math.sin(Math.PI * g) * 1.1})`}>
+              <path d="M0 -30 L6 -6 L30 0 L6 6 L0 30 L-6 6 L-30 0 L-6 -6 Z" fill="#fffaf0" />
+            </g>
+          </svg>
+        </>
+      )}
+    </div>
+  );
+};
+const Look: React.FC<{ u: number }> = ({ u }) => {
+  const focus = easeOut(span(u, 0.02, 0.2));
+  const away = lerp(1.5, 1, easeOut(span(u, 0, 0.45))); // the floor drops away inside a still wire
+  const mask = `url(${pic("s10b-mask.png")})`;
+  const fl = 1 + 0.18 * Math.sin(u * 40);
+  const room = (
+    <div style={{ position: "absolute", inset: 0, transform: `scale(${away})`, transformOrigin: "540px 1090px" }}>
+      <Plate src="s10b-room.png" />
       <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
-        <g transform={`translate(${lerp(700, 830, g)} 560) scale(${Math.sin(Math.PI * g) * 1.4})`}>
-          <path d="M0 -30 L6 -6 L30 0 L6 6 L0 30 L-6 6 L-30 0 L-6 -6 Z" fill="#fffaf0" />
+        <defs>
+          <radialGradient id="far">
+            <stop offset="0%" stopColor="#ffb02e" stopOpacity={0.6} />
+            <stop offset="100%" stopColor="#ffb02e" stopOpacity={0} />
+          </radialGradient>
+        </defs>
+        <circle cx={540} cy={1086} r={70 * fl} fill="url(#far)" opacity={0.45} />
+        <g transform={`translate(540 1098) scale(1.15 ${1.25 * fl})`}>
+          <path d="M -13 0 C -20 -14 -7 -20 -3 -40 C 5 -30 8 -26 9 -19 L 13 -24 C 20 -10 15 -3 11 0 Z" fill="#ff5a00" />
+          <path d="M -7 0 C -10 -9 -2 -13 0 -23 C 7 -14 10 -5 6 0 Z" fill="#ffe08a" />
         </g>
       </svg>
+    </div>
+  );
+  return (
+    <div style={{ position: "absolute", inset: 0, transform: `rotate(${2.2 * Math.exp(-u * 4) * Math.sin(u * 13 + 1)}deg)`, transformOrigin: "540px 300px" }}>
+      <div style={{ position: "absolute", inset: -40, filter: "blur(13px) brightness(0.72)" }}>
+        <div style={{ position: "absolute", left: 40, top: 40, width: 1080, height: 1920 }}>{room}</div>
+      </div>
+      <div style={{ position: "absolute", inset: 0, maskImage: mask, WebkitMaskImage: mask, maskSize: "1080px 1920px" }}>
+        <div style={{ position: "absolute", inset: 0, filter: `blur(${16 * (1 - focus)}px)` }}>{room}</div>
+      </div>
+      <Plate src="s10b-wire.png" />
     </div>
   );
 };

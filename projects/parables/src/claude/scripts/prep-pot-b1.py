@@ -32,7 +32,7 @@ def opened(p):
 load = lambda p: np.asarray(opened(p)).astype(float)
 save = lambda a, p: Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(D + p)
 
-for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-05-globe.png", "s5g.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08a-dinner-before-3.png", "s8a-before.png"), ("pot-shot-09-call.png", "s9.png"), ("pot-shot-10-glasses.png", "s10.png"), ("pot-shot-11-too-far.png", "s11.png"), ("pot-shot-12-punch.png", "s12.png"), ("pot-shot-11-before.png", "s11-before.png"), ("pot-shot-11-insert-lake.png", "s11-lake.png"), ("pot-shot-08b-rope-2.png", "s8b.png")]:
+for src, dst in [("pot-shot-01-plate.png", "s1.png"), ("pot-shot-02-night-plate.png", "night.png"), ("pot-shot-03-plate.png", "s3.png"), ("pot-shot-04-plate.png", "s4.png"), ("pot-shot-01b-a-father-up.png", "s1b.png"), ("pot-shot-03-offer-1.png", "s3-offer.png"), ("pot-shot-03-back-1.png", "s3-back.png"), ("pot-shot-05-lamp-2.png", "s5.png"), ("pot-shot-05-globe.png", "s5g.png"), ("pot-shot-06-nod.png", "s6.png"), ("pot-shot-08a-dinner.png", "s8a.png"), ("pot-shot-08a-dinner-before-3.png", "s8a-before.png"), ("pot-shot-09-call.png", "s9.png"), ("pot-shot-10-glasses.png", "s10.png"), ("pot-shot-10-before-2.png", "s10-before.png"), ("pot-shot-11-too-far.png", "s11.png"), ("pot-shot-12-punch.png", "s12.png"), ("pot-shot-11-before.png", "s11-before.png"), ("pot-shot-11-insert-lake.png", "s11-lake.png"), ("pot-shot-08b-rope-2.png", "s8b.png")]:
     opened(src).save(D + dst)
 
 # dawn: its canopy top is a blurred smear. Put the night plate's crisp canopy over it (the two line up),
@@ -141,3 +141,52 @@ base = g.copy()
 base[hole] = glass
 save(base, "s5g-plate.png")
 print("s5 wings", int(hole.sum()), glass)
+
+# SHOT 10: the pot (from the "before" picture, no hands over it), the glasses and the girl's hands as layers, so that
+# the pot can sway on its rope when the glasses land
+bf, af = load("pot-shot-10-before-2.png"), load("pot-shot-10-glasses.png")
+wall = np.median(bf[740:900, 760:840].reshape(-1, 3), axis=0)
+box = (X > 470) & (X < 722) & (Y > 62) & (Y < 712) & ~((X < 502) & (Y < 443)) & ~((X < 494) & (Y < 466)) & ~((X < 484) & (bf[..., 0] - bf[..., 2] > 170))
+lab, _ = nd.label((np.sqrt(((bf - wall) ** 2).sum(-1)) > 30) & box)
+pot = nd.binary_fill_holes(lab == lab[640, 594])
+save(np.dstack([bf, nd.gaussian_filter(pot.astype(float), 0.7) * 255]), "s10-pot.png")
+new = (np.abs(af - bf).max(-1) > 42) & nd.binary_dilation(pot, iterations=3)
+dark = (af.sum(-1) < 400) & (af[..., 0] > af[..., 1] + 12) & (X > 498) & (X < 700) & (Y > 495) & (Y < 600)
+dark &= ~((X < 524) & (Y < 535))
+specs = nd.binary_dilation(dark, iterations=1)
+hook = (X > 496) & (X < 510) & (Y > 503) & (Y < 520) & (np.abs(af - bf).max(-1) > 40)
+specs |= hook
+save(np.dstack([af, nd.gaussian_filter(specs.astype(float), 0.6) * 255]), "s10-specs.png")
+# the hands have the colour of the clay, so their outlines are traced by hand (tenths of a grid at 425, 450)
+from PIL import ImageDraw
+UPPER = [(0, 37.5), (10, 28.5), (31, 10), (54, 11), (64, 20), (66, 30), (64, 33), (55, 35), (49, 37), (39, 38.5), (30, 43), (22, 46), (16, 46), (11, 52), (13, 56), (0, 72)]
+LOWER = [(0, 116), (45, 100), (53, 97), (64, 78), (73, 68.5), (85, 66), (97, 63), (96.5, 74), (93, 75), (93, 84), (90, 87), (85, 90), (83, 93), (87, 97), (80, 104), (70, 110), (62, 114), (54, 119), (54, 125), (25, 139), (0, 139)]
+draw = Image.new("L", (1080, 1920), 0)
+for p in (UPPER, LOWER):
+    ImageDraw.Draw(draw).polygon([(425 + x, 450 + y) for x, y in p], fill=255)
+hands = np.asarray(draw) > 0
+save(np.dstack([af, nd.gaussian_filter(hands.astype(float), 0.6) * 255]), "s10-hands.png")
+bare = af.copy()
+rope = (X > 493) & (X < 720) & (Y > 380) & (Y < 480)  # stray pixels beside the knots
+bare[(nd.binary_dilation(pot | specs, iterations=4) | rope) & (Y > 60) & (X > 470)] = wall
+save(bare, "s10-plate.png")
+print("s10 pot", int(pot.sum()), "specs", int(specs.sum()), "hands", int(hands.sum()))
+
+# SHOT 10B: the look down through the lens: the room without the wire, the wire alone, and the lens as a mask
+ln = load("pot-shot-10b-lenses-2.png")
+wall = np.median(ln[100:300, 400:700].reshape(-1, 3), axis=0)
+wire = (ln.sum(-1) < 330) & (ln[..., 0] > ln[..., 1] + 14) & ((X - 540) ** 2 + (Y - 1090) ** 2 > 200**2)
+wire = nd.binary_closing(nd.binary_dilation(wire, iterations=2), iterations=3)
+inside = nd.binary_fill_holes(wire)
+lab, _ = nd.label(inside & ~wire)
+inside = nd.binary_dilation(lab == lab[1300, 540], iterations=8)
+save(np.dstack([ln, nd.gaussian_filter(wire.astype(float), 0.7) * 255]), "s10b-wire.png")
+save(np.dstack([np.full_like(ln, 255), nd.gaussian_filter(inside.astype(float), 0.7) * 255]), "s10b-mask.png")
+gone = nd.binary_dilation(wire, iterations=4)
+idx = nd.distance_transform_edt(gone, return_distances=False, return_indices=True)
+room = ln[idx[0], idx[1]]
+# the generated picture has a faint darker square round the fire: level the wall there
+sq = (np.sqrt(((room - wall) ** 2).sum(-1)) < 34) & (np.abs(X - 540) < 190) & (np.abs(Y - 1090) < 170)
+room[sq] = np.median(room[1290:1330, 480:600].reshape(-1, 3), axis=0)
+save(room, "s10b-room.png")
+print("s10b lens", int(inside.sum()), "wire", int(wire.sum()))
