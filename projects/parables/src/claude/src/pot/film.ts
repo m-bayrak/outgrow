@@ -15,8 +15,8 @@ export const SHOTS = [
   { key: "turn", f: 96, pic: "THE TURN" },
   { key: "dinner", f: 138, pic: "The king at the table, napkin, spoon; she lifts the lid: an empty plate. Then up a long rope from a tiny fire to the pot", cap: "COOKING TIME: *400 YEARS*", capAt: 1.5 },
   { key: "call", f: 96, pic: "A palace notice by the pot; the cat settles by the fire", cap: "CALL" },
-  { key: "glasses", f: 60, pic: "She puts small round glasses on the pot: it watches the fire as the father watched the lamp" },
-  { key: "tooFar", f: 108, pic: "The king stands up and jabs his spoon at the gap" },
+  { key: "glasses", f: 72, pic: "She puts small round glasses on the pot: it watches the fire as the father watched the lamp" },
+  { key: "tooFar", f: 96, pic: "The king stands up and jabs his spoon at the gap" },
   { key: "punch", f: 126, pic: "Screenshot frame: pot in glasses, small fire, the words in the gap; she raises one finger, no smile", cap: "OH. DISTANCE *MATTERS?*", capAt: 0.1 },
   { key: "spoon", f: 54, pic: "The king looks at his spoon, lowers it, takes out the coin; the court freezes mid-nod" },
   { key: "coin", f: 78, pic: "The coin falls into the same wet palm, a clink; it rests, then bounces into the loop" },
@@ -40,6 +40,6 @@ export const LINES: { id: string; at: number; text: string; cut?: Cut }[] = [
   { id: "c06", at: AT.turn + 0.1, text: "His daughter invited the king to dinner." }, // runs into the dinner
   { id: "c07", at: AT.call + 0.1, text: "Meanwhile, subscribe.", cut: "subscribe" },
   { id: "c07f", at: AT.call + 0.1, text: "Meanwhile, follow.", cut: "follow" },
-  { id: "c08", at: AT.tooFar + 0.05, text: "The fire's too far away!" },
+  { id: "c08", at: AT.tooFar - 0.15, text: "The fire's too far away!" }, // starts over the look through the lens
   { id: "c09", at: AT.punch + 0.1, text: "Oh. Distance matters?" }, // then 0.6 s still
 ];

@@ -353,8 +353,8 @@ const Call: React.FC<{ t: number }> = ({ t }) => (
 
 // SHOT 10: the girl holds the glasses, then a hard swap: they are on the pot, and it sways on its rope.
 // SHOT 10B: the pot's own look down through the lens: it finds its focus, and the tiny fire falls away from us.
-const ON = 0.27;
-const LOOK = 0.55;
+const ON = 0.37;
+const LOOK = 0.75;
 const Glasses: React.FC<{ t: number }> = ({ t }) => {
   if (t >= LOOK) return <Look u={t - LOOK} />;
   const u = t - ON;
@@ -419,8 +419,8 @@ const Look: React.FC<{ u: number }> = ({ u }) => {
 
 // SHOT 11: the king rises (s11-before), and on "too far" a hard swap to the shout with a jolt; the lanterns
 // swing from the shout and the spoon trembles with rage. Lanterns and spoon are cut out of s11 (prep-pot-b1.py).
-const SHOUT = 0.5;
-const LAKE = 1.15; // the insert: the king in the father's icy lake, his own logic turned on him (0.65 s)
+const SHOUT = 0.4;
+const LAKE = 0.95; // the insert: the king in the father's icy lake, his own logic turned on him (0.65 s)
 const HAS_BEFORE = true;
 const Swing: React.FC<{ src: string; px: number; py: number; deg: number }> = ({ src, px, py, deg }) => (
   <div style={{ position: "absolute", inset: 0, transform: `rotate(${deg}deg)`, transformOrigin: `${px}px ${py}px` }}>
@@ -436,9 +436,9 @@ const TooFar: React.FC<{ t: number }> = ({ t }) => {
   const sw = (a: number, ph: number) => (shout ? a * Math.exp(-u * 1.6) * Math.sin(u * 8 + ph) : 0);
   const rage = shout ? 2.2 * Math.sin(u * 47) + 1.2 * Math.sin(u * 71 + 1) : 0;
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `translate(${dx}px, ${dy}px) scale(${1.03 + 0.06 * ease(span(t, 0, 1.8))})`, transformOrigin: "700px 640px" }}>
+    <div style={{ position: "absolute", inset: 0, transform: `translate(${dx}px, ${dy}px) scale(${1.03 + 0.06 * ease(span(t, 0, 1.6))})`, transformOrigin: "700px 640px" }}>
       {t >= LAKE ? (
-        <div style={{ position: "absolute", inset: 0, transform: `translate(${3 * Math.sin(t * 90)}px, 0) scale(${1 + 0.04 * span(t, LAKE, 1.8)})`, transformOrigin: "700px 640px" }}>
+        <div style={{ position: "absolute", inset: 0, transform: `translate(${3 * Math.sin(t * 90)}px, 0) scale(${1 + 0.04 * span(t, LAKE, 1.6)})`, transformOrigin: "700px 640px" }}>
           <Plate src="s11-lake.png" />
         </div>
       ) : !shout && HAS_BEFORE ? (
