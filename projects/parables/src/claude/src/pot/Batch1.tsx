@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { Floating } from "../pebbles/RulesWink";
-import { AT, LINES, POT_FRAMES } from "./film";
+import { AT, Cut, LINES, POT_FRAMES } from "./film";
 import { Caption, clamp, ease, easeOut, lerp, span } from "./sketch";
 import { TurnScene2 } from "./Turn2";
 
@@ -361,7 +361,7 @@ const Call: React.FC<{ t: number }> = ({ t }) => {
       </div>
     );
   }
-  const u = t - SLAP;
+  const u = t - SLAP + 1e-6; // the caption and the blow on the same frame
   const hit = u >= 0;
   const jolt = hit ? Math.exp(-u * 13) : 0;
   const back = hit ? 0 : ease(span(t, AIM, SLAP)); // a breath in before the blow
@@ -725,7 +725,7 @@ const Shots: React.FC<{ f: number }> = ({ f }) => {
   return <Paid t={t - AT.coin} />;
 };
 
-export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
+export const PotBatch1: React.FC<{ framed: boolean; cut?: Cut }> = ({ framed, cut = "subscribe" }) => {
   const f = useCurrentFrame();
   const t = f / 60;
   const scene = (
@@ -752,7 +752,7 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
       )}
       {t >= AT.call + SLAP && t < AT.glasses + ON && ( // stays over the first pose of the next shot, to be read
         <>
-          <Caption text="SUBSCRIBE" y={120} size={104} />
+          <Caption text={cut === "follow" ? "FOLLOW" : "SUBSCRIBE"} y={120} size={104} />
           <Caption text="*A NEW STORY EVERY WEEK*" y={240} size={58} />
         </>
       )}
@@ -768,7 +768,7 @@ export const PotBatch1: React.FC<{ framed: boolean }> = ({ framed }) => {
           <Caption text="*400 YEARS*" y={228} size={104} />
         </>
       )}
-      {LINES.filter((l) => l.cut !== "follow").map((l) => (
+      {LINES.filter((l) => !l.cut || l.cut === cut).map((l) => (
         <Sequence key={l.id} from={Math.round(l.at * 60)} layout="none">
           <Audio src={staticFile(`voice/${l.id}.wav`)} />
         </Sequence>

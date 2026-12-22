@@ -251,7 +251,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="PotAnimaticFollow" component={PotAnimatic} defaultProps={{ cut: "follow" as const }} {...{ ...still, durationInFrames: POT_FRAMES }} />
       <Composition id="PotB1Full" component={PotBatch1} defaultProps={{ framed: false }} {...{ ...still, durationInFrames: B1_FRAMES }} />
       <Composition id="PotB1Framed" component={PotBatch1} defaultProps={{ framed: true }} {...{ ...still, durationInFrames: B1_FRAMES }} />
-      <Composition id="PotDraft" component={PotBatch1} defaultProps={{ framed: true }} {...{ ...still, durationInFrames: DRAFT_FRAMES }} />
+      <Composition id="PotDraft" component={PotBatch1} defaultProps={{ framed: true, cut: "subscribe" as const }} {...{ ...still, durationInFrames: DRAFT_FRAMES }} />
+      <Composition id="PotDraftFollow" component={PotBatch1} defaultProps={{ framed: true, cut: "follow" as const }} {...{ ...still, durationInFrames: DRAFT_FRAMES }} />
       <Composition id="PotTurn" component={PotTurn} {...{ ...still, durationInFrames: 150 }} />
     </Folder>
     <Composition id="Frame0Concept" component={Frame0Concept} {...still} />

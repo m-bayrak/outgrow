@@ -1,7 +1,7 @@
 // The clock of "The pot above the fire", script version 4 (ideas/2026-12-21-pot-script-v4.md):
-// shot lengths in frames (60 fps) and the voice cues. Placeholder voice: Kokoro bm_george at 1.1, one narrator,
-// public/voice/cNN.wav (git-ignored), made from src/claude/ by
-//   ~/tools/kokoro/.venv/bin/python -I ../../tools/voice-over.py ../../tools/lines-02.json public/voice 1.1
+// shot lengths in frames (60 fps) and the voice cues. The voice: one ElevenLabs take, cut into public/voice/cNN.wav
+// (git-ignored) from src/claude/ by
+//   uv run --with numpy --with soundfile python ../../tools/cut-voice.py public/voice/raw/pot-tom-a.mp3 public/voice ../../tools/cuts-02.json
 
 export type Cut = "subscribe" | "follow";
 

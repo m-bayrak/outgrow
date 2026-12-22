@@ -384,3 +384,6 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 
 ## 2026-12-22 · claude · cmy/parables-02-rough-251caa
 - Request for the final voice of version 02 (ElevenLabs, one take, both calls, target length of each line): `prompts/2026-12-22-pot-voice-elevenlabs.md`. Waits for the owner's audio file; then the cut into lines, the timing and the FOLLOW cut.
+- The owner's voice in, two takes of "Tom - Dramatic Storyteller". Take A is used (its line 4 fits the shot, 1.66 s against 1.95), cut by `tools/cut-voice.py` with `tools/cuts-02.json`; only line 4 is sped up, 5 %. No shot length and no cue changed. Audio is local: `public/voice/raw/pot-tom-a.mp3`, `-b.mp3`; the Kokoro lines are kept in `public/voice/kokoro/`.
+- The FOLLOW cut: prop `cut` of `PotBatch1`, composition `PotDraftFollow` (`PotDraft` stays SUBSCRIBE). In both the second word begins just before the slap at 13.95 s; the caption now lands on the same frame as the blow (it was one frame early).
+- Half-resolution drafts (local): `out/b1/PotFilm-half-v5-youtube.mp4`, `-instagram.mp4`; 22.0 s, voice −16.3 LUFS. Timing from the waveforms, not by ear. Open: the owner listens; then the ASMR sound.
