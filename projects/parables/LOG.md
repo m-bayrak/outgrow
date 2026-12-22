@@ -381,3 +381,6 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Open: the owner's notes on the whole film; the final voice, ASMR sound, the full render; the FOLLOW cut needs only its own caption and voice line.
 - Timing (owner): "watched" 1.8 → 1.5 s, the 0.3 s goes to the hall with the measure (0.48 → 0.78 s, the measure is drawn over 0.46 s). Everything between 6.7 and 18.0 s is 0.3 s earlier; the spoon, the coin and the length (22.0 s) are unchanged. c04 now starts 0.05 s before its shot and c05 0.12 s after its own, so that the two lines do not overlap (c04 lasts 1.63 s).
 - The FOLLOW cut is made together with the final voice (owner). Handover rewritten; the voice, the two cuts and the sound go on in a new session on this branch.
+
+## 2026-12-22 · claude · cmy/parables-02-rough-251caa
+- Request for the final voice of version 02 (ElevenLabs, one take, both calls, target length of each line): `prompts/2026-12-22-pot-voice-elevenlabs.md`. Waits for the owner's audio file; then the cut into lines, the timing and the FOLLOW cut.
