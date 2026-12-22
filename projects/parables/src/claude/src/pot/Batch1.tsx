@@ -35,7 +35,7 @@ const Snow: React.FC<{ t: number; n?: number; hole?: Hole }> = ({ t, n = 70, hol
   </svg>
 );
 
-const { AIM, SLAP, ON, LOOK, SHOUT, LAKE, OH, SAME, PAYS, LAND, TOSS } = BEAT;
+const { BACK, LID, AIM, SLAP, ON, LOOK, SHOUT, LAKE, OH, SAME, PAYS, LAND, TOSS } = BEAT;
 
 // SHOT 1: the coin between the king's thumb and index finger
 const COIN = { x: 548, y: 802, d: 220 };
@@ -116,8 +116,8 @@ const Dawn: React.FC<{ t: number }> = ({ t }) => {
 
 // SHOT 3: the king holds the coin out over the father's empty hand, then takes it back (two drawn states)
 const Refusal: React.FC<{ t: number }> = ({ t }) => {
-  const swap = t >= 0.72 ? 1 : 0; // a hard swap: a crossfade shows two arms
-  const jolt = Math.exp(-Math.max(0, t - 0.72) * 14) * (t > 0.72 ? 1 : 0);
+  const swap = t >= BACK ? 1 : 0; // a hard swap: a crossfade shows two arms
+  const jolt = Math.exp(-Math.max(0, t - BACK) * 14) * (t > BACK ? 1 : 0);
   return (
     <div style={{ position: "absolute", inset: 0, transform: `scale(${1.02 + 0.04 * span(t, 0, 1.3) + 0.015 * jolt})`, transformOrigin: "540px 1250px" }}>
       <Plate src="s3-offer.png" />
@@ -557,8 +557,8 @@ const Punch: React.FC<{ t: number }> = ({ t }) => {
 // SHOT 8A: the lid still closed, the king eager; at 0.5 s it flies up: an empty plate, a glint runs across it
 const PLATE = { x: 500, y: 1352, w: 260, h: 44 };
 const Lid: React.FC<{ t: number }> = ({ t }) => {
-  const open = t >= 0.5;
-  const u = t - 0.5;
+  const open = t >= LID;
+  const u = t - LID;
   const jolt = open ? 0.02 * Math.exp(-u * 12) : 0;
   const glint = span(u, 0.1, 0.5);
   const push = open ? 1.02 + 0.07 * easeOut(span(u, 0, 0.7)) : 1 + 0.02 * span(t, 0, 0.5);
@@ -716,7 +716,7 @@ const Shots: React.FC<{ f: number }> = ({ f }) => {
   return <Paid t={t - AT.coin} />;
 };
 
-export const PotBatch1: React.FC<{ framed: boolean; cut?: Cut }> = ({ framed, cut = "subscribe" }) => {
+export const PotBatch1: React.FC<{ framed: boolean; cut?: Cut; sound?: boolean }> = ({ framed, cut = "subscribe", sound = false }) => {
   const f = useCurrentFrame();
   const t = f / 60;
   const scene = (
@@ -759,7 +759,9 @@ export const PotBatch1: React.FC<{ framed: boolean; cut?: Cut }> = ({ framed, cu
           <Caption text="*400 YEARS*" y={228} size={104} />
         </>
       )}
-      {LINES.filter((l) => !l.cut || l.cut === cut).map((l) => (
+      {/* the mix of audio/render-pot.mjs, or the voice alone */}
+      {sound && <Audio src={staticFile(`voice/pot-mix-${cut}.wav`)} />}
+      {(sound ? [] : LINES).filter((l) => !l.cut || l.cut === cut).map((l) => (
         <Sequence key={l.id} from={Math.round(l.at * 60)} layout="none">
           <Audio src={staticFile(`voice/${l.id}.wav`)} />
         </Sequence>

@@ -32,6 +32,8 @@ export const POT_FRAMES = n;
 
 // moments inside the shots, in seconds from the start of their shot; the picture and the sound both read them
 export const BEAT = {
+  BACK: 0.72, // refusal: the king takes the coin back
+  LID: 0.5, // dinner: the lid goes up
   AIM: 0.75, // call: the cat takes aim
   SLAP: 0.95, // call: the paw on the seal
   ON: 0.37, // glasses: on the pot

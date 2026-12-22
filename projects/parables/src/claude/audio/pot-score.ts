@@ -3,7 +3,7 @@
 // ASMR: each thing sounds as its own material does close to the ear — a paw on wax, wire on clay, rope, cloth, chalk,
 // ice water, a small fire, a gold coin in a wet palm. No whistles, pops, gulps or voices. Nothing sounds in the last
 // quarter second before the coin lands. The coin's ring after the toss runs through the loop's seam into frame 0.
-// So far only 13.0–22.0 s (the owner's sample).
+// Each group starts from its own seed: a change in one leaves the approved sound of the others as it is.
 
 import { AT, BEAT, POT_FRAMES } from "../src/pot/film";
 import { Bus, SR, adEnv, clamp, crackle, db, knock, modal, noise, onePole, rng, scratch, shape, svf } from "./dsp";
@@ -21,7 +21,7 @@ const hump = (t: number, d: number) => Math.sin(Math.PI * clamp(t / d, 0, 1));
 /** 0 → 1 → 0 with soft edges of `a` and `b` seconds, for beds. */
 const gate = (t: number, d: number, a: number, b: number) => clamp(t / a, 0, 1) * clamp((d - t) / b, 0, 1);
 
-export const buildScore = (only?: (group: string) => boolean, glintKind = "a") => {
+export const buildScore = (only?: (group: string) => boolean) => {
   const dry = new Bus(DURATION + TAIL);
   const send = new Bus(DURATION + TAIL);
   const cues: Cue[] = [];
@@ -78,19 +78,13 @@ export const buildScore = (only?: (group: string) => boolean, glintKind = "a") =
     if (spin) for (let i = 0; i < x.length; i++) x[i] *= 0.62 + 0.38 * Math.cos((2 * Math.PI * spin * i) / SR); // it turns in the air
     put(t, norm(x), gain, pan, 0.3);
   };
-  /** The light running over the gold, `d` seconds. Three takes for the owner to choose from; none has noise in it. */
-  const glint = (t: number, d: number, gain: number, pan = 0) => {
-    if (glintKind === "a") {
-      // a wet fingertip on the rim of a thin glass: it swells and goes, no strike
-      const x = modal([{ f: 2093, a: 1, t60: 9 }, { f: 2099, a: 0.8, t60: 9 }, { f: 4371, a: 0.22, t60: 9 }], 0.001, seed++).slice(0, Math.round((d + 0.25) * SR));
-      put(t, norm(shape(x, (u) => (u < d / 2 ? hump(u, d) ** 2 : Math.exp(-(u - d / 2) * 9) * clamp((d + 0.25 - u) / 0.05, 0, 1)))), gain, pan, 0.5);
-    } else if (glintKind === "b") {
-      // the edges of two crystal glasses barely touching
-      put(t + d * 0.3, norm(modal([{ f: 3136, a: 1, t60: 0.7 }, { f: 3151, a: 0.7, t60: 0.6 }, { f: 7230, a: 0.25, t60: 0.3 }], 0.004, seed++)), gain, pan, 0.5);
-    } else {
-      // a fine gold chain let down link by link
-      for (let k = 0; k < 8; k++) put(t + (d * k) / 8, norm(modal([{ f: 5200 + 430 * ((k * 3) % 5), a: 1, t60: 0.09 }, { f: 8100 + 350 * ((k * 2) % 5), a: 0.4, t60: 0.05 }], 0.0015, seed++)), gain - 2 - 5 * Math.abs(k / 3.5 - 1), pan + 0.05 * (k - 4), 0.35);
-    }
+  /** The light on the gold: the edges of two crystal glasses barely touching (the owner's choice of three). */
+  const glint = (t: number, gain: number, pan = 0) =>
+    put(t, norm(modal([{ f: 3136, a: 1, t60: 0.7 }, { f: 3151, a: 0.7, t60: 0.6 }, { f: 7230, a: 0.25, t60: 0.3 }], 0.004, seed++)), gain, pan, 0.5);
+  /** A wet fingertip on the rim of a glass: it swells and goes, no strike. */
+  const rim = (t: number, d: number, f: number, gain: number, pan = 0) => {
+    const x = modal([{ f, a: 1, t60: 12 }, { f: f * 1.003, a: 0.8, t60: 12 }, { f: f * 2.09, a: 0.2, t60: 12 }], 0.001, seed++).slice(0, Math.round(d * SR));
+    put(t, norm(shape(x, (u) => Math.sin(Math.PI * (u / d) ** 0.8) ** 2)), gain, pan, 0.4);
   };
   /** Water moved by a body: a breath of low noise, then fine wet grains. */
   const slosh = (t: number, d: number, gain: number, pan = 0) => {
@@ -122,7 +116,98 @@ export const buildScore = (only?: (group: string) => boolean, glintKind = "a") =
     grains(t, d, (u) => 7 * gate(u, d, a, b), gain + 18, 900, 0.3);
   };
 
+  if (want("promise")) {
+    seed = 9000;
+    const t = AT.promise;
+    lake(t, AT.dawn, -31, 0.4, 0.1);
+    glint(t + 0.42, -25, 0.05);
+    cue(t + 0.42, "The coin in the king's fingers glints", "two crystal edges touching, over the night air");
+    slosh(t + 1.0, 0.7, -24, -0.1);
+    [1.32, 1.78, 1.86].forEach((d, k) => ice(t + d, 2150 + 330 * k, -27 - k, 0.45 - 0.5 * k));
+    cue(t + 1.0, "The father in the lake", "water moving round him, ice ticking");
+    rim(t + 2.4, 0.95, 1047, -30);
+    cue(t + 2.4, "The coin becomes the moon", "a wet fingertip on the rim of a glass");
+  }
+
+  if (want("dawn")) {
+    seed = 9100;
+    const t = AT.dawn;
+    lake(t, AT.refusal - t + 0.05, -33, 0.05, 0.1);
+    [0.52, 0.6, 0.71, 0.76, 0.88].forEach((d, k) => ice(t + d, 3100 + 270 * ((k * 2) % 5), -28 - (k % 2) * 3, 0.15 * (k % 2 ? 1 : -1)));
+    cue(t + 0.52, "Dawn; he still stands", "frost letting go, five fine ticks");
+  }
+
+  if (want("refusal")) {
+    seed = 9200;
+    const t = AT.refusal;
+    lake(t, AT.watched - t + 0.05, -34, 0.05, 0.1);
+    cloth(t, 0.35, -25, 0.1, 750);
+    const s = t + BEAT.BACK;
+    cloth(s - 0.02, 0.32, -18, 0.15, 850);
+    pad(s + 0.03, 210, -17, 0.15, 0.06);
+    coin(s + 0.035, -26, 0.07, 0.15);
+    cue(s, "The king takes the coin back", "a heavy sleeve, gold closed in a fist");
+  }
+
+  if (want("watched")) {
+    seed = 9300;
+    const t = AT.watched;
+    lake(t, AT.lamp - t + 0.05, -30, 0.05, 0.1);
+    for (let k = 0; k < 17; k++) wire(t + 0.25 + (0.9 * (k + 1)) / 17, 2300 + 140 * ((k * 5) % 7), -31 - (k % 3), -0.3 + 0.045 * k, 0.03);
+    cue(t + 0.25, "A dotted line from his eye to the lamp", "a fingernail along a string of beads");
+  }
+
+  if (want("lamp")) {
+    seed = 9400;
+    const t = AT.lamp;
+    lake(t, AT.nod - t, -36, 0.05, 0.05);
+    fire(t, AT.nod - t, -30, 1, 0.1, 0.05);
+    cue(t, "The lamp up close", "a wick burning near the ear");
+    rim(t + 0.4, 1.0, 1319, -24, 0.05);
+    cue(t + 0.4, "Summer grows round the lamp in a glass globe", "a wet fingertip on the rim, a little higher");
+    [0.44, 0.84, 1.26].forEach((d, k) => cloth(t + d, 0.2, -25 - 2 * k, 0.1, 480));
+    cue(t + 0.44, "The fire-bird's wings", "three soft feather strokes");
+  }
+
+  if (want("nod")) {
+    seed = 9500;
+    const t = AT.nod;
+    fire(t, AT.turn - t, -33, 0.3);
+    [0.04, 0.14, 0.23].forEach((d, k) => cloth(t + d, 0.24, -21 - k, 0.5 - 0.35 * k, 800 + 160 * k));
+    cue(t + 0.04, "The court nods", "three robes, one after another");
+  }
+
+  if (want("turn")) {
+    seed = 9600;
+    const t = AT.turn;
+    put(t, norm(scratch({ seconds: 0.4, seed: seed++, tone: 2600 })), -23, -0.1);
+    cue(t, "A line turns the picture into a drawing", "chalk across a board");
+    wire(t + 0.6, 880, -20, 0, 0.35);
+    cue(t + 0.6, "His gaze pulls taut", "one thread plucked with a fingernail");
+    creak(t + 0.64, 0.56, (u) => 30 + 55 * hump(u, 0.56), 460, -18);
+    cue(t + 0.64, "The drawing turns by a quarter", "a rope taking a weight");
+    clay(t + 1.24, 540, -19, 0, 0.14);
+    fire(t + 1.15, 0.47, -26, 0.8, 0.25, 0.05);
+    cue(t + 1.24, "He becomes the pot, the lamp a fire", "one knuckle on clay, the fire comes up");
+  }
+
+  if (want("dinner")) {
+    seed = 9700;
+    const t = AT.dinner;
+    fire(t, 1.22, -32, 0.3);
+    const s = t + BEAT.LID;
+    put(s, norm(modal([{ f: 1180, a: 1, t60: 0.5 }, { f: 1187, a: 0.6, t60: 0.45 }, { f: 2890, a: 0.35, t60: 0.25 }, { f: 4720, a: 0.12, t60: 0.12 }], 0.003, seed++)), -20, 0.15, 0.3);
+    cloth(s, 0.22, -25, 0.3, 1300);
+    cue(s, "She lifts the lid", "its rim leaving the porcelain, a thin sleeve");
+    clay(s + 0.26, 2350, -21, 0, 0.2);
+    cue(s + 0.26, "An empty plate", "a fingernail on porcelain");
+    fire(t + 1.2, AT.call - t - 1.18, -26, 0.8);
+    creak(t + 1.42, 0.55, (u) => 24 + 18 * hump(u, 0.55), 430, -25);
+    cue(t + 1.2, "The pot far above the tiny fire", "the fire below, the rope creaks once");
+  }
+
   if (want("call")) {
+    seed = 7300;
     const t = AT.call;
     fire(t, 1.6, -30, 0.4, 0.05, 0.1);
     cloth(t + 0.05, 0.5, -30, -0.2, 700);
@@ -139,6 +224,7 @@ export const buildScore = (only?: (group: string) => boolean, glintKind = "a") =
   }
 
   if (want("glasses")) {
+    seed = 7313;
     const t = AT.glasses;
     fire(t, BEAT.LOOK + 0.05, -32, 0.3); // the room goes on between the shots
     [0.06, 0.15, 0.24].forEach((d, k) => wire(t + d, 3300 + 420 * k, -29, -0.1 + 0.1 * k));
@@ -154,6 +240,7 @@ export const buildScore = (only?: (group: string) => boolean, glintKind = "a") =
   }
 
   if (want("shout")) {
+    seed = 7326;
     const t = AT.tooFar;
     fire(t, BEAT.LAKE + 0.02, -32, 0.3);
     cloth(t, 0.4, -17, 0, 650);
@@ -172,6 +259,7 @@ export const buildScore = (only?: (group: string) => boolean, glintKind = "a") =
   }
 
   if (want("punch")) {
+    seed = 7348;
     const t = AT.punch;
     fire(t, 0.67, -32, 0.3);
     cloth(t + 0.06, 0.22, -24, -0.1, 1300);
@@ -190,22 +278,22 @@ export const buildScore = (only?: (group: string) => boolean, glintKind = "a") =
   }
 
   if (want("coin")) {
+    seed = 7373;
     const t = AT.spoon;
     fire(t, 0.72, -31, 0.3, 0.05, 0.3);
     cloth(t + 0.12, 0.3, -24, 0.2, 800);
     const p = t + BEAT.PAYS;
     cloth(p, 0.26, -20, 0.1, 1000);
-    glint(p + 0.1, 0.28, -21, 0.15);
-    cue(p, "He takes out the coin, looking away; it glints", "robe, then the glint");
+    glint(p + 0.184, -21, 0.15);
+    cue(p, "He takes out the coin, looking away; it glints", "robe, then two crystal edges touching");
     const c = AT.coin;
     const s = c + BEAT.LAND;
     cue(c, "The coin falls", "nothing, a quarter of a second");
+    seed = 7382;
     pad(s, 190, -11, 0.1, 0.07);
     coin(s, -10, 0.55, 0.1);
     [1, 2].forEach((k) => coin(s + (k * Math.PI) / 17, -19 - 6 * k, 0.22, 0.12));
     cue(s, "It lands in the wet palm", "skin, a gold ring half muted by the hand, two small touches");
-    glint(c + 0.42, 0.32, -25, 0.1);
-    cue(c + 0.42, "The light runs over the coin in the palm", "the same glint, softer");
     // no spray and no water here: under the ring they were heard as a rustle (owner). The night air comes back late.
     lake(s + 0.45, DURATION - s - 0.15, -39, 0.6, 0.3);
     const u = c + BEAT.TOSS;
