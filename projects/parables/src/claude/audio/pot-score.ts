@@ -136,9 +136,9 @@ export const buildScore = (only?: (group: string) => boolean, samples: { wind?: 
     seed = 9000;
     const t = AT.promise;
     // no water here (owner): a recorded wind (references/REFERENCES.md), kept low so that it is not a rustle under the first words
-    // two gusts, [middle, half width, strength], in the narrator's small gaps; almost nothing between them (owner)
-    const gusts = [[0.82, 0.42, 1], [2.78, 0.4, 0.9]];
-    const blow = (u: number) => gusts.reduce((s, [m, w, g]) => s + (Math.abs(u - m) < w ? g * Math.cos((Math.PI / 2) * ((u - m) / w)) ** 2 : 0), 0.12 * gate(u, 3.2, 0.3, 0.3));
+    // two gusts, [middle, half width, strength]: a pause of the narrator, then the father; almost nothing around them (owner)
+    const gusts = [[0.82, 0.42, 1], [1.92, 0.45, 0.75]];
+    const blow = (u: number) => gusts.reduce((s, [m, w, g]) => s + (Math.abs(u - m) < w ? g * Math.cos((Math.PI / 2) * ((u - m) / w)) ** 2 : 0), 0.12 * gate(u, 2.6, 0.3, 0.3));
     if (samples.wind) recording(t, 3.2, samples.wind, -24, blow);
     cue(t, "The night over the lake", "a real light wind in a Swedish wood, two soft gusts");
     seed = 9005;

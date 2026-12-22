@@ -402,3 +402,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner on v11: the synthesized wind is so-so and too close to the swell under the moon. Replaced by a real recording the owner chose and downloaded (CC0, link in `references/REFERENCES.md`), 0–3.2 s: `out/b1/PotFilm-half-v12-*.mp4` (local). The file and its cut are git-ignored (`public/voice/raw/`, `public/voice/wind.wav`; the cutting command is in `audio/render-pot.mjs`).
 - Owner: the wind covers the narrator; quieter, or in gusts. Both: 4 dB lower and three soft gusts at 0.8, 1.9 and 2.8 s, almost nothing between them: `out/b1/PotFilm-half-v13-*.mp4` (local).
 - Owner: two gusts are enough. The middle one, under the words, is out; 0.8 and 2.8 s stay: `out/b1/PotFilm-half-v14-*.mp4` (local).
+- Owner: the two gusts are the ones at 0.8 and 1.9 s; none at 2.8 s: `out/b1/PotFilm-half-v15-*.mp4` (local).
