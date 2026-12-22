@@ -92,6 +92,29 @@ export const buildScore = (only?: (group: string) => boolean) => {
     put(t, norm(shape(x, (u) => (u / d) ** 0.6 * (1 - u / d) ** 1.3)), gain, pan, 0.2);
     grains(t + 0.05, d, (u) => 260 * hump(u, d), gain + 4, 1500, 0.7);
   };
+  /** Cold water lapping, without any noise: many tiny air bubbles, each a short tone that rises a little as it closes. */
+  const ripple = (t: number, d: number, count: number, gain: number, pan = 0) => {
+    const r = rng(seed++);
+    const u = () => (r() + 1) / 2;
+    const L = new Float64Array(Math.round((d + 0.15) * SR));
+    const R = new Float64Array(L.length);
+    for (let k = 0; k < count; k++) {
+      const at = d * (0.5 + 0.5 * (u() + u() - 1)); // most of them in the middle of the lap
+      const f = 520 * 2 ** (2.1 * u()); // 520–2230 Hz
+      const t60 = 0.03 + 34 / f;
+      const a = (0.3 + 0.7 * u()) * (700 / f) ** 0.5;
+      const p = clamp(pan + 0.6 * r(), -1, 1);
+      let ph = 0;
+      for (let i = 0, i0 = Math.round(at * SR); i < t60 * SR && i0 + i < L.length; i++) {
+        ph += (2 * Math.PI * f * (1 + (0.12 * i) / (t60 * SR))) / SR;
+        const v = a * Math.sin(ph) * adEnv(i, 0.003, t60);
+        L[i0 + i] += v * Math.cos(((p + 1) * Math.PI) / 4);
+        R[i0 + i] += v * Math.sin(((p + 1) * Math.PI) / 4);
+      }
+    }
+    dry.addStereo(t, L, R, db(gain));
+    send.addStereo(t, L, R, db(gain) * 0.35);
+  };
   /** Ice under strain: one tick and a thin tail. */
   const ice = (t: number, f: number, gain: number, pan = 0) =>
     put(t, norm(modal([{ f, a: 1, t60: 0.1 }, { f: f * 1.38, a: 0.6, t60: 0.07 }, { f: f * 2.2, a: 0.4, t60: 0.05 }], 0.0005, seed++)), gain, pan, 0.4);
@@ -119,7 +142,11 @@ export const buildScore = (only?: (group: string) => boolean) => {
   if (want("promise")) {
     seed = 9000;
     const t = AT.promise;
-    // no water and no air here: under the first words they were heard as a rustle (owner)
+    // no noise here: under the first words it was heard as a rustle (owner). Water as separate small bubbles instead.
+    ripple(t + 0.1, 0.7, 20, -24, 0.2);
+    ripple(t + 0.98, 0.85, 34, -21, -0.1);
+    ripple(t + 2.05, 0.8, 18, -25, 0.25);
+    cue(t + 0.1, "The night lake", "cold water lapping in three small waves, the middle one round the father");
     seed = 9005;
     glint(t + 0.42, -25, 0.05);
     cue(t + 0.42, "The coin in the king's fingers glints", "two crystal edges touching");
