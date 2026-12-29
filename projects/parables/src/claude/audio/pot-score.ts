@@ -193,14 +193,14 @@ export const buildScore = (only?: (group: string) => boolean, samples: { wind?: 
     seed = 9500;
     const t = AT.nod;
     fire(t, AT.turn - t, -33, 0.3);
-    [0.04, 0.14, 0.23].forEach((d, k) => cloth(t + d, 0.24, -21 - k, 0.5 - 0.35 * k, 800 + 160 * k));
-    cue(t + 0.04, "The court nods", "three robes, one after another");
+    cue(t, "The court nods", "only the fire in the hall; robes here sounded like chalk before the chalk (owner)");
   }
 
   if (want("turn")) {
-    seed = 9601;
+    seed = 9600;
     const t = AT.turn;
-    // no chalk on the cut to red: the plucked thread is enough (owner)
+    put(t, norm(scratch({ seconds: 0.4, seed: seed++, tone: 2600 })), -23, -0.1);
+    cue(t, "A line turns the picture into a drawing", "chalk across a board");
     wire(t + 0.6, 880, -20, 0, 0.35);
     cue(t + 0.6, "His gaze pulls taut", "one thread plucked with a fingernail");
     creak(t + 0.64, 0.56, (u) => 30 + 55 * hump(u, 0.56), 460, -18);
