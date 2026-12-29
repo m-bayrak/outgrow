@@ -1,8 +1,8 @@
-# Handover · parables · 2026-12-29 · claude · claude/parables-02-master
+# Handover · parables · 2026-12-29 · claude · claude/pot-page
 
 ## Now
 - Version `01` "The Pebbles" is published. Version `02`, **The pot above the fire**, is finished: 22.0 s, final voice, sound, two full renders in `src/claude/out/final/` (git-ignored). The owner approved the picture, the voice and the sound.
-- Version 02 is in `project.json` and `docs/` (SUBSCRIBE cut), live on the site; its master is the release `parables-02`. The FOLLOW master exists only on the owner's computer.
+- The film is live, on its own page: `projects/pot-above-the-fire/` holds its `project.json`, creation tree and prompts; code and pictures stay here. The master is the release `parables-02`; the FOLLOW master exists only on the owner's computer.
 
 ## Approved
 - Two cuts: `PotFilm` (SUBSCRIBE, YouTube and universal) and `PotFilmFollow` (FOLLOW, Instagram).

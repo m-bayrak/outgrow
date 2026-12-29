@@ -420,3 +420,6 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-29 · claude · claude/parables-02-master
 - Version 02 merged (PR 44) and live on the site. The SUBSCRIBE master is in the GitHub release `parables-02` and linked from `project.json`, so the site offers it as a download.
 - Open: the owner posts both cuts; the next parable.
+
+## 2026-12-29 · claude · claude/pot-page
+- "The Pot Above the Fire" has its own page now (owner): version 02 left this `project.json` for `projects/pot-above-the-fire/`, and its prompts moved with it. Entries above name their former path, `prompts/*-pot-*`. The code, pictures and ideas stay here.

@@ -72,7 +72,7 @@
 | `pebbles-shot18-walk-sheet.jpg` (Claude, 2026-12-16) | SHOT 18 B with the new walk (study `q36`), composition `Palace`. |
 | `pebbles-film-overview-sheet.jpg` (Claude, 2026-12-16) | The whole piece at two frames a second (study `q37`), composition `Film`. |
 | `pebbles-film-overview-sheet-2.jpg` (Claude, 2026-12-16) | The same with the caption over the era burst (study `q38`). |
-| `pot-props-sheet-clean-b.png` (ChatGPT, run by the owner, 2026-12-21) | The canon for the props of version 02: lamp and frozen lamp, pot and pot in glasses, tiny fire, dinner table, coin, king's spoon, glasses, napkin, notice, seal, the palace cat in four poses. Made from Codex's sheets after `prompts/2026-12-21-pot-props-sheet-clean-codex.md`. Known weak spots, handled in the shots: the crown on the spoon's handle reads as fork tines (keep it in the king's fist or out of view); the icicle reads as a glass rod (draw it in code). |
+| `pot-props-sheet-clean-b.png` (ChatGPT, run by the owner, 2026-12-21) | The canon for the props of version 02: lamp and frozen lamp, pot and pot in glasses, tiny fire, dinner table, coin, king's spoon, glasses, napkin, notice, seal, the palace cat in four poses. Made from Codex's sheets after `../pot-above-the-fire/prompts/2026-12-21-pot-props-sheet-clean-codex.md`. Known weak spots, handled in the shots: the crown on the spoon's handle reads as fork tines (keep it in the king's fist or out of view); the icicle reads as a glass rod (draw it in code). |
 
 ## External references (not stored)
 
