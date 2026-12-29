@@ -1,8 +1,8 @@
-# Handover · parables · 2026-12-29 · claude · claude/parables-02-pot
+# Handover · parables · 2026-12-29 · claude · claude/pot-page
 
 ## Now
 - Version `01` "The Pebbles" is published. Version `02`, **The pot above the fire**, is finished: 22.0 s, final voice, sound, two full renders in `src/claude/out/final/` (git-ignored). The owner approved the picture, the voice and the sound.
-- Version 02 is in `project.json` and `docs/` (SUBSCRIBE cut), with a PR from `claude/parables-02-pot`: it goes live when the owner merges it.
+- The film is live, on its own page: `projects/pot-above-the-fire/` holds its `project.json`, creation tree and prompts; code and pictures stay here. The master is the release `parables-02`; the FOLLOW master exists only on the owner's computer.
 
 ## Approved
 - Two cuts: `PotFilm` (SUBSCRIBE, YouTube and universal) and `PotFilmFollow` (FOLLOW, Instagram).
@@ -20,7 +20,7 @@
 - A change of sound only: put the new mix under an existing render with ffmpeg, no new render of the picture.
 
 ## Next
-1. After the merge: the master as a release `parables-02`, if the owner asks (`AGENTS.md`, *Publishing a version*, step 6).
+1. The owner posts the two cuts; then the numbers and what they teach (`PUBLISHING.md`), and the next parable.
 2. For Instagram: closed captions on; Meta's voice translation refuses videos with sound effects.
 
 ## Traps

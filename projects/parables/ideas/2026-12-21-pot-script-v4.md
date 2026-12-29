@@ -6,7 +6,7 @@ status: proposed
 
 # The pot above the fire — script, version 4
 
-**Idea.** The script after two rounds of review with Codex (requests: `prompts/2026-12-21-pot-script-review-codex.md`). It replaces the voice lines of `2026-12-18-pot-above-the-fire.md`; that file's turn geometry, screenshot frame, cat and risks still hold. The story now states the king's promise first, shows that the father only watched the lamp, and ends on the coin, without a final line.
+**Idea.** The script after two rounds of review with Codex (requests: `../pot-above-the-fire/prompts/2026-12-21-pot-script-review-codex.md`). It replaces the voice lines of `2026-12-18-pot-above-the-fire.md`; that file's turn geometry, screenshot frame, cat and risks still hold. The story now states the king's promise first, shows that the father only watched the lamp, and ends on the coin, without a final line.
 
 **Rules kept.** One narrator in a flat chronicle tone reads every line, quotes included; who speaks is shown by the picture. One new device: the turn by 90 degrees. The coin becoming the moon is a plain match cut by shape, without the red dimension or the soul. 22.0 s with the placeholder voice (Kokoro bm_george at 1.1, one narrator). Whether to cut the silent shots is decided once the real shots exist (the owner, 2026-12-21). Times follow `src/claude/src/pot/film.ts`.
 
