@@ -1,36 +1,31 @@
-# Handover · parables · 2026-12-22 · claude · cmy/parables-02-rough-251caa
+# Handover · parables · 2026-12-29 · claude · cmy/parables-02-rough-251caa
 
 ## Now
-- Version `01` "The Pebbles" is published. Version `02`, **The pot above the fire**: the picture is whole, 22.0 s, `PotDraft`, half-resolution draft v4 (`src/claude/out/b1/PotFilm-half-v4.mp4`). The voice is still the Kokoro placeholder, there are no sound effects.
-- The owner has seen v4 and moves on to the final voice; no further notes on the picture so far. Nothing is pushed, no PR: the owner decides when.
+- Version `01` "The Pebbles" is published. Version `02`, **The pot above the fire**, is finished: 22.0 s, final voice, sound, two full renders in `src/claude/out/final/` (git-ignored). The owner approved the picture, the voice and the sound.
+- Not published, not pushed, no PR: each waits for the owner's word.
 
 ## Approved
-- Two cuts: SUBSCRIBE (YouTube, universal) and FOLLOW (Instagram: voice "Meanwhile, follow.", caption FOLLOW / A NEW STORY EVERY WEEK). The switch is made together with the final voice (owner, 2026-12-22).
-- The final voice is one ElevenLabs take of one narrator, made by the owner, cut by us (BRIEF, 2026-12-16).
-- Sound is ASMR only: close, real materials; no whistles, slides, pops, gulps or wordless voices.
-- Framed look, captions above the frame (white line, orange line); the turn is full screen on red.
-- No final line: the film ends on the coin and loops into frame 0.
+- Two cuts: `PotFilm` (SUBSCRIBE, YouTube and universal) and `PotFilmFollow` (FOLLOW, Instagram).
+- The voice: one ElevenLabs take, "Tom - Dramatic Storyteller", take A.
+- The sound: ASMR, synthesized, plus one recorded wind (CC0, link in `references/REFERENCES.md`). Glint: two crystal edges. The coin in the palm stays as it is.
 
 ## Files
-- `src/claude/src/pot/film.ts`: shot lengths (`SHOTS`, `AT`) and voice cues (`LINES`, `c07` / `c07f`). The clock of the film.
-- `src/claude/src/pot/Batch1.tsx`: the whole film. `Call` holds AIM / SLAP; the SUBSCRIBE caption and the filter `l.cut !== "follow"` near the end are hard-coded. `src/Root.tsx`: `PotDraft`.
-- `src/claude/src/pot/Turn2.tsx`: the red turn. `src/claude/scripts/prep-pot-b1.py`: all picture layers.
-- `tools/lines-02.json`, `tools/voice-over.py` (placeholder), `tools/cut-voice.py` (one take into lines).
-- `prompts/2026-12-16-pebbles-voice-elevenlabs.md`: how the voice of 01 was ordered. `src/claude/audio/`: the mix of 01.
-- `ideas/2026-12-21-pot-script-v4.md`: the script (its times are older than `film.ts`).
+- `src/claude/src/pot/film.ts`: the clock (`SHOTS`, `AT`, `BEAT`, `LINES`), read by the picture and the sound.
+- `src/claude/src/pot/Batch1.tsx`: the whole film; props `cut`, `sound`. `src/Root.tsx`: the compositions.
+- `src/claude/audio/pot-score.ts`: the sounds, one group per shot, each with its own seed. `audio/render-pot.mjs`: the mix.
+- `tools/cut-voice.py` with `tools/cuts-02.json`: the take into lines.
 
 ## How
-- In `src/claude/`: `pnpm -s lint`; `npx remotion bundle src/index.ts --out-dir=build`; `npx remotion render build PotDraft out/b1/x.mp4 --scale=0.5 --codec=h264 --crf=20` (about 25 s, `--frames=a-b` for a part); still: `npx remotion still build PotDraft out/b1/x.png --frame=N --scale=0.5`.
-- Layers: `uv run -q --with pillow --with numpy --with scipy python scripts/prep-pot-b1.py`.
+- In `src/claude/`: `node audio/render-pot.mjs subscribe`, `… follow` (mixes), `--map` (list of sounds); `npx remotion bundle src/index.ts --out-dir=build`; `npx remotion render build PotFilm out/final/x.mp4 --codec=h264 --crf=18`.
+- A change of sound only: put the new mix under an existing render with ffmpeg, no new render of the picture.
 
 ## Next
-1. The text and settings for the owner's ElevenLabs take (all lines, both "subscribe" and "follow").
-2. Cut it, fit `LINES` and the cuts to it; the paw lands on the word in each version (placeholder: "subscribe" 1.56 s, "follow" 1.26 s for the whole line).
-3. The FOLLOW switch as a prop and a second composition. 4. ASMR sound and the mix. 5. Full renders of both cuts. Publishing only on the owner's word.
+1. On the owner's word: publish version 02 (`AGENTS.md`, *Publishing a version*), `scripts/check-branch.sh`, PR. Ask which cut the site shows.
+2. For Instagram: closed captions on; Meta's voice translation refuses videos with sound effects.
 
 ## Traps
-- c04 lasts 1.63 s in a 1.5 s shot: it starts 0.05 s early and c05 0.12 s late. Check overlaps after every change of length.
+- Noise reads as a rustle to the owner: robes, air, water. Keep it low and rare, or use a real recording. Rising ticks, ringing clay and rope creaks can sound cartoonish.
+- Notes on a sample are not approval: do only them, then ask before going on. When a note is unclear, name the times and ask.
 - `public/pot/`, `public/voice/`, `out/`, `build/` are git-ignored: they exist only in this worktree.
-- zsh does not split `$VAR` in loops. The agent cannot hear: measure, say so, let the owner listen.
-- To the owner: Ukrainian, short; Codex tasks as one ready message with the full repo path; saved prompts say `<repo>`.
-- Do not push `claude/parables-concept-frames-3ca41e` (local paths in its history); run `scripts/check-branch.sh` before any push.
+- The agent cannot hear: measure, say so, let the owner listen. To the owner: Ukrainian, short.
+- Do not push `claude/parables-concept-frames-3ca41e` (local paths in its history).

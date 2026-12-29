@@ -408,3 +408,5 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner: v15 is fine up to the moon; the chalk on the cut to red (9.1 s) is out, the plucked thread after it is enough: `out/b1/PotFilm-half-v16-*.mp4` (local). The notes on the sound go on, one at a time.
 - Correction (owner): the rustle meant was the court's robes at 8.5–9.0 s, not the chalk. The chalk at 9.1 s is back as in v15, the robes are out: `out/b1/PotFilm-half-v17-*.mp4` (local).
 - Owner on v17: 8.5–10 s is fine; the glasses going on the pot sounded cartoonish. The ringing clay, the three rising ticks and the rope creak are out; one quiet wire tick (14.76 s) and one dull touch on clay (14.97 s) instead: `out/b1/PotFilm-half-v18-*.mp4` (local).
+- The owner approved the sound and asked for both versions. Full renders (local): `out/final/pot-above-the-fire-youtube-subscribe.mp4` and `-instagram-follow.mp4`, 1080 × 1920, 60 fps, 1320 frames, 22.0 s, about 10.6 MB each, −14.0 LUFS, peak −2.4 dBFS; no black frames, no freezes of 0.4 s or more. Handover rewritten.
+- Open: publishing version 02 and a PR, on the owner's word.
