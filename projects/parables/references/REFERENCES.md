@@ -72,8 +72,11 @@
 | `pebbles-shot18-walk-sheet.jpg` (Claude, 2026-12-16) | SHOT 18 B with the new walk (study `q36`), composition `Palace`. |
 | `pebbles-film-overview-sheet.jpg` (Claude, 2026-12-16) | The whole piece at two frames a second (study `q37`), composition `Film`. |
 | `pebbles-film-overview-sheet-2.jpg` (Claude, 2026-12-16) | The same with the caption over the era burst (study `q38`). |
+| `pot-props-sheet-clean-b.png` (ChatGPT, run by the owner, 2026-12-21) | The canon for the props of version 02: lamp and frozen lamp, pot and pot in glasses, tiny fire, dinner table, coin, king's spoon, glasses, napkin, notice, seal, the palace cat in four poses. Made from Codex's sheets after `prompts/2026-12-21-pot-props-sheet-clean-codex.md`. Known weak spots, handled in the shots: the crown on the spoon's handle reads as fork tines (keep it in the king's fist or out of view); the icicle reads as a glass rod (draw it in code). |
 
 ## External references (not stored)
 
 | Source | Specific lesson (with time ranges) |
 | --- | --- |
+| [Soft Wind Ambience](https://freesound.org/people/cribbler/sounds/380379/) by cribbler, Freesound, CC0 (external, not stored) | The wind of the first shot of film 02: 13.4–16.8 s, softened above 3.5 kHz. |
+| `images/pot-shot-01-plate.png`, `pot-shot-01-coin.png`, `pot-shot-02-night-plate.png`, `pot-shot-02-dawn-plate.png`, `pot-shot-03-plate.png`, `pot-shot-04-plate.png` | Codex, 2026-12-21: full-bleed plates of batch 1 (shots 1–4) from the picks 1B, 2A, 2B, 3B, 4A; the coin apart, the moon and the king's hand in shot 3 removed. | Layers for `src/claude/src/pot/Batch1.tsx` via `scripts/prep-pot-b1.py`. The dawn plate's canopy top is blurred (patched in the prep). |

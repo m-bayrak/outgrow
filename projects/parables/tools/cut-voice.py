@@ -1,9 +1,11 @@
-"""Cut one ElevenLabs take into the film's 13 lines.
+"""Cut one ElevenLabs take into the lines of a film.
 
 The take is one file with a pause after each line. Inside a line the pauses are tightened to fit the cut; a line may be
 sped up a little (pitch kept). Levels are evened out over the whole take first. Needs ffmpeg.
 Run from src/claude: uv run --with numpy --with soundfile python ../../tools/cut-voice.py public/voice/raw/tom-1.mp3 public/voice
+Film 02 has its cuts in a file, given last: ... public/voice/raw/pot-tom-a.mp3 public/voice ../../tools/cuts-02.json
 """
+import json
 import subprocess
 import sys
 
@@ -28,6 +30,8 @@ LINES = {
     "a12": (1.0, [(30.15, 31.29, 0)]),
     "a13": (1.0, [(31.96, 33.55, 0)]),
 }
+if len(sys.argv) > 3:
+    LINES = json.load(open(sys.argv[3]))
 PAD = 0.03  # s kept on each side of a piece, faded
 
 level = f"{out}/raw/_level.wav"

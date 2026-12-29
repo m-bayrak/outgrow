@@ -49,6 +49,21 @@ status: proposed
 - "Your turn": a still with the problem of the next parable a few days before it, asking what the viewer would do.
 - Each film leaves a fragment of the orange line; after a dozen films they join into one drawing.
 
+**Around a film, at posting time** (Claude, 2026-12-21; one request per place).
+- Description: first line the hook, second "The next story is already in this one.", then the source credit, then "Exhibit 0N of The Thread Within: old parables, unfair rules, and the people who find a way around them. 🟠 Follow the thread. The next parable is already on its way."
+- Pinned comment: only the question for viewers, no request to follow.
+- Replies in the first hours, where it fits: "The next story is already hidden in this film. Did you spot it?" (only when the object is really there).
+- Cover: a small line "EXHIBIT 02 · THE ROYAL COOKING SYSTEM".
+- YouTube Shorts: link each film to the previous one as its related video, both ways. No call in the title.
+- Instagram stories on the day: the screenshot frame, a link sticker, "Exhibit 02 is out. Can you see the twist before it comes?"; the next day "Follow before the king bans us."
+- LinkedIn: no request to follow; close on a question about the reader's own experience.
+
+**Calls inside a film, for later episodes** (Claude, 2026-12-21; none adds time).
+- A royal decree on a wall the camera passes anyway: "ROYAL DECREE / DO NOT FOLLOW THE THREAD.", with a seal. A joke inside the parable's world; few read it on the first view, the replays find it.
+- A small line under the final words, "• FOLLOW THE THREAD", appearing with them and not moving. It weighs on the ending where viewers leave.
+- A coin, plate or other object with FOLLOW stamped on it: an easter egg, too small to read at speed.
+- Left out: a card or a spoken request at the end; it adds 1.5–2 s where viewers leave and would blur the test of the shorter ending.
+
 **Left out.** A studio sign-off before the loop (Gemini): it adds time exactly where viewers leave.
 
 **How to tell it works.** Follows per thousand viewers, compared with The Pebbles at the same age.

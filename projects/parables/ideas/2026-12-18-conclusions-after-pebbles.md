@@ -18,6 +18,8 @@ status: proposed
 - Perhaps a funny parallel story, for example a cheerful ant.
 - A smart, quick line about subscribing and commenting.
 
+**Added 2026-12-21.** Final lines built as a pair, "he did this / she did that", like "He fixed the game. / She changed the question." or "The king made the rule. She served it.", only more inventive, may draw a female audience. Version 02 ends without a final line, so it is the control: compare the share of women viewers of 01 and 02, and bring the pair back in a later parable.
+
 **Claude's notes, checked against the film.**
 - Confirmed: between 0 and 8 s "two black pebbles" is shown in frame 0, the burst of eras, the red bag, the X-ray and the attention shots. Rule of thumb: one fact, one shot; a repeat must add something new.
 - Confirmed: the office holds about 2 s on one gesture, a wide shot and then a close one.

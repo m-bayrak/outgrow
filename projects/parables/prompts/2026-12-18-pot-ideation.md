@@ -2,7 +2,7 @@
 date: 2026-12-18
 author: claude
 tool: Gemini, Codex (run by the owner)
-used_for: []
+used_for: ["02"]
 ---
 
 # The pot above the fire — ideation request

@@ -1,4 +1,4 @@
-import { Audio, Composition, Sequence, Series, staticFile } from "remotion";
+import { Audio, Composition, Folder, Sequence, Series, staticFile } from "remotion";
 import { Frame0Brief, Frame0Concept } from "./pebbles/Frame0";
 import { Frame0Layers, LOOP_FRAMES } from "./pebbles/Frame0Layers";
 import { FILM_FRAMES } from "./pebbles/film";
@@ -19,6 +19,10 @@ import { Court, COURT_FRAMES } from "./pebbles/Court";
 import { Palace, PALACE_FRAMES } from "./pebbles/Palace";
 import { Voice } from "./pebbles/Voice";
 import { Pair } from "./pebbles/Pair";
+import { PotTurn } from "./pot/Turn";
+import { PotAnimatic } from "./pot/Animatic";
+import { B1_FRAMES, DRAFT_FRAMES, PotBatch1 } from "./pot/Batch1";
+import { POT_FRAMES } from "./pot/film";
 
 // SHOT 2 (0.8 s) cut into SHOT 3 (0.5 s): the draft for timing the cut.
 const Shots23: React.FC = () => (
@@ -242,6 +246,17 @@ const still = { durationInFrames: 60, fps: 60, width: 1080, height: 1920 };
 
 export const RemotionRoot: React.FC = () => (
   <>
+    <Folder name="Pot">
+      <Composition id="PotAnimatic" component={PotAnimatic} defaultProps={{ cut: "subscribe" as const }} {...{ ...still, durationInFrames: POT_FRAMES }} />
+      <Composition id="PotAnimaticFollow" component={PotAnimatic} defaultProps={{ cut: "follow" as const }} {...{ ...still, durationInFrames: POT_FRAMES }} />
+      <Composition id="PotB1Full" component={PotBatch1} defaultProps={{ framed: false }} {...{ ...still, durationInFrames: B1_FRAMES }} />
+      <Composition id="PotB1Framed" component={PotBatch1} defaultProps={{ framed: true }} {...{ ...still, durationInFrames: B1_FRAMES }} />
+      <Composition id="PotDraft" component={PotBatch1} defaultProps={{ framed: true, cut: "subscribe" as const }} {...{ ...still, durationInFrames: DRAFT_FRAMES }} />
+      <Composition id="PotDraftFollow" component={PotBatch1} defaultProps={{ framed: true, cut: "follow" as const }} {...{ ...still, durationInFrames: DRAFT_FRAMES }} />
+      <Composition id="PotFilm" component={PotBatch1} defaultProps={{ framed: true, sound: true, cut: "subscribe" as const }} {...{ ...still, durationInFrames: DRAFT_FRAMES }} />
+      <Composition id="PotFilmFollow" component={PotBatch1} defaultProps={{ framed: true, sound: true, cut: "follow" as const }} {...{ ...still, durationInFrames: DRAFT_FRAMES }} />
+      <Composition id="PotTurn" component={PotTurn} {...{ ...still, durationInFrames: 150 }} />
+    </Folder>
     <Composition id="Frame0Concept" component={Frame0Concept} {...still} />
     <Composition id="Frame0Brief" component={Frame0Brief} {...still} />
     <Composition id="Frame0Png" component={Frame0Layers} defaultProps={{ kind: "png" as const }} {...{ ...still, durationInFrames: 120 }} />

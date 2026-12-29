@@ -25,6 +25,7 @@ status: proposed
 | 6.4–7.2 | From low down: the girl in front, forty tall courtiers behind her; a nod runs through them left to right, and for a moment hers is the only face left in view | — |
 | 7.2–8.8 | **The turn.** Red dimension: the soul pulls one line of the water taut between man and lamp, and the whole drawing turns by 90 degrees (see *The turn*) | His daughter found this extremely useful. |
 | 8.8–10.6 | Palace: from a tiny fire the camera climbs the king, shoes, belt, spoon, chin, crown, then a stretch of empty wall, and only then the pot. Caption: COOKING TIME: 400 YEARS | She made the king lunch. |
+| +1.0 s | **The call** (the owner's choice, 2026-12-21). The camera rests on the pot; under COOKING TIME: 400 YEARS a palace notice appears: SUBSCRIBE · New story every week (Instagram cut: FOLLOW · New story every week). The cat settles by the fire like one more who waits. Every later time moves by about 1 s | Meanwhile, subscribe. (Instagram cut: Meanwhile, follow.) |
 | 10.6–11.4 | Macro inside the pot: one dry grain of rice, a speck of dust lands on it; a huge round lens slides in over it, the start of the next shot | The rice remained unconvinced. (starts at the end of the climb, ends over the glasses) |
 | 11.4–12.8 | The girl gravely puts small round glasses on the pot, facing the fire, and straightens one arm with a finger | — |
 | 12.8–14.4 | The king points at the gap, furious; the cat moves closer to the fire | "It's too far from the fire!" |

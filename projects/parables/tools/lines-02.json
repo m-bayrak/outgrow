@@ -1,0 +1,52 @@
+[
+ {
+  "id": "c01",
+  "text": "The king promised gold for one night in ice.",
+  "gap": 0.3
+ },
+ {
+  "id": "c02",
+  "text": "He did.",
+  "gap": 0.3
+ },
+ {
+  "id": "c03",
+  "text": "The king didn't.",
+  "gap": 0.3
+ },
+ {
+  "id": "c04",
+  "text": "He'd watched a distant lamp.",
+  "gap": 0.3
+ },
+ {
+  "id": "c05",
+  "text": "So the lamp kept him warm.",
+  "gap": 0.3
+ },
+ {
+  "id": "c06",
+  "text": "His daughter invited the king to dinner.",
+  "gap": 0.3
+ },
+ {
+  "id": "c07",
+  "text": "Meanwhile, subscribe.",
+  "gap": 0.3
+ },
+ {
+  "id": "c07f",
+  "text": "Meanwhile, follow.",
+  "gap": 0.3
+ },
+ {
+  "id": "c08",
+  "text": "The fire's too far away!",
+  "gap": 0.3
+ },
+ {
+  "id": "c09",
+  "text": "Oh. Distance matters?",
+  "gap": 0.3
+ }
+]
