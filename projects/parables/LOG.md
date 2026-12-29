@@ -403,3 +403,6 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Owner: the wind covers the narrator; quieter, or in gusts. Both: 4 dB lower and three soft gusts at 0.8, 1.9 and 2.8 s, almost nothing between them: `out/b1/PotFilm-half-v13-*.mp4` (local).
 - Owner: two gusts are enough. The middle one, under the words, is out; 0.8 and 2.8 s stay: `out/b1/PotFilm-half-v14-*.mp4` (local).
 - Owner: the two gusts are the ones at 0.8 and 1.9 s; none at 2.8 s: `out/b1/PotFilm-half-v15-*.mp4` (local).
+
+## 2026-12-29 · claude · cmy/parables-02-rough-251caa
+- Owner: v15 is fine up to the moon; the chalk on the cut to red (9.1 s) is out, the plucked thread after it is enough: `out/b1/PotFilm-half-v16-*.mp4` (local). The notes on the sound go on, one at a time.

@@ -198,10 +198,9 @@ export const buildScore = (only?: (group: string) => boolean, samples: { wind?: 
   }
 
   if (want("turn")) {
-    seed = 9600;
+    seed = 9601;
     const t = AT.turn;
-    put(t, norm(scratch({ seconds: 0.4, seed: seed++, tone: 2600 })), -23, -0.1);
-    cue(t, "A line turns the picture into a drawing", "chalk across a board");
+    // no chalk on the cut to red: the plucked thread is enough (owner)
     wire(t + 0.6, 880, -20, 0, 0.35);
     cue(t + 0.6, "His gaze pulls taut", "one thread plucked with a fingernail");
     creak(t + 0.64, 0.56, (u) => 30 + 55 * hump(u, 0.56), 460, -18);
