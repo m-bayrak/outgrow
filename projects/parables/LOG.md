@@ -423,3 +423,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 
 ## 2026-12-29 · claude · claude/pot-page
 - "The Pot Above the Fire" has its own page now (owner): version 02 left this `project.json` for `projects/pot-above-the-fire/`, and its prompts moved with it. Entries above name their former path, `prompts/*-pot-*`. The code, pictures and ideas stay here.
+
+## 2026-12-29 · claude · claude/pot-conclusions
+- Conclusions from the work on version 02, before any numbers: `ideas/2026-12-29-conclusions-after-the-pot.md`. The owner's limit for image requests, at most 2 generations per frame, is also in `skills/outgrow-style/SKILL.md`.
+- Open: the owner posts the film; the numbers; the next parable.

@@ -1,4 +1,4 @@
-# Handover · parables · 2026-12-29 · claude · claude/pot-page
+# Handover · parables · 2026-12-29 · claude · claude/pot-conclusions
 
 ## Now
 - Version `01` "The Pebbles" is published. Version `02`, **The pot above the fire**, is finished: 22.0 s, final voice, sound, two full renders in `src/claude/out/final/` (git-ignored). The owner approved the picture, the voice and the sound.
@@ -22,6 +22,7 @@
 ## Next
 1. The owner posts the two cuts; then the numbers and what they teach (`PUBLISHING.md`), and the next parable.
 2. For Instagram: closed captions on; Meta's voice translation refuses videos with sound effects.
+3. Before the next parable, read `ideas/2026-12-29-conclusions-after-the-pot.md`: seven rules from this one.
 
 ## Traps
 - Noise reads as a rustle to the owner: robes, air, water. Keep it low and rare, or use a real recording. Rising ticks, ringing clay and rope creaks can sound cartoonish.
