@@ -246,14 +246,15 @@ export const buildScore = (only?: (group: string) => boolean, samples: { wind?: 
     seed = 7313;
     const t = AT.glasses;
     fire(t, BEAT.LOOK + 0.05, -32, 0.3); // the room goes on between the shots
-    [0.06, 0.15, 0.24].forEach((d, k) => wire(t + d, 3300 + 420 * k, -29, -0.1 + 0.1 * k));
-    cue(t + 0.06, "The glasses in her hands", "thin wire, three ticks");
+    // dull and small on purpose: ringing clay, ticks going up and a rope creak were cartoonish here (owner)
+    wire(t + 0.16, 2900, -34, -0.05, 0.03);
+    cue(t + 0.16, "The glasses in her hands", "thin wire, one quiet tick");
     const s = t + BEAT.ON;
-    clay(s, 540, -13, 0.05);
-    wire(s + 0.006, 3700, -20, 0.05, 0.09);
-    clay(s + 0.075, 610, -22, 0.1, 0.08);
-    creak(s + 0.08, 0.3, (u) => 46 + 40 * hump(u, 0.3), 520, -21, 0.1);
-    cue(s, "The glasses land on the pot; it sways", "wire on clay, then the rope creaks");
+    pad(s, 290, -17, 0.05, 0.05);
+    clay(s + 0.002, 760, -25, 0.05, 0.045);
+    wire(s + 0.03, 2700, -31, 0.08, 0.03);
+    cue(s, "The glasses settle on the pot", "a light touch on fired clay, muted by the hands");
+    seed = 7323;
     fire(t + BEAT.LOOK, 0.47, -26, 0.5, 0.12, 0.05);
     cue(t + BEAT.LOOK, "The look down at the tiny fire", "the fire comes into hearing, small and far");
   }

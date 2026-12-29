@@ -407,3 +407,4 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 ## 2026-12-29 · claude · cmy/parables-02-rough-251caa
 - Owner: v15 is fine up to the moon; the chalk on the cut to red (9.1 s) is out, the plucked thread after it is enough: `out/b1/PotFilm-half-v16-*.mp4` (local). The notes on the sound go on, one at a time.
 - Correction (owner): the rustle meant was the court's robes at 8.5–9.0 s, not the chalk. The chalk at 9.1 s is back as in v15, the robes are out: `out/b1/PotFilm-half-v17-*.mp4` (local).
+- Owner on v17: 8.5–10 s is fine; the glasses going on the pot sounded cartoonish. The ringing clay, the three rising ticks and the rope creak are out; one quiet wire tick (14.76 s) and one dull touch on clay (14.97 s) instead: `out/b1/PotFilm-half-v18-*.mp4` (local).
