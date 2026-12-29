@@ -2,7 +2,7 @@
 date: 2026-12-22
 author: claude
 tool: Codex image generation (built-in image_gen, run by the owner)
-used_for: []
+used_for: ["02"]
 ---
 
 # The pot above the fire — shot 9 again, the call as part of the waiting joke

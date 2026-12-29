@@ -2,7 +2,7 @@
 date: 2026-12-21
 author: claude
 tool: Codex (run by the owner)
-used_for: []
+used_for: ["02"]
 ---
 
 # Script review for "The pot above the fire"

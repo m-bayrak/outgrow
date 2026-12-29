@@ -2,7 +2,7 @@
 date: 2026-12-22
 author: claude
 tool: Codex (ideas, then image generation, run by the owner)
-used_for: []
+used_for: ["02"]
 ---
 
 # The pot above the fire — ideas for a 0.5 s insert inside shot 11

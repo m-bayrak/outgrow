@@ -2,7 +2,7 @@
 date: 2026-12-22
 author: claude
 tool: Codex (ideas in text only, run by the owner)
-used_for: []
+used_for: ["02"]
 ---
 
 # The pot above the fire — unusual ideas for the cat-and-lamp shot itself

@@ -2,7 +2,7 @@
 
 ## Now
 - Version `01` "The Pebbles" is published. Version `02`, **The pot above the fire**, is finished: 22.0 s, final voice, sound, two full renders in `src/claude/out/final/` (git-ignored). The owner approved the picture, the voice and the sound.
-- Not published, not pushed, no PR: each waits for the owner's word.
+- Version 02 is in `project.json` and `docs/` (SUBSCRIBE cut), committed on this branch. Not pushed, no PR: waits for the owner's word.
 
 ## Approved
 - Two cuts: `PotFilm` (SUBSCRIBE, YouTube and universal) and `PotFilmFollow` (FOLLOW, Instagram).
@@ -20,7 +20,7 @@
 - A change of sound only: put the new mix under an existing render with ffmpeg, no new render of the picture.
 
 ## Next
-1. On the owner's word: publish version 02 (`AGENTS.md`, *Publishing a version*), `scripts/check-branch.sh`, PR. Ask which cut the site shows.
+1. On the owner's word: a branch `claude/parables-02-pot` with the local path in `fa230c8` cut out of the history (as for 01), `scripts/check-branch.sh`, push, PR; then the master as a release `parables-02`, if asked.
 2. For Instagram: closed captions on; Meta's voice translation refuses videos with sound effects.
 
 ## Traps
@@ -28,4 +28,4 @@
 - Notes on a sample are not approval: do only them, then ask before going on. When a note is unclear, name the times and ask.
 - `public/pot/`, `public/voice/`, `out/`, `build/` are git-ignored: they exist only in this worktree.
 - The agent cannot hear: measure, say so, let the owner listen. To the owner: Ukrainian, short.
-- Do not push `claude/parables-concept-frames-3ca41e` (local paths in its history).
+- Do not push this branch as it is: `fa230c8` holds a local path. Do not push `claude/parables-concept-frames-3ca41e` (local paths in its history).

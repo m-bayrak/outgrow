@@ -2,7 +2,7 @@
 date: 2026-12-22
 author: claude
 tool: ElevenLabs Eleven v3 (run by the owner)
-used_for: []
+used_for: ["02"]
 ---
 
 # The pot above the fire — the narrator's text with delivery tags
