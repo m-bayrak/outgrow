@@ -412,3 +412,7 @@ Append-only. Every agent adds an entry when it finishes a piece of work (format 
 - Open: publishing version 02 and a PR, on the owner's word.
 - Version 02, "The Pot Above the Fire" (SUBSCRIBE cut): `docs/media/parables/02-claude-pot-above-the-fire.mp4` (4.4 MB) and `.jpg` (the opening), entry in `project.json`, README row, 21 prompts attached through `used_for`. Checked on the local site: it plays and loops.
 - `scripts/check-branch.sh` finds one local path in the unpublished history (`fa230c8`, a prompt; the file itself is fixed). It has to be cut out before a push. Open: the owner's word for the push and the PR.
+
+## 2026-12-29 · claude · claude/parables-02-pot
+- The owner asked for the PR. It goes from `claude/parables-02-pot`: the same commits as `cmy/parables-02-rough-251caa` with the one local path replaced, so their hashes differ from there on. Continue from this branch, or from `main` once merged.
+- Open: the owner's review and merge; then the master as a release, if asked.
