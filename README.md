@@ -14,6 +14,7 @@ Vertical motion pieces made in code: black ground, white linework, one orange so
 | [Thought Experiments](./projects/thought-experiments/) | Old questions of philosophy, each answered in one short by the thread within. | 01 Claude, Ship of Theseus; 02 Claude, with sound; 03 Claude, Plato's Cave |
 | [Parables](./projects/parables/) | Old parables of wit, one per short: someone small beats a rigged game by changing the question. | 01 Claude, The Pebbles, narrated |
 | [The Pot Above the Fire](./projects/pot-above-the-fire/) | A distant lamp cannot keep a man warm, and a distant fire cannot cook a dinner. The second parable. | 01 Claude, narrated |
+| [The Cobbler’s Signature](./projects/cobblers-signature/) | A merchant steals credit for a cobbler’s work and advertises it with every step. | [Visual guide](./projects/cobblers-signature/STYLE-BIBLE.md) |
 
 Each project keeps its brief, references, ideas, a shared work log and one Remotion source per lineage under `projects/<project>/`. Every published step is a separate video in `docs/media/<project>/`, listed in the project's `project.json`.
 
